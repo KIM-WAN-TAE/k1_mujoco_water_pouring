@@ -8,6 +8,7 @@ outputs/*
 /environment/site-packages/
 /environment/lib/
 /data/water_pouring_96/episodes/
+/data/k1_water_pouring_96/episodes/
 /artifacts/audit/fix/half_cup/data/
 
 # Local environments and credentials.

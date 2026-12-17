@@ -1,0 +1,46 @@
+{
+  "episode": "left_0004",
+  "raw_sha256": "d1af207225605532559647a019239b895b04a55e7d5239e28303a8e6506071c1",
+  "source": "Fresh MuJoCo replay of the bundled teacher joint commands; not an independent learned-policy evaluation.",
+  "rendering": "External camera with the robot head visible. Transparent continuous jet and rippled cup surface reconstructed from the simulated fluid parcels; visual-only surface ripples. This is not a newly solved CFD/SPH simulation.",
+  "render_isolation": "A separate copy of the MuJoCo model receives presentation mesh/material changes. Physics and sensor rendering are not modified.",
+  "control_hz": 100,
+  "video_fps": 25,
+  "frames": 675,
+  "duration_seconds": 27.0,
+  "playback_speed": 1,
+  "hero_tick": 1100,
+  "camera": {
+    "lookat": [
+      0.32,
+      -0.62,
+      1.12
+    ],
+    "distance": 1.22,
+    "azimuth": -8,
+    "elevation": -20
+  },
+  "result": {
+    "success": true,
+    "caught_ml": 80.73425683526696,
+    "spilled_ml": 0.0,
+    "max_cup_motion_m": 2.3789141035231174e-05,
+    "release_step": 15289,
+    "seat": 1719,
+    "closed": 2358
+  },
+  "matches_released_episode_outcome": true,
+  "video_resolution": [
+    960,
+    540
+  ],
+  "image_resolution": [
+    1280,
+    720
+  ],
+  "gif_preview": {
+    "fps": 12.5,
+    "width": 640,
+    "loop": true
+  }
+}
