@@ -1,0 +1,12 @@
+{
+  "source_sha256_pass": 96,
+  "verified_replay_at_collection": 96,
+  "pairs": 48,
+  "right_relabelled_rows": 321,
+  "rotation_changed": 308,
+  "held_out_overlap": 0,
+  "volume_range_ml": [
+    75.34100628437193,
+    84.82915080078627
+  ]
+}

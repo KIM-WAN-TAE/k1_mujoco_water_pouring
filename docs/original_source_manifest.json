@@ -1,0 +1,1315 @@
+[
+  {
+    "module": "vision_env",
+    "source": "/home/robotis-ai/k1/k1_7dof_hx4_sapiens/vision_env.py",
+    "destination": "runtime/k1/vision_env.py",
+    "source_sha256": "33841763f104bcbf9ac34fb18111f529ab38cdbe731506563036e5a7628c1c7a",
+    "dependencies": [
+      "vision_clear_water",
+      "water_contact",
+      "water_surface",
+      "water_task"
+    ]
+  },
+  {
+    "module": "water_contact",
+    "source": "/home/robotis-ai/k1/k1_7dof_hx4_sapiens/water_contact.py",
+    "destination": "runtime/k1/water_contact.py",
+    "source_sha256": "752c9d4d11ffdbbd9fe45d721b83603edbcd7b9aa95ebce73172bbf2e1723e2e",
+    "dependencies": [
+      "hx4_tactile",
+      "ikea_hx4_control",
+      "water_balance",
+      "water_interface",
+      "water_scene",
+      "water_task"
+    ]
+  },
+  {
+    "module": "water_interface",
+    "source": "/home/robotis-ai/k1/k1_7dof_hx4_sapiens/water_interface.py",
+    "destination": "runtime/k1/water_interface.py",
+    "source_sha256": "e5b85ed3bb60edba6e18a538290b5ac3e4026a289157b813bbad233c8b124de3",
+    "dependencies": []
+  },
+  {
+    "module": "hx4_tactile",
+    "source": "/home/robotis-ai/k1/k1_7dof_hx4_sapiens/hx4_tactile.py",
+    "destination": "runtime/k1/hx4_tactile.py",
+    "source_sha256": "1b7877e3f76ac2ebe60ee32607dae983a5607e60b53e83677dbac530daf64e49",
+    "dependencies": []
+  },
+  {
+    "module": "ikea_hx4_control",
+    "source": "/home/robotis-ai/k1/k1_7dof_hx4_sapiens/ikea_hx4_control.py",
+    "destination": "runtime/k1/ikea_hx4_control.py",
+    "source_sha256": "a9f11ef103a9b97875335ef3c42e004c7d831b52930eccf99f975d13f0eb215f",
+    "dependencies": [
+      "hx4_tactile",
+      "test_ikea_peanut_mix"
+    ]
+  },
+  {
+    "module": "test_ikea_peanut_mix",
+    "source": "/home/robotis-ai/k1/k1_7dof_hx4_sapiens/test_ikea_peanut_mix.py",
+    "destination": "runtime/k1/test_ikea_peanut_mix.py",
+    "source_sha256": "670e9302667db3709e3bab27c31c5f48513c80147d7aa4e48ad666552448eaa3",
+    "dependencies": [
+      "hx4_tactile"
+    ]
+  },
+  {
+    "module": "water_task",
+    "source": "/home/robotis-ai/k1/k1_7dof_hx4_sapiens/water_task.py",
+    "destination": "runtime/k1/water_task.py",
+    "source_sha256": "91caf41837973416c7f2f1de2792f2dd1508f35bae84e523116030061f83dc1e",
+    "dependencies": [
+      "demonstrations",
+      "environment",
+      "test_ikea_peanut_mix",
+      "water_scene"
+    ]
+  },
+  {
+    "module": "water_scene",
+    "source": "/home/robotis-ai/k1/k1_7dof_hx4_sapiens/water_scene.py",
+    "destination": "runtime/k1/water_scene.py",
+    "source_sha256": "805925c9981f98193d126b04abf86285fb59ecd0a4f52ff5aabfbab239f7a5c0",
+    "dependencies": [
+      "scene",
+      "water_bottle_fill",
+      "water_physics"
+    ]
+  },
+  {
+    "module": "water_bottle_fill",
+    "source": "/home/robotis-ai/k1/k1_7dof_hx4_sapiens/water_bottle_fill.py",
+    "destination": "runtime/k1/water_bottle_fill.py",
+    "source_sha256": "456018ed4a094df33c6432e2fdbdaba215b31d9a8ad21ac648b5f46c3132b32b",
+    "dependencies": [
+      "water_scene"
+    ]
+  },
+  {
+    "module": "water_physics",
+    "source": "/home/robotis-ai/k1/k1_7dof_hx4_sapiens/water_physics.py",
+    "destination": "runtime/k1/water_physics.py",
+    "source_sha256": "2cfbf15b21e56aa16619cba471039b11d718736d8cc03ec769078a38f5ecfc2d",
+    "dependencies": [
+      "water_grooves",
+      "water_interface",
+      "water_threads"
+    ]
+  },
+  {
+    "module": "water_threads",
+    "source": "/home/robotis-ai/k1/k1_7dof_hx4_sapiens/water_threads.py",
+    "destination": "runtime/k1/water_threads.py",
+    "source_sha256": "284828efade3ac5b684417e6da2c6e2de7b25d237857cd4c4606d36c54c05a66",
+    "dependencies": [
+      "water_scene"
+    ]
+  },
+  {
+    "module": "water_grooves",
+    "source": "/home/robotis-ai/k1/k1_7dof_hx4_sapiens/water_grooves.py",
+    "destination": "runtime/k1/water_grooves.py",
+    "source_sha256": "a56aa8186dad12fa4aa8e1c0d4d6e02460261d6d8fe2d50023c7f38eea5d8084",
+    "dependencies": []
+  },
+  {
+    "module": "scene",
+    "source": "/home/robotis-ai/rl_intern/ikea_water_dapg/scene.py",
+    "destination": "simulation/core/scene.py",
+    "source_sha256": "201b1b5950ddbe0fd7a19d90b7023db21558a8d3011ba9ee5092487f6ffaabcb",
+    "dependencies": [
+      "test_ikea_peanut_mix"
+    ],
+    "source_backup": "/home/robotis-ai/rl_intern_archive/20261216_175031/ikea_water_dapg/scene.py"
+  },
+  {
+    "module": "environment",
+    "source": "/home/robotis-ai/rl_intern/ikea_water_dapg/environment.py",
+    "destination": "simulation/core/environment.py",
+    "source_sha256": "62eddee44f3647d3a2d7e03af00b11028ba9876c9f52d7d4d261bf64b6f7fa48",
+    "dependencies": [
+      "ikea_hx4_control",
+      "scene",
+      "test_ikea_peanut_mix"
+    ],
+    "source_backup": "/home/robotis-ai/rl_intern_archive/20261216_175031/ikea_water_dapg/environment.py"
+  },
+  {
+    "module": "demonstrations",
+    "source": "/home/robotis-ai/rl_intern/ikea_water_dapg/demonstrations.py",
+    "destination": "simulation/core/demonstrations.py",
+    "source_sha256": "2b711a25a45e9bd51cb8e12e5bb08be99777a9c5110a444393d9d455c532909a",
+    "dependencies": [
+      "environment",
+      "scene"
+    ],
+    "source_backup": "/home/robotis-ai/rl_intern_archive/20261216_175031/ikea_water_dapg/demonstrations.py"
+  },
+  {
+    "module": "water_balance",
+    "source": "/home/robotis-ai/k1/k1_7dof_hx4_sapiens/water_balance.py",
+    "destination": "runtime/k1/water_balance.py",
+    "source_sha256": "98bc1022737bf1c2353be3a2e52cb0e1ee953ccbd53f6b76e36a278086d7ae9f",
+    "dependencies": []
+  },
+  {
+    "module": "water_surface",
+    "source": "/home/robotis-ai/k1/k1_7dof_hx4_sapiens/water_surface.py",
+    "destination": "runtime/k1/water_surface.py",
+    "source_sha256": "e72078b4dfc2a741a1459159159a89c88d1b7a243cd4b395c46ea9f5bc8379f4",
+    "dependencies": [
+      "water_scene"
+    ]
+  },
+  {
+    "module": "vision_clear_water",
+    "source": "/home/robotis-ai/k1/k1_7dof_hx4_sapiens/vision_clear_water.py",
+    "destination": "runtime/k1/vision_clear_water.py",
+    "source_sha256": "196b2c42a488d2701519babf121718de0c5a2e32ce6208327923b6b8012d9636",
+    "dependencies": [
+      "water_scene",
+      "water_surface"
+    ]
+  },
+  {
+    "module": "vision_fixed",
+    "source": "/home/robotis-ai/k1/k1_7dof_hx4_sapiens/vision_fixed.py",
+    "destination": "runtime/k1/vision_fixed.py",
+    "source_sha256": "03a36b3f06baeccd5a7dfe783be9e5f25b72f407753ab7dd0005d434920da33a",
+    "dependencies": [
+      "vision_env",
+      "vision_wide_data",
+      "water_scene"
+    ]
+  },
+  {
+    "module": "vision_wide_data",
+    "source": "/home/robotis-ai/k1/k1_7dof_hx4_sapiens/vision_wide_data.py",
+    "destination": "runtime/k1/vision_wide_data.py",
+    "source_sha256": "494612bd98bb8e6ea35f6325214b93c9e42721f3647cd3db16c81a7c517900c5",
+    "dependencies": [
+      "test_ikea_peanut_mix",
+      "vision_guard",
+      "vision_motion"
+    ]
+  },
+  {
+    "module": "vision_guard",
+    "source": "/home/robotis-ai/k1/k1_7dof_hx4_sapiens/vision_guard.py",
+    "destination": "runtime/k1/vision_guard.py",
+    "source_sha256": "32a23e08ec4f707d3869170592da92fd2713fdc50298c2b6a8084d4984848a51",
+    "dependencies": []
+  },
+  {
+    "module": "vision_motion",
+    "source": "/home/robotis-ai/k1/k1_7dof_hx4_sapiens/vision_motion.py",
+    "destination": "runtime/k1/vision_motion.py",
+    "source_sha256": "5df28726b34792a33b4c81f9b86dafa2b3fe1f515ee52bf2e8ef2a828cdea43a",
+    "dependencies": [
+      "vision_env",
+      "vision_guard",
+      "vision_search"
+    ]
+  },
+  {
+    "module": "vision_search",
+    "source": "/home/robotis-ai/k1/k1_7dof_hx4_sapiens/vision_search.py",
+    "destination": "runtime/k1/vision_search.py",
+    "source_sha256": "9bf47f77860a55712d9f484099b9918e5b8d557a034b8a77ff55c4eb282269bd",
+    "dependencies": [
+      "water_search"
+    ]
+  },
+  {
+    "module": "water_search",
+    "source": "/home/robotis-ai/k1/k1_7dof_hx4_sapiens/water_search.py",
+    "destination": "runtime/k1/water_search.py",
+    "source_sha256": "ca1790877743e6914a89e87260fab82048183fa5b48ec197088d9a8d95e78156",
+    "dependencies": [
+      "water_contact",
+      "water_scene"
+    ]
+  },
+  {
+    "module": "vision_half_dapg_labels",
+    "source": "/home/robotis-ai/k1/k1_7dof_hx4_sapiens/vision_half_dapg_labels.py",
+    "destination": "runtime/k1/vision_half_dapg_labels.py",
+    "source_sha256": "235f45575adc84fb7b25b5a431da685fcee534120fe7eb7bf968cf41257fde5f",
+    "dependencies": [
+      "vision_fixed",
+      "vision_halfcup_policy",
+      "vision_origin_audit",
+      "vision_resettle",
+      "vision_station"
+    ],
+    "implementation": "data/generation/label_dapg.py"
+  },
+  {
+    "module": "vision_origin_audit",
+    "source": "/home/robotis-ai/k1/k1_7dof_hx4_sapiens/vision_origin_audit.py",
+    "destination": "runtime/k1/vision_origin_audit.py",
+    "source_sha256": "bce87f35f9e1c87341e2f23e65ce6dafa7a3e757fe0bc07913f5367cbc35d626",
+    "dependencies": [
+      "vision_active_recovery",
+      "vision_active_train",
+      "vision_alignment_servo",
+      "vision_grasp",
+      "vision_seat_rotation",
+      "water_contact"
+    ]
+  },
+  {
+    "module": "vision_seat_rotation",
+    "source": "/home/robotis-ai/k1/k1_7dof_hx4_sapiens/vision_seat_rotation.py",
+    "destination": "runtime/k1/vision_seat_rotation.py",
+    "source_sha256": "33cb034c956e63fde990208eff164ef683d751735533c8350145357f4fcd1267",
+    "dependencies": [
+      "vision_active_touch",
+      "vision_curriculum",
+      "vision_residual",
+      "vision_station",
+      "vision_station_replay",
+      "vision_station_train",
+      "vision_touch_feedback",
+      "vision_wide",
+      "water_contact"
+    ]
+  },
+  {
+    "module": "vision_station_replay",
+    "source": "/home/robotis-ai/k1/k1_7dof_hx4_sapiens/vision_station_replay.py",
+    "destination": "runtime/k1/vision_station_replay.py",
+    "source_sha256": "9c0e438976581e294648c66fb4db5dc46be94befd7311e3018926449b001e075",
+    "dependencies": [
+      "vision_fixed",
+      "vision_guard",
+      "vision_station"
+    ]
+  },
+  {
+    "module": "vision_station",
+    "source": "/home/robotis-ai/k1/k1_7dof_hx4_sapiens/vision_station.py",
+    "destination": "runtime/k1/vision_station.py",
+    "source_sha256": "28b165fdce793f9c143f825f8d4a51a831d00051155f9e75b73d0c93c5dffa1e",
+    "dependencies": [
+      "vision_active_touch",
+      "vision_curriculum",
+      "vision_fixed",
+      "vision_motion",
+      "vision_residual",
+      "vision_wide",
+      "vision_wide_data"
+    ]
+  },
+  {
+    "module": "vision_wide",
+    "source": "/home/robotis-ai/k1/k1_7dof_hx4_sapiens/vision_wide.py",
+    "destination": "runtime/k1/vision_wide.py",
+    "source_sha256": "64829117e926729580eceb81e8c6470bf74d791efff05f8a3c4d861d9428bc97",
+    "dependencies": [
+      "vision_curriculum",
+      "vision_fixed",
+      "vision_grasp",
+      "vision_guard",
+      "vision_improve",
+      "vision_parallel_train",
+      "vision_residual",
+      "vision_touch",
+      "vision_wide_data",
+      "water_scene"
+    ]
+  },
+  {
+    "module": "vision_grasp",
+    "source": "/home/robotis-ai/k1/k1_7dof_hx4_sapiens/vision_grasp.py",
+    "destination": "runtime/k1/vision_grasp.py",
+    "source_sha256": "3a499e39193327b411aa9b76d3d3f37e62263519d3eb9b492e6576ae7e0c1eef",
+    "dependencies": [
+      "vision_fixed",
+      "vision_guard",
+      "vision_wide_data"
+    ]
+  },
+  {
+    "module": "vision_improve",
+    "source": "/home/robotis-ai/k1/k1_7dof_hx4_sapiens/vision_improve.py",
+    "destination": "runtime/k1/vision_improve.py",
+    "source_sha256": "fa5cc44c96c320eade154c5367614f6dd9f61090b1f425c9f42a78e4617a046e",
+    "dependencies": [
+      "dapg",
+      "vision_continuation",
+      "vision_curriculum",
+      "vision_focus",
+      "vision_grasp",
+      "vision_guard",
+      "vision_motion",
+      "vision_residual",
+      "vision_stage_data",
+      "vision_touch",
+      "vision_worker_stream",
+      "water_contact"
+    ]
+  },
+  {
+    "module": "vision_continuation",
+    "source": "/home/robotis-ai/k1/k1_7dof_hx4_sapiens/vision_continuation.py",
+    "destination": "runtime/k1/vision_continuation.py",
+    "source_sha256": "69cd157d6ef37c9794673c18e7ab03bb359b3cdf27eef3d61722444076886bb2",
+    "dependencies": [
+      "vision_curriculum",
+      "vision_fixed",
+      "vision_grasp",
+      "vision_motion",
+      "vision_wide_data"
+    ]
+  },
+  {
+    "module": "vision_curriculum",
+    "source": "/home/robotis-ai/k1/k1_7dof_hx4_sapiens/vision_curriculum.py",
+    "destination": "runtime/k1/vision_curriculum.py",
+    "source_sha256": "ba553c8d9781a558b392aeed35f905344c179864d9af70c293a0d0008235baf4",
+    "dependencies": [
+      "vision_grasp",
+      "vision_stage_data",
+      "water_contact"
+    ]
+  },
+  {
+    "module": "vision_stage_data",
+    "source": "/home/robotis-ai/k1/k1_7dof_hx4_sapiens/vision_stage_data.py",
+    "destination": "runtime/k1/vision_stage_data.py",
+    "source_sha256": "d4b9dc69f55a076434336a9a5260d0cd3125284172c50e426ca40563e1d8de14",
+    "dependencies": [
+      "vision_fixed",
+      "vision_guard",
+      "vision_wide_data",
+      "water_interface",
+      "water_scene"
+    ]
+  },
+  {
+    "module": "vision_focus",
+    "source": "/home/robotis-ai/k1/k1_7dof_hx4_sapiens/vision_focus.py",
+    "destination": "runtime/k1/vision_focus.py",
+    "source_sha256": "cadb8d635ec2ceaf4e16369204d8ae98af2da44e8474b552f9c815c21aeadc9d",
+    "dependencies": []
+  },
+  {
+    "module": "vision_residual",
+    "source": "/home/robotis-ai/k1/k1_7dof_hx4_sapiens/vision_residual.py",
+    "destination": "runtime/k1/vision_residual.py",
+    "source_sha256": "1d43e5495fde3e8b52d9bdf057c6185c8f2990566772d169bfb2bd7502e78bb4",
+    "dependencies": [
+      "vision_improve",
+      "vision_touch"
+    ]
+  },
+  {
+    "module": "vision_touch",
+    "source": "/home/robotis-ai/k1/k1_7dof_hx4_sapiens/vision_touch.py",
+    "destination": "runtime/k1/vision_touch.py",
+    "source_sha256": "1c26fe4e1baf23b0b0fc084cd42596a014a60b994e798cc885147be9ea6854f5",
+    "dependencies": [
+      "vision_guard",
+      "vision_search",
+      "vision_wide_data"
+    ]
+  },
+  {
+    "module": "dapg",
+    "source": "/home/robotis-ai/rl_intern/ikea_water_dapg/dapg.py",
+    "destination": "simulation/core/dapg.py",
+    "source_sha256": "0877f5ebc5dc273c787e2adb940e716d92c79c97f9f02c4acc05671bb4209c64",
+    "dependencies": [
+      "environment"
+    ],
+    "implementation": "policy/dapg/natural_gradient.py",
+    "source_backup": "/home/robotis-ai/rl_intern_archive/20261216_175031/ikea_water_dapg/dapg.py"
+  },
+  {
+    "module": "vision_worker_stream",
+    "source": "/home/robotis-ai/k1/k1_7dof_hx4_sapiens/vision_worker_stream.py",
+    "destination": "runtime/k1/vision_worker_stream.py",
+    "source_sha256": "0c8bee52f66325033e91ba75c14d488e041201cd7399c601d463c095481e8935",
+    "dependencies": []
+  },
+  {
+    "module": "vision_parallel_train",
+    "source": "/home/robotis-ai/k1/k1_7dof_hx4_sapiens/vision_parallel_train.py",
+    "destination": "runtime/k1/vision_parallel_train.py",
+    "source_sha256": "5bcba7ca4f041e29052cdaed41f2ed5932920d45c8cb5474a92412172a259a34",
+    "dependencies": [
+      "vision_improve"
+    ]
+  },
+  {
+    "module": "vision_active_touch",
+    "source": "/home/robotis-ai/k1/k1_7dof_hx4_sapiens/vision_active_touch.py",
+    "destination": "runtime/k1/vision_active_touch.py",
+    "source_sha256": "1a308c61bf463635ae8b8a38756920f69e6720fd99a64e382471e4c45e03d3cb",
+    "dependencies": [
+      "vision_residual",
+      "vision_touch_feedback",
+      "vision_wide",
+      "water_contact"
+    ]
+  },
+  {
+    "module": "vision_touch_feedback",
+    "source": "/home/robotis-ai/k1/k1_7dof_hx4_sapiens/vision_touch_feedback.py",
+    "destination": "runtime/k1/vision_touch_feedback.py",
+    "source_sha256": "fc993261b30b211b303a0735e7f0604cc12a9a5a9cd689c632a4602890da8d7c",
+    "dependencies": [
+      "vision_guard",
+      "vision_improve"
+    ]
+  },
+  {
+    "module": "vision_station_train",
+    "source": "/home/robotis-ai/k1/k1_7dof_hx4_sapiens/vision_station_train.py",
+    "destination": "runtime/k1/vision_station_train.py",
+    "source_sha256": "fe7a35d50568fd1047cf05a22ce41881cbc16de25d0104ad6ccebbc907d5f423",
+    "dependencies": [
+      "vision_active_touch",
+      "vision_curriculum",
+      "vision_grasp",
+      "vision_residual",
+      "vision_station",
+      "vision_station_data",
+      "vision_station_gate",
+      "vision_wide"
+    ]
+  },
+  {
+    "module": "vision_station_gate",
+    "source": "/home/robotis-ai/k1/k1_7dof_hx4_sapiens/vision_station_gate.py",
+    "destination": "runtime/k1/vision_station_gate.py",
+    "source_sha256": "13b22b155d4da3ec8f7809747755006a95a45fb6a5d8f796f7b5a998982f5774",
+    "dependencies": [
+      "vision_station"
+    ]
+  },
+  {
+    "module": "vision_station_data",
+    "source": "/home/robotis-ai/k1/k1_7dof_hx4_sapiens/vision_station_data.py",
+    "destination": "runtime/k1/vision_station_data.py",
+    "source_sha256": "23b37345d3ee280aa703ce5c1c421b638066e88b29d702df535619d24d8f9597",
+    "dependencies": [
+      "vision_curriculum",
+      "vision_motion",
+      "vision_station"
+    ]
+  },
+  {
+    "module": "vision_active_train",
+    "source": "/home/robotis-ai/k1/k1_7dof_hx4_sapiens/vision_active_train.py",
+    "destination": "runtime/k1/vision_active_train.py",
+    "source_sha256": "9c6a159195cf9b0a100a0690f2f7eb8c743d391d224de678c54e4a7a4f542e4e",
+    "dependencies": [
+      "vision_active_recovery",
+      "vision_contact_train",
+      "vision_level_cycle",
+      "vision_prelevel",
+      "vision_vector"
+    ]
+  },
+  {
+    "module": "vision_level_cycle",
+    "source": "/home/robotis-ai/k1/k1_7dof_hx4_sapiens/vision_level_cycle.py",
+    "destination": "runtime/k1/vision_level_cycle.py",
+    "source_sha256": "6333515de7cd0abf8239652d8cbb45525399853c62811fbc539247df54637f3c",
+    "dependencies": []
+  },
+  {
+    "module": "vision_prelevel",
+    "source": "/home/robotis-ai/k1/k1_7dof_hx4_sapiens/vision_prelevel.py",
+    "destination": "runtime/k1/vision_prelevel.py",
+    "source_sha256": "9a19a0c450564abf99f27cd07cc34e8b7b53d0038fc56fa10e597d85d30eb093",
+    "dependencies": [
+      "vision_active_recovery",
+      "vision_finger_ppo",
+      "vision_residual",
+      "vision_station"
+    ]
+  },
+  {
+    "module": "vision_finger_ppo",
+    "source": "/home/robotis-ai/k1/k1_7dof_hx4_sapiens/vision_finger_ppo.py",
+    "destination": "runtime/k1/vision_finger_ppo.py",
+    "source_sha256": "4f98d3772a2fe7f1de2c798ac7645aebfb623b2f8c2ddfe7d7d4a5f67cbc18d6",
+    "dependencies": [
+      "vision_alignment_dapg",
+      "vision_finger_retry",
+      "vision_finger_states",
+      "vision_paced_release",
+      "vision_pacing",
+      "vision_station",
+      "vision_wide_data",
+      "vision_worker_stream"
+    ]
+  },
+  {
+    "module": "vision_pacing",
+    "source": "/home/robotis-ai/k1/k1_7dof_hx4_sapiens/vision_pacing.py",
+    "destination": "runtime/k1/vision_pacing.py",
+    "source_sha256": "cee0681433ba4e63f86f1e1077a6e95f0d1116563c36a505b7e3c9bdaf9e14b2",
+    "dependencies": [
+      "vision_station"
+    ]
+  },
+  {
+    "module": "vision_paced_release",
+    "source": "/home/robotis-ai/k1/k1_7dof_hx4_sapiens/vision_paced_release.py",
+    "destination": "runtime/k1/vision_paced_release.py",
+    "source_sha256": "0b7e51295a7672e10695e9bdfd3f4d6ef86f5d74883f1986a50656690150295c",
+    "dependencies": [
+      "vision_continuation",
+      "vision_env",
+      "vision_fixed",
+      "vision_paced_data",
+      "vision_pacing",
+      "vision_station"
+    ]
+  },
+  {
+    "module": "vision_paced_data",
+    "source": "/home/robotis-ai/k1/k1_7dof_hx4_sapiens/vision_paced_data.py",
+    "destination": "runtime/k1/vision_paced_data.py",
+    "source_sha256": "97dbb701a35c28e3067bae4c0261c1cfaf169d9e27de54b87173afcd90490ec3",
+    "dependencies": [
+      "vision_alignment_dapg",
+      "vision_station",
+      "vision_station_replay"
+    ]
+  },
+  {
+    "module": "vision_alignment_dapg",
+    "source": "/home/robotis-ai/k1/k1_7dof_hx4_sapiens/vision_alignment_dapg.py",
+    "destination": "runtime/k1/vision_alignment_dapg.py",
+    "source_sha256": "768de620bb0bf9b19553925d11f11220bbe5b6aed8f054e9a5ad74826de9cff0",
+    "dependencies": [
+      "vision_alignment_policy",
+      "vision_alignment_probe",
+      "vision_alignment_response",
+      "vision_alignment_servo",
+      "vision_closing_pipeline",
+      "vision_curriculum",
+      "vision_fixed",
+      "vision_pacing",
+      "vision_precision_fit",
+      "vision_release_study",
+      "vision_seat_rotation",
+      "vision_station",
+      "vision_wide",
+      "water_contact"
+    ]
+  },
+  {
+    "module": "vision_closing_pipeline",
+    "source": "/home/robotis-ai/k1/k1_7dof_hx4_sapiens/vision_closing_pipeline.py",
+    "destination": "runtime/k1/vision_closing_pipeline.py",
+    "source_sha256": "526021f4b9e4bd9492947fa0b7d3cb0e823b3f2eff4dc4c688baa0b6143a05bb",
+    "dependencies": [
+      "vision_alignment_policy",
+      "vision_closing_gate",
+      "vision_curriculum",
+      "vision_grasp",
+      "vision_grasp_pose_control",
+      "vision_release_study",
+      "vision_residual",
+      "vision_seat_rotation",
+      "vision_station",
+      "vision_station_gate",
+      "vision_station_replay",
+      "vision_station_train",
+      "vision_wide",
+      "water_contact"
+    ]
+  },
+  {
+    "module": "vision_grasp_pose_control",
+    "source": "/home/robotis-ai/k1/k1_7dof_hx4_sapiens/vision_grasp_pose_control.py",
+    "destination": "runtime/k1/vision_grasp_pose_control.py",
+    "source_sha256": "4bb527a49cea644ab827f2c3c3f274eafeab30cbb2440443a4d6bbb18e9f4ca9",
+    "dependencies": [
+      "vision_fixed",
+      "vision_seat_rotation",
+      "vision_station",
+      "vision_station_train"
+    ]
+  },
+  {
+    "module": "vision_alignment_policy",
+    "source": "/home/robotis-ai/k1/k1_7dof_hx4_sapiens/vision_alignment_policy.py",
+    "destination": "runtime/k1/vision_alignment_policy.py",
+    "source_sha256": "ff2decfe0da65dea279b0fa6919291622c21cc1501def30727cd9d35f41b78c4",
+    "dependencies": [
+      "vision_fixed",
+      "vision_grasp_pose_control",
+      "vision_residual",
+      "vision_seat_rotation",
+      "vision_station"
+    ]
+  },
+  {
+    "module": "vision_closing_gate",
+    "source": "/home/robotis-ai/k1/k1_7dof_hx4_sapiens/vision_closing_gate.py",
+    "destination": "runtime/k1/vision_closing_gate.py",
+    "source_sha256": "7aaa50de7afb148b70048a473d90d1220cf057b1b1b72113e18577dacbb30fc8",
+    "dependencies": [
+      "vision_station"
+    ]
+  },
+  {
+    "module": "vision_release_study",
+    "source": "/home/robotis-ai/k1/k1_7dof_hx4_sapiens/vision_release_study.py",
+    "destination": "runtime/k1/vision_release_study.py",
+    "source_sha256": "6939b916b4ea257f147aa0a41b07c664baab7e04667b8e8513dbe44d339c07d7",
+    "dependencies": [
+      "vision_alignment_policy",
+      "vision_curriculum",
+      "vision_grasp_pose_control",
+      "vision_seat_rotation",
+      "vision_station",
+      "vision_station_replay",
+      "vision_station_train",
+      "vision_terminal_policy",
+      "vision_wide",
+      "water_contact"
+    ]
+  },
+  {
+    "module": "vision_terminal_policy",
+    "source": "/home/robotis-ai/k1/k1_7dof_hx4_sapiens/vision_terminal_policy.py",
+    "destination": "runtime/k1/vision_terminal_policy.py",
+    "source_sha256": "a8b08feef9fcfc81ee2df6b1126d2d0e8280b1263a940641ccef0a5509e273d7",
+    "dependencies": [
+      "vision_guard"
+    ]
+  },
+  {
+    "module": "vision_alignment_probe",
+    "source": "/home/robotis-ai/k1/k1_7dof_hx4_sapiens/vision_alignment_probe.py",
+    "destination": "runtime/k1/vision_alignment_probe.py",
+    "source_sha256": "b4cbec81e294526c2b15dcaf126a4fe8a0d89e64c66c678aad74cba7723df324",
+    "dependencies": [
+      "vision_alignment_dapg",
+      "vision_precision_fit"
+    ]
+  },
+  {
+    "module": "vision_precision_fit",
+    "source": "/home/robotis-ai/k1/k1_7dof_hx4_sapiens/vision_precision_fit.py",
+    "destination": "runtime/k1/vision_precision_fit.py",
+    "source_sha256": "f2b11a72b4fbd15cb905cab4a740bcd53b7f7d514e2754af9763d4b16f280523",
+    "dependencies": [
+      "vision_alignment_dapg"
+    ]
+  },
+  {
+    "module": "vision_alignment_servo",
+    "source": "/home/robotis-ai/k1/k1_7dof_hx4_sapiens/vision_alignment_servo.py",
+    "destination": "runtime/k1/vision_alignment_servo.py",
+    "source_sha256": "dc59f6b1714ccad7f87a21ba1a098515a3858148db5766b1d24efc0914700d7c",
+    "dependencies": [
+      "vision_alignment_policy",
+      "vision_grasp_pose_control",
+      "vision_seat_rotation"
+    ]
+  },
+  {
+    "module": "vision_alignment_response",
+    "source": "/home/robotis-ai/k1/k1_7dof_hx4_sapiens/vision_alignment_response.py",
+    "destination": "runtime/k1/vision_alignment_response.py",
+    "source_sha256": "14d790757ce9a9226712a911fc8d0fe44fb5b9e31cfbc630fb8a845660f1c5e9",
+    "dependencies": [
+      "vision_alignment_dapg",
+      "vision_precision_fit",
+      "vision_station"
+    ]
+  },
+  {
+    "module": "vision_finger_states",
+    "source": "/home/robotis-ai/k1/k1_7dof_hx4_sapiens/vision_finger_states.py",
+    "destination": "runtime/k1/vision_finger_states.py",
+    "source_sha256": "671be17d24cb7c3ee902242a2f58998e90527674f0415968327883c45d50e3b7",
+    "dependencies": [
+      "vision_alignment_dapg",
+      "vision_continuation",
+      "vision_fixed",
+      "vision_paced_status",
+      "vision_pacing",
+      "vision_station"
+    ]
+  },
+  {
+    "module": "vision_paced_status",
+    "source": "/home/robotis-ai/k1/k1_7dof_hx4_sapiens/vision_paced_status.py",
+    "destination": "runtime/k1/vision_paced_status.py",
+    "source_sha256": "9badfd9b5e9100096576b20d4950ab8f7d73e152483e43ab9a15ad977526297d",
+    "dependencies": []
+  },
+  {
+    "module": "vision_finger_retry",
+    "source": "/home/robotis-ai/k1/k1_7dof_hx4_sapiens/vision_finger_retry.py",
+    "destination": "runtime/k1/vision_finger_retry.py",
+    "source_sha256": "6f82a3fe47d734128950587fc2f61534b4f3d4035747ba86162125e5b22a37eb",
+    "dependencies": [
+      "vision_finger_ppo"
+    ]
+  },
+  {
+    "module": "vision_active_recovery",
+    "source": "/home/robotis-ai/k1/k1_7dof_hx4_sapiens/vision_active_recovery.py",
+    "destination": "runtime/k1/vision_active_recovery.py",
+    "source_sha256": "ef5952c9e028b5f7808e87f1323f94c78351921fff8a72b476d5088871601d41",
+    "dependencies": [
+      "vision_active_touch",
+      "vision_contact_policy",
+      "vision_residual",
+      "vision_station",
+      "water_contact"
+    ]
+  },
+  {
+    "module": "vision_contact_policy",
+    "source": "/home/robotis-ai/k1/k1_7dof_hx4_sapiens/vision_contact_policy.py",
+    "destination": "runtime/k1/vision_contact_policy.py",
+    "source_sha256": "b52fae256aeb2a8ba99efd1486b3497281bec6b62400de63b0731103069f3e98",
+    "dependencies": [
+      "vision_contact_calibrate",
+      "vision_contact_gate",
+      "vision_contact_state",
+      "vision_linked",
+      "vision_station",
+      "vision_worker_stream"
+    ]
+  },
+  {
+    "module": "vision_contact_state",
+    "source": "/home/robotis-ai/k1/k1_7dof_hx4_sapiens/vision_contact_state.py",
+    "destination": "runtime/k1/vision_contact_state.py",
+    "source_sha256": "9b9e05f95708610e7185abb22850c50b1fc0bb8fb044bb7422fb5a422f6533f5",
+    "dependencies": [
+      "vision_continuation",
+      "vision_motion"
+    ]
+  },
+  {
+    "module": "vision_linked",
+    "source": "/home/robotis-ai/k1/k1_7dof_hx4_sapiens/vision_linked.py",
+    "destination": "runtime/k1/vision_linked.py",
+    "source_sha256": "392d7463fa1eecf9ae052638a688a534318d0b0bc0a350be897b6353f52eac7e",
+    "dependencies": [
+      "vision_alignment_dapg",
+      "vision_curriculum",
+      "vision_finger_ppo",
+      "vision_paced_data",
+      "vision_paced_status",
+      "vision_paced_train",
+      "vision_pacing",
+      "vision_residual",
+      "vision_station",
+      "vision_wide"
+    ]
+  },
+  {
+    "module": "vision_paced_train",
+    "source": "/home/robotis-ai/k1/k1_7dof_hx4_sapiens/vision_paced_train.py",
+    "destination": "runtime/k1/vision_paced_train.py",
+    "source_sha256": "eea741238c8992d46ed497ec2206f255aa44d8e9a99c316c5eff9337a37e2f7a",
+    "dependencies": [
+      "vision_alignment_audit",
+      "vision_alignment_dapg",
+      "vision_curriculum",
+      "vision_paced_data",
+      "vision_station",
+      "vision_wide"
+    ]
+  },
+  {
+    "module": "vision_alignment_audit",
+    "source": "/home/robotis-ai/k1/k1_7dof_hx4_sapiens/vision_alignment_audit.py",
+    "destination": "runtime/k1/vision_alignment_audit.py",
+    "source_sha256": "5be9a5cdc7a9dfd44c28df1a63a16cfcc4bb7dde16db0a575fd4faca9bfab877",
+    "dependencies": [
+      "vision_alignment_dapg",
+      "vision_curriculum",
+      "vision_station",
+      "vision_wide"
+    ]
+  },
+  {
+    "module": "vision_contact_gate",
+    "source": "/home/robotis-ai/k1/k1_7dof_hx4_sapiens/vision_contact_gate.py",
+    "destination": "runtime/k1/vision_contact_gate.py",
+    "source_sha256": "7c0e301f4161889a44dce962fddf608578a6dae2ba5b689b260118ff6936144d",
+    "dependencies": [
+      "vision_alignment_engagement",
+      "vision_linked",
+      "vision_pacing",
+      "vision_station"
+    ]
+  },
+  {
+    "module": "vision_alignment_engagement",
+    "source": "/home/robotis-ai/k1/k1_7dof_hx4_sapiens/vision_alignment_engagement.py",
+    "destination": "runtime/k1/vision_alignment_engagement.py",
+    "source_sha256": "dbd7102a8d9a49ef801251fd1705782e917a57ddaaf31dbab09b0e6f1ca512a0",
+    "dependencies": [
+      "vision_alignment_dapg",
+      "vision_station"
+    ]
+  },
+  {
+    "module": "vision_contact_calibrate",
+    "source": "/home/robotis-ai/k1/k1_7dof_hx4_sapiens/vision_contact_calibrate.py",
+    "destination": "runtime/k1/vision_contact_calibrate.py",
+    "source_sha256": "ae1e35b2513c87b0d93af3b41de1baff8863ccaa31c7651e7f4cf457be33aeee",
+    "dependencies": [
+      "vision_contact_analysis",
+      "vision_contact_gate",
+      "vision_guard",
+      "vision_linked",
+      "vision_paced_status"
+    ]
+  },
+  {
+    "module": "vision_contact_analysis",
+    "source": "/home/robotis-ai/k1/k1_7dof_hx4_sapiens/vision_contact_analysis.py",
+    "destination": "runtime/k1/vision_contact_analysis.py",
+    "source_sha256": "7c57793870108f1ead6bc8d1be7af415a209b09ee3e5f975e21d37b1deaa89b6",
+    "dependencies": [
+      "vision_guard",
+      "vision_paced_status"
+    ]
+  },
+  {
+    "module": "vision_vector",
+    "source": "/home/robotis-ai/k1/k1_7dof_hx4_sapiens/vision_vector.py",
+    "destination": "runtime/k1/vision_vector.py",
+    "source_sha256": "404874522d10084062a3d3ba0f24e40f626eb3074027eac2416720a0511d987f",
+    "dependencies": [
+      "vision_active_recovery",
+      "vision_station"
+    ]
+  },
+  {
+    "module": "vision_contact_train",
+    "source": "/home/robotis-ai/k1/k1_7dof_hx4_sapiens/vision_contact_train.py",
+    "destination": "runtime/k1/vision_contact_train.py",
+    "source_sha256": "b00d64465ceadbac7a4462e6c2b9670b8bd190366f16977f34efeb15e3d38975",
+    "dependencies": [
+      "vision_contact_calibrate",
+      "vision_contact_gate",
+      "vision_contact_policy",
+      "vision_contact_run",
+      "vision_linked",
+      "vision_paced_train",
+      "vision_station"
+    ]
+  },
+  {
+    "module": "vision_contact_run",
+    "source": "/home/robotis-ai/k1/k1_7dof_hx4_sapiens/vision_contact_run.py",
+    "destination": "runtime/k1/vision_contact_run.py",
+    "source_sha256": "a18365c8ef2b1e0fe57a881e51cc9d32a9aed9a4b421928e73697a62330651ca",
+    "dependencies": [
+      "vision_active_recovery",
+      "vision_contact_gate",
+      "vision_contact_policy",
+      "vision_linked",
+      "vision_paced_release",
+      "vision_prelevel",
+      "vision_station",
+      "vision_vector"
+    ]
+  },
+  {
+    "module": "vision_resettle",
+    "source": "/home/robotis-ai/k1/k1_7dof_hx4_sapiens/vision_resettle.py",
+    "destination": "runtime/k1/vision_resettle.py",
+    "source_sha256": "b69776f67ae06b27aa18cb43c09c6742470c4deed605fa2bb8e5d0a7079d41bf",
+    "dependencies": [
+      "vision_origin_audit",
+      "vision_origin_policy",
+      "vision_origin_rollouts",
+      "vision_resettle_pose",
+      "vision_worker_stream"
+    ]
+  },
+  {
+    "module": "vision_origin_policy",
+    "source": "/home/robotis-ai/k1/k1_7dof_hx4_sapiens/vision_origin_policy.py",
+    "destination": "runtime/k1/vision_origin_policy.py",
+    "source_sha256": "4736c529b2d00a4260d3b9f8121ccc59b6d1bbf40fa38a1138f0b2d2cc6ae85b",
+    "dependencies": [
+      "vision_active_recovery",
+      "vision_origin_audit",
+      "vision_origin_reference",
+      "vision_pacing",
+      "vision_residual"
+    ]
+  },
+  {
+    "module": "vision_origin_reference",
+    "source": "/home/robotis-ai/k1/k1_7dof_hx4_sapiens/vision_origin_reference.py",
+    "destination": "runtime/k1/vision_origin_reference.py",
+    "source_sha256": "4bce19c45ec63e64734a2a56b7886a0f3b19a780f68027108230db02b4671b04",
+    "dependencies": [
+      "vision_fixed",
+      "vision_grasp",
+      "vision_origin_audit",
+      "vision_station"
+    ]
+  },
+  {
+    "module": "vision_origin_rollouts",
+    "source": "/home/robotis-ai/k1/k1_7dof_hx4_sapiens/vision_origin_rollouts.py",
+    "destination": "runtime/k1/vision_origin_rollouts.py",
+    "source_sha256": "c3e545e9a1fc1875d6d2c2bdd937c59480bacc8842e68aef7b14e9c0e98060da",
+    "dependencies": [
+      "vision_grasp",
+      "vision_origin_audit",
+      "vision_origin_policy",
+      "vision_station",
+      "vision_wide"
+    ]
+  },
+  {
+    "module": "vision_resettle_pose",
+    "source": "/home/robotis-ai/k1/k1_7dof_hx4_sapiens/vision_resettle_pose.py",
+    "destination": "runtime/k1/vision_resettle_pose.py",
+    "source_sha256": "cab5d9279db3ad2ba581175f368566ec7caeae6fb983ea0f8d8bb23b9f2467fc",
+    "dependencies": [
+      "vision_active_recovery",
+      "vision_alignment_policy",
+      "vision_fixed",
+      "vision_grasp_pose_control"
+    ]
+  },
+  {
+    "module": "vision_halfcup_policy",
+    "source": "/home/robotis-ai/k1/k1_7dof_hx4_sapiens/vision_halfcup_policy.py",
+    "destination": "runtime/k1/vision_halfcup_policy.py",
+    "source_sha256": "de6424c00d5a7800122f8840ce0df9e4bd09b08e43b5b1ee4fc15f132b4b36fe",
+    "dependencies": [
+      "vision_halfcup",
+      "vision_mirror_compare",
+      "vision_mirror_credit",
+      "vision_mirror_ppo",
+      "vision_worker_stream"
+    ]
+  },
+  {
+    "module": "vision_mirror_ppo",
+    "source": "/home/robotis-ai/k1/k1_7dof_hx4_sapiens/vision_mirror_ppo.py",
+    "destination": "runtime/k1/vision_mirror_ppo.py",
+    "source_sha256": "953be5c5970fe02d6216cf1aedef205efb29ad8318888a1c8cc9ff66e71658e2",
+    "dependencies": [
+      "vision_mirror_bc",
+      "vision_origin_audit",
+      "vision_resettle",
+      "vision_resettle_eval",
+      "vision_resettle_tracking",
+      "vision_station"
+    ]
+  },
+  {
+    "module": "vision_resettle_eval",
+    "source": "/home/robotis-ai/k1/k1_7dof_hx4_sapiens/vision_resettle_eval.py",
+    "destination": "runtime/k1/vision_resettle_eval.py",
+    "source_sha256": "59b082eeb8abbcc301a1472d899ccf5af365f47f115a0932fd1aa5dcf105d032",
+    "dependencies": [
+      "vision_origin_audit",
+      "vision_origin_reference",
+      "vision_origin_rollouts",
+      "vision_resettle",
+      "vision_resettle_pose",
+      "vision_resettle_tracking",
+      "vision_station"
+    ]
+  },
+  {
+    "module": "vision_resettle_tracking",
+    "source": "/home/robotis-ai/k1/k1_7dof_hx4_sapiens/vision_resettle_tracking.py",
+    "destination": "runtime/k1/vision_resettle_tracking.py",
+    "source_sha256": "b78d0bb29a57d8815556ef0cbe80921c566ab5bc06909f1f3ed5d3ee9148934b",
+    "dependencies": [
+      "vision_grasp"
+    ]
+  },
+  {
+    "module": "vision_mirror_bc",
+    "source": "/home/robotis-ai/k1/k1_7dof_hx4_sapiens/vision_mirror_bc.py",
+    "destination": "runtime/k1/vision_mirror_bc.py",
+    "source_sha256": "33871a49163890500960a04d635eb21eea463eef791b8a1a450a3495304e3588",
+    "dependencies": [
+      "vision_fixed",
+      "vision_guard"
+    ]
+  },
+  {
+    "module": "vision_halfcup",
+    "source": "/home/robotis-ai/k1/k1_7dof_hx4_sapiens/vision_halfcup.py",
+    "destination": "runtime/k1/vision_halfcup.py",
+    "source_sha256": "603a7cfb189d53055b87e49d0f350cfc97af81167e8b5b9088a6a90112ce7029",
+    "dependencies": [
+      "vision_env",
+      "vision_metered_pour",
+      "vision_metered_surface",
+      "vision_mirror_collect",
+      "vision_mirror_last",
+      "vision_mirror_repair",
+      "vision_worker_stream",
+      "water_surface"
+    ],
+    "implementation": "data/generation/metered.py"
+  },
+  {
+    "module": "vision_mirror_collect",
+    "source": "/home/robotis-ai/k1/k1_7dof_hx4_sapiens/vision_mirror_collect.py",
+    "destination": "runtime/k1/vision_mirror_collect.py",
+    "source_sha256": "20f69b6fcd3beb16b48f2895b5f8c0032ccdc6ca2ac07ff0e87a4f3625b08baa",
+    "dependencies": [
+      "vision_balanced_demos",
+      "water_contact"
+    ]
+  },
+  {
+    "module": "vision_balanced_demos",
+    "source": "/home/robotis-ai/k1/k1_7dof_hx4_sapiens/vision_balanced_demos.py",
+    "destination": "runtime/k1/vision_balanced_demos.py",
+    "source_sha256": "6cce4bb4f543179839276661d6bd0c36428162064d0e190b192eb8699615bd8b",
+    "dependencies": [
+      "vision_fixed",
+      "vision_grasp",
+      "vision_origin_audit",
+      "vision_origin_policy",
+      "vision_resettle_eval",
+      "vision_station",
+      "vision_wide"
+    ]
+  },
+  {
+    "module": "vision_mirror_repair",
+    "source": "/home/robotis-ai/k1/k1_7dof_hx4_sapiens/vision_mirror_repair.py",
+    "destination": "runtime/k1/vision_mirror_repair.py",
+    "source_sha256": "0a0d60f1a0c65677d3ba4e679a451ecddf83e0c9351944856ba7522e3f150bbe",
+    "dependencies": [
+      "vision_mirror_collect",
+      "vision_mirror_servo",
+      "vision_motion"
+    ]
+  },
+  {
+    "module": "vision_mirror_servo",
+    "source": "/home/robotis-ai/k1/k1_7dof_hx4_sapiens/vision_mirror_servo.py",
+    "destination": "runtime/k1/vision_mirror_servo.py",
+    "source_sha256": "2002d44597cbb0e063f6007c5ab5582c61c4922802637635ebb9ab4bf7f23359",
+    "dependencies": [
+      "vision_grasp",
+      "vision_mirror_ik",
+      "vision_mirror_repair",
+      "vision_residual",
+      "water_scene"
+    ]
+  },
+  {
+    "module": "vision_mirror_ik",
+    "source": "/home/robotis-ai/k1/k1_7dof_hx4_sapiens/vision_mirror_ik.py",
+    "destination": "runtime/k1/vision_mirror_ik.py",
+    "source_sha256": "d4a7f8eccb5b0c2349fc5ba7a6f383a71fe8d7b3cd7d207b14d23056212fb7b0",
+    "dependencies": [
+      "water_task"
+    ]
+  },
+  {
+    "module": "vision_mirror_last",
+    "source": "/home/robotis-ai/k1/k1_7dof_hx4_sapiens/vision_mirror_last.py",
+    "destination": "runtime/k1/vision_mirror_last.py",
+    "source_sha256": "5b0c4be3d3567b7bf3e54976a3dace42d80fa7a34ff445aefb7120868dd3400c",
+    "dependencies": [
+      "vision_mirror_collect",
+      "vision_resettle_tracking"
+    ]
+  },
+  {
+    "module": "vision_metered_pour",
+    "source": "/home/robotis-ai/k1/k1_7dof_hx4_sapiens/vision_metered_pour.py",
+    "destination": "runtime/k1/vision_metered_pour.py",
+    "source_sha256": "3d51c0653534115f4ac33a7ff844986b780be690aeb349d6acb6da0b528a7429",
+    "dependencies": [
+      "vision_mirror_collect",
+      "vision_mirror_repair",
+      "vision_pacing"
+    ]
+  },
+  {
+    "module": "vision_metered_surface",
+    "source": "/home/robotis-ai/k1/k1_7dof_hx4_sapiens/vision_metered_surface.py",
+    "destination": "runtime/k1/vision_metered_surface.py",
+    "source_sha256": "5c6dd1b8bc9d6c9c11304c48173b3383c811f3fbbf2adb8d0cfaf3f2c9ffb58c",
+    "dependencies": [
+      "water_scene",
+      "water_surface"
+    ]
+  },
+  {
+    "module": "vision_mirror_compare",
+    "source": "/home/robotis-ai/k1/k1_7dof_hx4_sapiens/vision_mirror_compare.py",
+    "destination": "runtime/k1/vision_mirror_compare.py",
+    "source_sha256": "325ee3c3f87dc38b3980aff430aab55ce64f07bdd8dba0e27a6550805b8b789b",
+    "dependencies": [
+      "vision_mirror_ppo"
+    ]
+  },
+  {
+    "module": "vision_mirror_credit",
+    "source": "/home/robotis-ai/k1/k1_7dof_hx4_sapiens/vision_mirror_credit.py",
+    "destination": "runtime/k1/vision_mirror_credit.py",
+    "source_sha256": "6c427c68af6988c74816617aa07dbc59b363a0af3223c444fea19874366705f6",
+    "dependencies": [
+      "vision_mirror_ppo",
+      "vision_mirror_recovery"
+    ]
+  },
+  {
+    "module": "vision_mirror_recovery",
+    "source": "/home/robotis-ai/k1/k1_7dof_hx4_sapiens/vision_mirror_recovery.py",
+    "destination": "runtime/k1/vision_mirror_recovery.py",
+    "source_sha256": "898b094b0dce98036f012d47edc3134dba417bb74e007ea97cda4d3f238fb83b",
+    "dependencies": [
+      "vision_active_recovery",
+      "vision_contact_gate",
+      "vision_mirror_bias",
+      "vision_mirror_ppo",
+      "vision_resettle_gate"
+    ]
+  },
+  {
+    "module": "vision_mirror_bias",
+    "source": "/home/robotis-ai/k1/k1_7dof_hx4_sapiens/vision_mirror_bias.py",
+    "destination": "runtime/k1/vision_mirror_bias.py",
+    "source_sha256": "7384fdfa05895e9a487d06fc47937c9bc66c4ccb7cf8fb55885049df941af02e",
+    "dependencies": [
+      "vision_guard"
+    ]
+  },
+  {
+    "module": "vision_resettle_gate",
+    "source": "/home/robotis-ai/k1/k1_7dof_hx4_sapiens/vision_resettle_gate.py",
+    "destination": "runtime/k1/vision_resettle_gate.py",
+    "source_sha256": "1f6233e9e1cc0b0c200d14314485f377bbc905110fff7a4596ffe6c0253e1b09",
+    "dependencies": [
+      "vision_contact_calibrate",
+      "vision_origin_audit",
+      "vision_station"
+    ]
+  },
+  {
+    "module": "vision_halfcup_publish",
+    "source": "/home/robotis-ai/k1/k1_7dof_hx4_sapiens/vision_halfcup_publish.py",
+    "destination": "runtime/k1/vision_halfcup_publish.py",
+    "source_sha256": "bb7f035223b9c0e795e204bb03afafd855472eae71c7337c09d78d5d9f412f51",
+    "dependencies": [
+      "vision_guard"
+    ],
+    "implementation": "data/generation/publish.py"
+  },
+  {
+    "module": "vision_half_angle",
+    "source": "/home/robotis-ai/k1/k1_7dof_hx4_sapiens/vision_half_angle.py",
+    "destination": "runtime/k1/vision_half_angle.py",
+    "source_sha256": "ddf3ab2a260d1e6f236b5d57c600ebf6c55ad09b6e996db09b0db1bb03380b2c",
+    "dependencies": [
+      "vision_angle_fit",
+      "vision_angle_student",
+      "vision_half_joint",
+      "vision_half_match"
+    ],
+    "implementation": "policy/pipeline.py"
+  },
+  {
+    "module": "vision_half_match",
+    "source": "/home/robotis-ai/k1/k1_7dof_hx4_sapiens/vision_half_match.py",
+    "destination": "runtime/k1/vision_half_match.py",
+    "source_sha256": "3c99dd5eed877dfd3331330ee3d8e9243d69fc90646410dfa5f9379279a187d8",
+    "dependencies": [
+      "dapg",
+      "vision_halfcup_policy",
+      "vision_worker_stream"
+    ]
+  },
+  {
+    "module": "vision_half_joint",
+    "source": "/home/robotis-ai/k1/k1_7dof_hx4_sapiens/vision_half_joint.py",
+    "destination": "runtime/k1/vision_half_joint.py",
+    "source_sha256": "080f5d93bd6fd17d9117b76132226f807c8dd3da32650b16d60f362dcfc1e770",
+    "dependencies": [
+      "vision_half_match",
+      "vision_half_temporal",
+      "vision_joint_load"
+    ]
+  },
+  {
+    "module": "vision_joint_load",
+    "source": "/home/robotis-ai/k1/k1_7dof_hx4_sapiens/vision_joint_load.py",
+    "destination": "runtime/k1/vision_joint_load.py",
+    "source_sha256": "f66fdc7a3332ef793b95d34c6a57202d4cba4a2a97c7288039956add2acac63a",
+    "dependencies": []
+  },
+  {
+    "module": "vision_half_temporal",
+    "source": "/home/robotis-ai/k1/k1_7dof_hx4_sapiens/vision_half_temporal.py",
+    "destination": "runtime/k1/vision_half_temporal.py",
+    "source_sha256": "3edd55eaf38862b0a2833a669300c4142ab8268c4703b40517802ad225d84ffc",
+    "dependencies": [
+      "vision_half_match",
+      "vision_touch_window"
+    ]
+  },
+  {
+    "module": "vision_touch_window",
+    "source": "/home/robotis-ai/k1/k1_7dof_hx4_sapiens/vision_touch_window.py",
+    "destination": "runtime/k1/vision_touch_window.py",
+    "source_sha256": "47b93f6701f568dda53dd3c5beda078b2490d0673146190e2eb8c3d541571327",
+    "dependencies": []
+  },
+  {
+    "module": "vision_angle_student",
+    "source": "/home/robotis-ai/k1/k1_7dof_hx4_sapiens/vision_angle_student.py",
+    "destination": "runtime/k1/vision_angle_student.py",
+    "source_sha256": "9927f2e35b664382f2606841bfd27c30843c220515b4f87ddd74ac47e5599f40",
+    "dependencies": [
+      "vision_angle_collect",
+      "vision_angle_fit",
+      "vision_half_joint",
+      "vision_half_match"
+    ]
+  },
+  {
+    "module": "vision_angle_collect",
+    "source": "/home/robotis-ai/k1/k1_7dof_hx4_sapiens/vision_angle_collect.py",
+    "destination": "runtime/k1/vision_angle_collect.py",
+    "source_sha256": "42bb8df9ba31367b82276b2e50cfde985631be054c7bf52271b700a9e0a6a973",
+    "dependencies": [
+      "vision_half_joint",
+      "vision_half_match",
+      "vision_origin_audit"
+    ],
+    "implementation": "data/generation/label_angle.py"
+  },
+  {
+    "module": "vision_angle_fit",
+    "source": "/home/robotis-ai/k1/k1_7dof_hx4_sapiens/vision_angle_fit.py",
+    "destination": "runtime/k1/vision_angle_fit.py",
+    "source_sha256": "63df8bbf88d34b9322dff3007c2b49e5c7e72b3e4c11eea6ee0caf47b2df36e3",
+    "dependencies": []
+  }
+]

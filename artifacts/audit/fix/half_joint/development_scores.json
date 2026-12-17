@@ -1,0 +1,124 @@
+{
+  "0": {
+    "ppo": {
+      "static": {
+        "reference": {
+          "n": 48,
+          "approach": 36,
+          "seat": 7,
+          "seal": 7,
+          "complete": 7,
+          "left": 6,
+          "right": 1,
+          "within_volume": 37
+        },
+        "gains": 2,
+        "losses": 3,
+        "delta_pp": -2.083333333333333,
+        "paired_layout_ci95": [
+          -8.333333333333332,
+          4.166666666666666
+        ],
+        "joint_load": {
+          "n": 48,
+          "approach": 36,
+          "seat": 6,
+          "seal": 6,
+          "complete": 6,
+          "left": 5,
+          "right": 1,
+          "within_volume": 37
+        }
+      },
+      "touch_history": {
+        "reference": {
+          "n": 48,
+          "approach": 36,
+          "seat": 6,
+          "seal": 5,
+          "complete": 5,
+          "left": 5,
+          "right": 0,
+          "within_volume": 37
+        },
+        "gains": 4,
+        "losses": 3,
+        "delta_pp": 2.083333333333333,
+        "paired_layout_ci95": [
+          -6.25,
+          10.416666666666668
+        ],
+        "joint_load": {
+          "n": 48,
+          "approach": 36,
+          "seat": 6,
+          "seal": 6,
+          "complete": 6,
+          "left": 5,
+          "right": 1,
+          "within_volume": 37
+        }
+      }
+    },
+    "dapg": {
+      "static": {
+        "reference": {
+          "n": 48,
+          "approach": 36,
+          "seat": 6,
+          "seal": 6,
+          "complete": 6,
+          "left": 5,
+          "right": 1,
+          "within_volume": 37
+        },
+        "gains": 3,
+        "losses": 3,
+        "delta_pp": 0.0,
+        "paired_layout_ci95": [
+          -10.416666666666668,
+          10.416666666666668
+        ],
+        "joint_load": {
+          "n": 48,
+          "approach": 36,
+          "seat": 7,
+          "seal": 6,
+          "complete": 6,
+          "left": 5,
+          "right": 1,
+          "within_volume": 37
+        }
+      },
+      "touch_history": {
+        "reference": {
+          "n": 48,
+          "approach": 36,
+          "seat": 5,
+          "seal": 5,
+          "complete": 5,
+          "left": 4,
+          "right": 1,
+          "within_volume": 37
+        },
+        "gains": 2,
+        "losses": 1,
+        "delta_pp": 2.083333333333333,
+        "paired_layout_ci95": [
+          -4.166666666666666,
+          8.333333333333332
+        ],
+        "joint_load": {
+          "n": 48,
+          "approach": 36,
+          "seat": 7,
+          "seal": 6,
+          "complete": 6,
+          "left": 5,
+          "right": 1,
+          "within_volume": 37
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,230 @@
+{
+  "model": "response_policy/frozen_00001.pt",
+  "sha256": "18c3f30f53140c24f28ed0462078a9db1655da4bfd6e50075dacfb0bd9747b58",
+  "calibration_sha256": "ec3495a722ad2cc6438885afcfafbbca1dd1c10fa630fcdbe9af5f3364fb64a7",
+  "panels": {
+    "matched": {
+      "metrics": {
+        "reference": {
+          "n": 24,
+          "approached": 20,
+          "seated": 1,
+          "sealed": 1,
+          "completed": 1,
+          "position_contact": 2,
+          "angle_contact": 4
+        },
+        "candidate": {
+          "n": 24,
+          "approached": 21,
+          "seated": 2,
+          "sealed": 2,
+          "completed": 2,
+          "position_contact": 7,
+          "angle_contact": 5
+        },
+        "sim_pose_diagnostic": {
+          "n": 24,
+          "approached": 21,
+          "seated": 12,
+          "sealed": 9,
+          "completed": 9,
+          "position_contact": 13,
+          "angle_contact": 18
+        }
+      },
+      "paired": {
+        "layouts": 12,
+        "candidate_only": 2,
+        "reference_only": 1,
+        "ties": 21,
+        "layout_positive_negative": [
+          2,
+          1
+        ],
+        "one_sided_p": 0.5
+      },
+      "prefix_identical": 21,
+      "prefix_pairs": 21
+    },
+    "independent": {
+      "metrics": {
+        "reference": {
+          "n": 24,
+          "approached": 20,
+          "seated": 1,
+          "sealed": 1,
+          "completed": 1,
+          "position_contact": 4,
+          "angle_contact": 5
+        },
+        "candidate": {
+          "n": 24,
+          "approached": 21,
+          "seated": 4,
+          "sealed": 4,
+          "completed": 4,
+          "position_contact": 5,
+          "angle_contact": 6
+        }
+      },
+      "paired": {
+        "layouts": 12,
+        "candidate_only": 3,
+        "reference_only": 0,
+        "ties": 21,
+        "layout_positive_negative": [
+          3,
+          0
+        ],
+        "one_sided_p": 0.125
+      },
+      "prefix_identical": 21,
+      "prefix_pairs": 21
+    },
+    "locked": {
+      "metrics": {
+        "reference": {
+          "n": 48,
+          "approached": 37,
+          "seated": 1,
+          "sealed": 1,
+          "completed": 1,
+          "position_contact": 2,
+          "angle_contact": 5
+        },
+        "candidate": {
+          "n": 48,
+          "approached": 37,
+          "seated": 5,
+          "sealed": 5,
+          "completed": 5,
+          "position_contact": 10,
+          "angle_contact": 13
+        }
+      },
+      "paired": {
+        "layouts": 24,
+        "candidate_only": 4,
+        "reference_only": 0,
+        "ties": 44,
+        "layout_positive_negative": [
+          3,
+          0
+        ],
+        "one_sided_p": 0.125
+      },
+      "prefix_identical": 38,
+      "prefix_pairs": 38
+    }
+  },
+  "summary": {
+    "reference": {
+      "n": 72,
+      "approached": 57,
+      "seated": 2,
+      "sealed": 2,
+      "completed": 2,
+      "position_contact": 6,
+      "angle_contact": 10
+    },
+    "candidate": {
+      "n": 72,
+      "approached": 58,
+      "seated": 9,
+      "sealed": 9,
+      "completed": 9,
+      "position_contact": 15,
+      "angle_contact": 19
+    }
+  },
+  "paired_layout_test": {
+    "layouts": 36,
+    "candidate_only": 7,
+    "reference_only": 0,
+    "ties": 65,
+    "layout_positive_negative": [
+      6,
+      0
+    ],
+    "one_sided_p": 0.015625
+  },
+  "groups": {
+    "reference": {
+      "left_nominal": {
+        "n": 18,
+        "approached": 15,
+        "seated": 0,
+        "sealed": 0,
+        "completed": 0,
+        "position_contact": 2,
+        "angle_contact": 1
+      },
+      "left_disturbed": {
+        "n": 18,
+        "approached": 14,
+        "seated": 2,
+        "sealed": 2,
+        "completed": 2,
+        "position_contact": 3,
+        "angle_contact": 3
+      },
+      "right_nominal": {
+        "n": 18,
+        "approached": 16,
+        "seated": 0,
+        "sealed": 0,
+        "completed": 0,
+        "position_contact": 1,
+        "angle_contact": 4
+      },
+      "right_disturbed": {
+        "n": 18,
+        "approached": 12,
+        "seated": 0,
+        "sealed": 0,
+        "completed": 0,
+        "position_contact": 0,
+        "angle_contact": 2
+      }
+    },
+    "candidate": {
+      "left_nominal": {
+        "n": 18,
+        "approached": 15,
+        "seated": 6,
+        "sealed": 6,
+        "completed": 6,
+        "position_contact": 7,
+        "angle_contact": 8
+      },
+      "left_disturbed": {
+        "n": 18,
+        "approached": 15,
+        "seated": 3,
+        "sealed": 3,
+        "completed": 3,
+        "position_contact": 6,
+        "angle_contact": 6
+      },
+      "right_nominal": {
+        "n": 18,
+        "approached": 16,
+        "seated": 0,
+        "sealed": 0,
+        "completed": 0,
+        "position_contact": 2,
+        "angle_contact": 4
+      },
+      "right_disturbed": {
+        "n": 18,
+        "approached": 12,
+        "seated": 0,
+        "sealed": 0,
+        "completed": 0,
+        "position_contact": 0,
+        "angle_contact": 1
+      }
+    }
+  }
+}

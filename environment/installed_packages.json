@@ -1,0 +1,214 @@
+{
+  "python": "3.12",
+  "platform": "Linux x86_64, Ubuntu 24.04 baseline",
+  "distributions": [
+    {
+      "distribution": "absl-py",
+      "version": "2.5.1",
+      "file_count": 53
+    },
+    {
+      "distribution": "cuda-bindings",
+      "version": "13.3.1",
+      "file_count": 113
+    },
+    {
+      "distribution": "cuda-pathfinder",
+      "version": "1.5.6",
+      "file_count": 67
+    },
+    {
+      "distribution": "cuda-toolkit",
+      "version": "13.0.2",
+      "file_count": 4
+    },
+    {
+      "distribution": "etils",
+      "version": "1.15.0",
+      "file_count": 195
+    },
+    {
+      "distribution": "filelock",
+      "version": "3.13.1",
+      "file_count": 0
+    },
+    {
+      "distribution": "fsspec",
+      "version": "2026.9.0",
+      "file_count": 121
+    },
+    {
+      "distribution": "glfw",
+      "version": "2.11.0",
+      "file_count": 16
+    },
+    {
+      "distribution": "Jinja2",
+      "version": "3.1.2",
+      "file_count": 0
+    },
+    {
+      "distribution": "more-itertools",
+      "version": "10.2.0",
+      "file_count": 0
+    },
+    {
+      "distribution": "mujoco",
+      "version": "3.12.0",
+      "file_count": 360
+    },
+    {
+      "distribution": "networkx",
+      "version": "3.7",
+      "file_count": 1188
+    },
+    {
+      "distribution": "numpy",
+      "version": "1.26.4",
+      "file_count": 0
+    },
+    {
+      "distribution": "nvidia-cublas",
+      "version": "13.1.0.3",
+      "file_count": 15
+    },
+    {
+      "distribution": "nvidia-cuda-cupti",
+      "version": "13.0.85",
+      "file_count": 48
+    },
+    {
+      "distribution": "nvidia-cuda-nvrtc",
+      "version": "13.0.88",
+      "file_count": 11
+    },
+    {
+      "distribution": "nvidia-cuda-runtime",
+      "version": "13.0.96",
+      "file_count": 100
+    },
+    {
+      "distribution": "nvidia-cudnn-cu13",
+      "version": "9.19.0.56",
+      "file_count": 28
+    },
+    {
+      "distribution": "nvidia-cufft",
+      "version": "12.0.0.61",
+      "file_count": 12
+    },
+    {
+      "distribution": "nvidia-cufile",
+      "version": "1.15.1.6",
+      "file_count": 9
+    },
+    {
+      "distribution": "nvidia-curand",
+      "version": "10.4.0.35",
+      "file_count": 24
+    },
+    {
+      "distribution": "nvidia-cusolver",
+      "version": "12.0.4.66",
+      "file_count": 14
+    },
+    {
+      "distribution": "nvidia-cusparse",
+      "version": "12.6.3.3",
+      "file_count": 9
+    },
+    {
+      "distribution": "nvidia-cusparselt-cu13",
+      "version": "0.8.0",
+      "file_count": 8
+    },
+    {
+      "distribution": "nvidia-nccl-cu13",
+      "version": "2.28.9",
+      "file_count": 51
+    },
+    {
+      "distribution": "nvidia-nvjitlink",
+      "version": "13.0.88",
+      "file_count": 8
+    },
+    {
+      "distribution": "nvidia-nvshmem-cu13",
+      "version": "3.4.5",
+      "file_count": 65
+    },
+    {
+      "distribution": "nvidia-nvtx",
+      "version": "13.0.85",
+      "file_count": 42
+    },
+    {
+      "distribution": "packaging",
+      "version": "24.0",
+      "file_count": 0
+    },
+    {
+      "distribution": "pillow",
+      "version": "13.0.0",
+      "file_count": 237
+    },
+    {
+      "distribution": "psutil",
+      "version": "5.9.8",
+      "file_count": 0
+    },
+    {
+      "distribution": "PyOpenGL",
+      "version": "3.1.10",
+      "file_count": 5777
+    },
+    {
+      "distribution": "SciPy",
+      "version": "1.11.4",
+      "file_count": 0
+    },
+    {
+      "distribution": "setuptools",
+      "version": "68.1.2",
+      "file_count": 0
+    },
+    {
+      "distribution": "sympy",
+      "version": "1.12",
+      "file_count": 0
+    },
+    {
+      "distribution": "torch",
+      "version": "2.11.0",
+      "file_count": 14073
+    },
+    {
+      "distribution": "triton",
+      "version": "3.6.0",
+      "file_count": 468
+    },
+    {
+      "distribution": "typing_extensions",
+      "version": "4.10.0",
+      "file_count": 0
+    },
+    {
+      "distribution": "zipp",
+      "version": "1.0.0",
+      "file_count": 0
+    },
+    {
+      "distribution": "opencv-system",
+      "version": "4.6.0",
+      "file_count": 1
+    },
+    {
+      "distribution": "mpmath",
+      "version": "1.3.0",
+      "source": "system package copied into bundled runtime"
+    }
+  ],
+  "missing_distribution_metadata": [],
+  "files_copied": 16892,
+  "runtime_note": "Fully copied Python 3.12 site packages; execution uses -S, not creator virtualenv. OpenCV 4.6.0 is the exact system binary used by this task."
+}

@@ -1,0 +1,2 @@
+These STL files are the hx4_d12_right meshes mirrored in y (tools/mirror_hand_meshes.py).
+They are display stand-ins: no official left-hand HX4 mesh was found on the robot or in the repositories.

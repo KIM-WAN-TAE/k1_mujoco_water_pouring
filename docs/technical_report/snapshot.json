@@ -1,0 +1,78 @@
+{
+  "snapshot_kst": "2026-12-16T17:22:43",
+  "stages": {
+    "half_match": {
+      "ppo_test": {
+        "completed": 127,
+        "success_so_far": 9,
+        "by_hand": {
+          "right": 64,
+          "left": 63
+        }
+      },
+      "dapg_test": {
+        "completed": 127,
+        "success_so_far": 8,
+        "by_hand": {
+          "right": 64,
+          "left": 63
+        }
+      },
+      "ppo_dev_00": {
+        "completed": 0,
+        "success_so_far": 0,
+        "by_hand": {}
+      },
+      "dapg_dev_00": {
+        "completed": 48,
+        "success_so_far": 6,
+        "by_hand": {
+          "right": 24,
+          "left": 24
+        }
+      },
+      "ppo_train_00": {
+        "completed": 0,
+        "success_so_far": 0,
+        "by_hand": {}
+      }
+    },
+    "half_temporal": {
+      "ppo_test": {
+        "completed": 0,
+        "success_so_far": 0,
+        "by_hand": {}
+      },
+      "dapg_test": {
+        "completed": 0,
+        "success_so_far": 0,
+        "by_hand": {}
+      },
+      "ppo_dev_00": {
+        "completed": 37,
+        "success_so_far": 3,
+        "by_hand": {
+          "right": 18,
+          "left": 19
+        }
+      },
+      "dapg_dev_00": {
+        "completed": 36,
+        "success_so_far": 4,
+        "by_hand": {
+          "right": 18,
+          "left": 18
+        }
+      },
+      "ppo_train_00": {
+        "completed": 36,
+        "success_so_far": 2,
+        "by_hand": {
+          "right": 18,
+          "left": 18
+        }
+      }
+    }
+  },
+  "processes": "1654387  447277       30:13 ../ikea_hands/.venv/bin/python -u vision_half_match.py --response-fit --pace pour+sense\n1656215 1654387       29:47 ../ikea_hands/.venv/bin/python -u vision_half_match.py --response-fit --pace pour+sense\n1656216 1654387       29:47 ../ikea_hands/.venv/bin/python -u vision_half_match.py --response-fit --pace pour+sense\n1656218 1654387       29:47 ../ikea_hands/.venv/bin/python -u vision_half_match.py --response-fit --pace pour+sense\n1656219 1654387       29:47 ../ikea_hands/.venv/bin/python -u vision_half_match.py --response-fit --pace pour+sense\n1656221 1654387       29:47 ../ikea_hands/.venv/bin/python -u vision_half_match.py --response-fit --pace pour+sense\n1656223 1654387       29:47 ../ikea_hands/.venv/bin/python -u vision_half_match.py --response-fit --pace pour+sense\n1656224 1654387       29:47 ../ikea_hands/.venv/bin/python -u vision_half_match.py --response-fit --pace pour+sense\n1656225 1654387       29:47 ../ikea_hands/.venv/bin/python -u vision_half_match.py --response-fit --pace pour+sense\n1656227 1654387       29:47 ../ikea_hands/.venv/bin/python -u vision_half_match.py --response-fit --pace pour+sense\n1656228 1654387       29:47 ../ikea_hands/.venv/bin/python -u vision_half_match.py --response-fit --pace pour+sense\n1656229 1654387       29:47 ../ikea_hands/.venv/bin/python -u vision_half_match.py --response-fit --pace pour+sense\n1656230 1654387       29:47 ../ikea_hands/.venv/bin/python -u vision_half_match.py --response-fit --pace pour+sense\n1678642  447277       07:12 ../ikea_hands/.venv/bin/python -u vision_half_temporal.py --response-fit --pace pour+sense\n1679104 1678642       06:48 ../ikea_hands/.venv/bin/python -u vision_half_temporal.py --response-fit --pace pour+sense\n1679105 1678642       06:48 ../ikea_hands/.venv/bin/python -u vision_half_temporal.py --response-fit --pace pour+sense\n1679106 1678642       06:48 ../ikea_hands/.venv/bin/python -u vision_half_temporal.py --response-fit --pace pour+sense\n1679108 1678642       06:48 ../ikea_hands/.venv/bin/python -u vision_half_temporal.py --response-fit --pace pour+sense\n1679109 1678642       06:48 ../ikea_hands/.venv/bin/python -u vision_half_temporal.py --response-fit --pace pour+sense\n1679110 1678642       06:48 ../ikea_hands/.venv/bin/python -u vision_half_temporal.py --response-fit --pace pour+sense\n1679111 1678642       06:48 ../ikea_hands/.venv/bin/python -u vision_half_temporal.py --response-fit --pace pour+sense\n1679113 1678642       06:48 ../ikea_hands/.venv/bin/python -u vision_half_temporal.py --response-fit --pace pour+sense\n1679114 1678642       06:48 ../ikea_hands/.venv/bin/python -u vision_half_temporal.py --response-fit --pace pour+sense\n1679116 1678642       06:48 ../ikea_hands/.venv/bin/python -u vision_half_temporal.py --response-fit --pace pour+sense\n1679117 1678642       06:48 ../ikea_hands/.venv/bin/python -u vision_half_temporal.py --response-fit --pace pour+sense\n1679118 1678642       06:48 ../ikea_hands/.venv/bin/python -u vision_half_temporal.py --response-fit --pace pour+sense"
+}

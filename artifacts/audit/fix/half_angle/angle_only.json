@@ -1,0 +1,62 @@
+{
+  "ppo": {
+    "before": {
+      "n": 24,
+      "approach": 14,
+      "seat": 1,
+      "seal": 1,
+      "complete": 1,
+      "left": 0,
+      "right": 1,
+      "within_volume": 15,
+      "contact": 13,
+      "angle": 1,
+      "position": 5
+    },
+    "after": {
+      "n": 24,
+      "approach": 14,
+      "seat": 1,
+      "seal": 0,
+      "complete": 0,
+      "left": 0,
+      "right": 0,
+      "within_volume": 15,
+      "contact": 14,
+      "angle": 2,
+      "position": 7
+    },
+    "gains": 0,
+    "losses": 1
+  },
+  "dapg": {
+    "before": {
+      "n": 24,
+      "approach": 14,
+      "seat": 1,
+      "seal": 1,
+      "complete": 1,
+      "left": 0,
+      "right": 1,
+      "within_volume": 15,
+      "contact": 12,
+      "angle": 1,
+      "position": 5
+    },
+    "after": {
+      "n": 24,
+      "approach": 14,
+      "seat": 0,
+      "seal": 0,
+      "complete": 0,
+      "left": 0,
+      "right": 0,
+      "within_volume": 15,
+      "contact": 14,
+      "angle": 3,
+      "position": 7
+    },
+    "gains": 0,
+    "losses": 1
+  }
+}

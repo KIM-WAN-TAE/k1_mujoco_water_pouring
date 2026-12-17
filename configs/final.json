@@ -1,0 +1,21 @@
+{
+  "dataset": "data/water_pouring_96",
+  "episodes": 96,
+  "hands": {
+    "left": 48,
+    "right": 48
+  },
+  "training_entrypoint": "policy.train",
+  "algorithms": {
+    "ppo": "policy.ppo.train.update",
+    "dapg": "policy.dapg.train.update"
+  },
+  "runtime": "runtime/k1",
+  "current_output": "outputs/current",
+  "baseline_output": "outputs/baseline",
+  "default_workers": 4,
+  "seed": 751407,
+  "model_status": "candidate; selected.json and final independent evaluation required before promotion",
+  "external_assets": null,
+  "python": "run.sh"
+}

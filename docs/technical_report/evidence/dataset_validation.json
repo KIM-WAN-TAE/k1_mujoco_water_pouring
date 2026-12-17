@@ -1,0 +1,779 @@
+{
+  "episodes": 96,
+  "left": 48,
+  "right": 48,
+  "pairs": 48,
+  "commands": 278028,
+  "images": 69548,
+  "checks": [
+    {
+      "id": "left_0004",
+      "sha256_matches_source": true,
+      "arrays_loaded": true,
+      "finite": true,
+      "frames": 675,
+      "commands": 2698
+    },
+    {
+      "id": "right_2000",
+      "sha256_matches_source": true,
+      "arrays_loaded": true,
+      "finite": true,
+      "frames": 813,
+      "commands": 3250
+    },
+    {
+      "id": "left_0020",
+      "sha256_matches_source": true,
+      "arrays_loaded": true,
+      "finite": true,
+      "frames": 676,
+      "commands": 2702
+    },
+    {
+      "id": "right_2502",
+      "sha256_matches_source": true,
+      "arrays_loaded": true,
+      "finite": true,
+      "frames": 808,
+      "commands": 3231
+    },
+    {
+      "id": "left_0034",
+      "sha256_matches_source": true,
+      "arrays_loaded": true,
+      "finite": true,
+      "frames": 677,
+      "commands": 2708
+    },
+    {
+      "id": "right_2803",
+      "sha256_matches_source": true,
+      "arrays_loaded": true,
+      "finite": true,
+      "frames": 766,
+      "commands": 3062
+    },
+    {
+      "id": "left_0040",
+      "sha256_matches_source": true,
+      "arrays_loaded": true,
+      "finite": true,
+      "frames": 675,
+      "commands": 2700
+    },
+    {
+      "id": "right_2004",
+      "sha256_matches_source": true,
+      "arrays_loaded": true,
+      "finite": true,
+      "frames": 763,
+      "commands": 3052
+    },
+    {
+      "id": "left_0048",
+      "sha256_matches_source": true,
+      "arrays_loaded": true,
+      "finite": true,
+      "frames": 676,
+      "commands": 2701
+    },
+    {
+      "id": "right_2005",
+      "sha256_matches_source": true,
+      "arrays_loaded": true,
+      "finite": true,
+      "frames": 764,
+      "commands": 3054
+    },
+    {
+      "id": "left_0066",
+      "sha256_matches_source": true,
+      "arrays_loaded": true,
+      "finite": true,
+      "frames": 679,
+      "commands": 2715
+    },
+    {
+      "id": "right_2806",
+      "sha256_matches_source": true,
+      "arrays_loaded": true,
+      "finite": true,
+      "frames": 765,
+      "commands": 3057
+    },
+    {
+      "id": "left_1003",
+      "sha256_matches_source": true,
+      "arrays_loaded": true,
+      "finite": true,
+      "frames": 678,
+      "commands": 2710
+    },
+    {
+      "id": "right_2508",
+      "sha256_matches_source": true,
+      "arrays_loaded": true,
+      "finite": true,
+      "frames": 762,
+      "commands": 3046
+    },
+    {
+      "id": "left_1005",
+      "sha256_matches_source": true,
+      "arrays_loaded": true,
+      "finite": true,
+      "frames": 677,
+      "commands": 2708
+    },
+    {
+      "id": "right_2010",
+      "sha256_matches_source": true,
+      "arrays_loaded": true,
+      "finite": true,
+      "frames": 764,
+      "commands": 3055
+    },
+    {
+      "id": "left_1006",
+      "sha256_matches_source": true,
+      "arrays_loaded": true,
+      "finite": true,
+      "frames": 678,
+      "commands": 2711
+    },
+    {
+      "id": "right_2411",
+      "sha256_matches_source": true,
+      "arrays_loaded": true,
+      "finite": true,
+      "frames": 812,
+      "commands": 3246
+    },
+    {
+      "id": "left_1007",
+      "sha256_matches_source": true,
+      "arrays_loaded": true,
+      "finite": true,
+      "frames": 676,
+      "commands": 2702
+    },
+    {
+      "id": "right_2912",
+      "sha256_matches_source": true,
+      "arrays_loaded": true,
+      "finite": true,
+      "frames": 758,
+      "commands": 3029
+    },
+    {
+      "id": "left_1009",
+      "sha256_matches_source": true,
+      "arrays_loaded": true,
+      "finite": true,
+      "frames": 678,
+      "commands": 2712
+    },
+    {
+      "id": "right_2614",
+      "sha256_matches_source": true,
+      "arrays_loaded": true,
+      "finite": true,
+      "frames": 810,
+      "commands": 3239
+    },
+    {
+      "id": "left_1012",
+      "sha256_matches_source": true,
+      "arrays_loaded": true,
+      "finite": true,
+      "frames": 678,
+      "commands": 2711
+    },
+    {
+      "id": "right_2316",
+      "sha256_matches_source": true,
+      "arrays_loaded": true,
+      "finite": true,
+      "frames": 766,
+      "commands": 3061
+    },
+    {
+      "id": "left_1013",
+      "sha256_matches_source": true,
+      "arrays_loaded": true,
+      "finite": true,
+      "frames": 673,
+      "commands": 2691
+    },
+    {
+      "id": "right_2117",
+      "sha256_matches_source": true,
+      "arrays_loaded": true,
+      "finite": true,
+      "frames": 779,
+      "commands": 3114
+    },
+    {
+      "id": "left_1015",
+      "sha256_matches_source": true,
+      "arrays_loaded": true,
+      "finite": true,
+      "frames": 678,
+      "commands": 2710
+    },
+    {
+      "id": "right_2319",
+      "sha256_matches_source": true,
+      "arrays_loaded": true,
+      "finite": true,
+      "frames": 763,
+      "commands": 3052
+    },
+    {
+      "id": "left_1018",
+      "sha256_matches_source": true,
+      "arrays_loaded": true,
+      "finite": true,
+      "frames": 678,
+      "commands": 2710
+    },
+    {
+      "id": "right_2522",
+      "sha256_matches_source": true,
+      "arrays_loaded": true,
+      "finite": true,
+      "frames": 808,
+      "commands": 3229
+    },
+    {
+      "id": "left_1020",
+      "sha256_matches_source": true,
+      "arrays_loaded": true,
+      "finite": true,
+      "frames": 674,
+      "commands": 2694
+    },
+    {
+      "id": "right_2523",
+      "sha256_matches_source": true,
+      "arrays_loaded": true,
+      "finite": true,
+      "frames": 812,
+      "commands": 3246
+    },
+    {
+      "id": "left_1021",
+      "sha256_matches_source": true,
+      "arrays_loaded": true,
+      "finite": true,
+      "frames": 677,
+      "commands": 2705
+    },
+    {
+      "id": "right_2024",
+      "sha256_matches_source": true,
+      "arrays_loaded": true,
+      "finite": true,
+      "frames": 761,
+      "commands": 3041
+    },
+    {
+      "id": "left_1022",
+      "sha256_matches_source": true,
+      "arrays_loaded": true,
+      "finite": true,
+      "frames": 682,
+      "commands": 2728
+    },
+    {
+      "id": "right_2025",
+      "sha256_matches_source": true,
+      "arrays_loaded": true,
+      "finite": true,
+      "frames": 761,
+      "commands": 3042
+    },
+    {
+      "id": "left_1026",
+      "sha256_matches_source": true,
+      "arrays_loaded": true,
+      "finite": true,
+      "frames": 677,
+      "commands": 2705
+    },
+    {
+      "id": "right_2126",
+      "sha256_matches_source": true,
+      "arrays_loaded": true,
+      "finite": true,
+      "frames": 776,
+      "commands": 3103
+    },
+    {
+      "id": "left_1027",
+      "sha256_matches_source": true,
+      "arrays_loaded": true,
+      "finite": true,
+      "frames": 678,
+      "commands": 2710
+    },
+    {
+      "id": "right_2427",
+      "sha256_matches_source": true,
+      "arrays_loaded": true,
+      "finite": true,
+      "frames": 808,
+      "commands": 3232
+    },
+    {
+      "id": "left_1028",
+      "sha256_matches_source": true,
+      "arrays_loaded": true,
+      "finite": true,
+      "frames": 676,
+      "commands": 2702
+    },
+    {
+      "id": "right_2128",
+      "sha256_matches_source": true,
+      "arrays_loaded": true,
+      "finite": true,
+      "frames": 765,
+      "commands": 3058
+    },
+    {
+      "id": "left_1257",
+      "sha256_matches_source": true,
+      "arrays_loaded": true,
+      "finite": true,
+      "frames": 675,
+      "commands": 2699
+    },
+    {
+      "id": "right_2129",
+      "sha256_matches_source": true,
+      "arrays_loaded": true,
+      "finite": true,
+      "frames": 764,
+      "commands": 3053
+    },
+    {
+      "id": "left_4001",
+      "sha256_matches_source": true,
+      "arrays_loaded": true,
+      "finite": true,
+      "frames": 683,
+      "commands": 2731
+    },
+    {
+      "id": "right_1001",
+      "sha256_matches_source": true,
+      "arrays_loaded": true,
+      "finite": true,
+      "frames": 761,
+      "commands": 3044
+    },
+    {
+      "id": "left_4002",
+      "sha256_matches_source": true,
+      "arrays_loaded": true,
+      "finite": true,
+      "frames": 674,
+      "commands": 2694
+    },
+    {
+      "id": "right_1004",
+      "sha256_matches_source": true,
+      "arrays_loaded": true,
+      "finite": true,
+      "frames": 765,
+      "commands": 3058
+    },
+    {
+      "id": "left_4003",
+      "sha256_matches_source": true,
+      "arrays_loaded": true,
+      "finite": true,
+      "frames": 674,
+      "commands": 2696
+    },
+    {
+      "id": "right_1005",
+      "sha256_matches_source": true,
+      "arrays_loaded": true,
+      "finite": true,
+      "frames": 768,
+      "commands": 3069
+    },
+    {
+      "id": "left_4004",
+      "sha256_matches_source": true,
+      "arrays_loaded": true,
+      "finite": true,
+      "frames": 674,
+      "commands": 2694
+    },
+    {
+      "id": "right_1006",
+      "sha256_matches_source": true,
+      "arrays_loaded": true,
+      "finite": true,
+      "frames": 766,
+      "commands": 3061
+    },
+    {
+      "id": "left_4005",
+      "sha256_matches_source": true,
+      "arrays_loaded": true,
+      "finite": true,
+      "frames": 676,
+      "commands": 2701
+    },
+    {
+      "id": "right_1008",
+      "sha256_matches_source": true,
+      "arrays_loaded": true,
+      "finite": true,
+      "frames": 766,
+      "commands": 3061
+    },
+    {
+      "id": "left_4006",
+      "sha256_matches_source": true,
+      "arrays_loaded": true,
+      "finite": true,
+      "frames": 676,
+      "commands": 2702
+    },
+    {
+      "id": "right_1012",
+      "sha256_matches_source": true,
+      "arrays_loaded": true,
+      "finite": true,
+      "frames": 758,
+      "commands": 3031
+    },
+    {
+      "id": "left_4007",
+      "sha256_matches_source": true,
+      "arrays_loaded": true,
+      "finite": true,
+      "frames": 675,
+      "commands": 2697
+    },
+    {
+      "id": "right_1016",
+      "sha256_matches_source": true,
+      "arrays_loaded": true,
+      "finite": true,
+      "frames": 766,
+      "commands": 3061
+    },
+    {
+      "id": "left_4008",
+      "sha256_matches_source": true,
+      "arrays_loaded": true,
+      "finite": true,
+      "frames": 676,
+      "commands": 2702
+    },
+    {
+      "id": "right_1017",
+      "sha256_matches_source": true,
+      "arrays_loaded": true,
+      "finite": true,
+      "frames": 766,
+      "commands": 3061
+    },
+    {
+      "id": "left_4009",
+      "sha256_matches_source": true,
+      "arrays_loaded": true,
+      "finite": true,
+      "frames": 677,
+      "commands": 2705
+    },
+    {
+      "id": "right_1018",
+      "sha256_matches_source": true,
+      "arrays_loaded": true,
+      "finite": true,
+      "frames": 762,
+      "commands": 3047
+    },
+    {
+      "id": "left_4010",
+      "sha256_matches_source": true,
+      "arrays_loaded": true,
+      "finite": true,
+      "frames": 676,
+      "commands": 2701
+    },
+    {
+      "id": "right_1020",
+      "sha256_matches_source": true,
+      "arrays_loaded": true,
+      "finite": true,
+      "frames": 764,
+      "commands": 3056
+    },
+    {
+      "id": "left_4011",
+      "sha256_matches_source": true,
+      "arrays_loaded": true,
+      "finite": true,
+      "frames": 676,
+      "commands": 2701
+    },
+    {
+      "id": "right_1022",
+      "sha256_matches_source": true,
+      "arrays_loaded": true,
+      "finite": true,
+      "frames": 768,
+      "commands": 3070
+    },
+    {
+      "id": "left_4012",
+      "sha256_matches_source": true,
+      "arrays_loaded": true,
+      "finite": true,
+      "frames": 676,
+      "commands": 2704
+    },
+    {
+      "id": "right_1023",
+      "sha256_matches_source": true,
+      "arrays_loaded": true,
+      "finite": true,
+      "frames": 776,
+      "commands": 3101
+    },
+    {
+      "id": "left_4013",
+      "sha256_matches_source": true,
+      "arrays_loaded": true,
+      "finite": true,
+      "frames": 675,
+      "commands": 2700
+    },
+    {
+      "id": "right_1029",
+      "sha256_matches_source": true,
+      "arrays_loaded": true,
+      "finite": true,
+      "frames": 776,
+      "commands": 3104
+    },
+    {
+      "id": "left_4014",
+      "sha256_matches_source": true,
+      "arrays_loaded": true,
+      "finite": true,
+      "frames": 676,
+      "commands": 2701
+    },
+    {
+      "id": "right_1030",
+      "sha256_matches_source": true,
+      "arrays_loaded": true,
+      "finite": true,
+      "frames": 763,
+      "commands": 3050
+    },
+    {
+      "id": "left_4015",
+      "sha256_matches_source": true,
+      "arrays_loaded": true,
+      "finite": true,
+      "frames": 676,
+      "commands": 2702
+    },
+    {
+      "id": "right_1031",
+      "sha256_matches_source": true,
+      "arrays_loaded": true,
+      "finite": true,
+      "frames": 765,
+      "commands": 3057
+    },
+    {
+      "id": "left_4017",
+      "sha256_matches_source": true,
+      "arrays_loaded": true,
+      "finite": true,
+      "frames": 675,
+      "commands": 2700
+    },
+    {
+      "id": "right_1038",
+      "sha256_matches_source": true,
+      "arrays_loaded": true,
+      "finite": true,
+      "frames": 767,
+      "commands": 3066
+    },
+    {
+      "id": "left_4018",
+      "sha256_matches_source": true,
+      "arrays_loaded": true,
+      "finite": true,
+      "frames": 674,
+      "commands": 2696
+    },
+    {
+      "id": "right_1043",
+      "sha256_matches_source": true,
+      "arrays_loaded": true,
+      "finite": true,
+      "frames": 763,
+      "commands": 3052
+    },
+    {
+      "id": "left_4019",
+      "sha256_matches_source": true,
+      "arrays_loaded": true,
+      "finite": true,
+      "frames": 677,
+      "commands": 2706
+    },
+    {
+      "id": "right_1044",
+      "sha256_matches_source": true,
+      "arrays_loaded": true,
+      "finite": true,
+      "frames": 763,
+      "commands": 3049
+    },
+    {
+      "id": "left_4020",
+      "sha256_matches_source": true,
+      "arrays_loaded": true,
+      "finite": true,
+      "frames": 677,
+      "commands": 2706
+    },
+    {
+      "id": "right_1048",
+      "sha256_matches_source": true,
+      "arrays_loaded": true,
+      "finite": true,
+      "frames": 760,
+      "commands": 3039
+    },
+    {
+      "id": "left_4021",
+      "sha256_matches_source": true,
+      "arrays_loaded": true,
+      "finite": true,
+      "frames": 672,
+      "commands": 2685
+    },
+    {
+      "id": "right_1049",
+      "sha256_matches_source": true,
+      "arrays_loaded": true,
+      "finite": true,
+      "frames": 763,
+      "commands": 3051
+    },
+    {
+      "id": "left_4022",
+      "sha256_matches_source": true,
+      "arrays_loaded": true,
+      "finite": true,
+      "frames": 677,
+      "commands": 2706
+    },
+    {
+      "id": "right_1054",
+      "sha256_matches_source": true,
+      "arrays_loaded": true,
+      "finite": true,
+      "frames": 807,
+      "commands": 3226
+    },
+    {
+      "id": "left_4024",
+      "sha256_matches_source": true,
+      "arrays_loaded": true,
+      "finite": true,
+      "frames": 676,
+      "commands": 2701
+    },
+    {
+      "id": "right_1056",
+      "sha256_matches_source": true,
+      "arrays_loaded": true,
+      "finite": true,
+      "frames": 761,
+      "commands": 3041
+    },
+    {
+      "id": "left_4025",
+      "sha256_matches_source": true,
+      "arrays_loaded": true,
+      "finite": true,
+      "frames": 677,
+      "commands": 2705
+    },
+    {
+      "id": "right_1060",
+      "sha256_matches_source": true,
+      "arrays_loaded": true,
+      "finite": true,
+      "frames": 776,
+      "commands": 3102
+    },
+    {
+      "id": "left_4026",
+      "sha256_matches_source": true,
+      "arrays_loaded": true,
+      "finite": true,
+      "frames": 676,
+      "commands": 2702
+    },
+    {
+      "id": "right_1064",
+      "sha256_matches_source": true,
+      "arrays_loaded": true,
+      "finite": true,
+      "frames": 763,
+      "commands": 3052
+    },
+    {
+      "id": "left_4027",
+      "sha256_matches_source": true,
+      "arrays_loaded": true,
+      "finite": true,
+      "frames": 675,
+      "commands": 2700
+    },
+    {
+      "id": "right_1066",
+      "sha256_matches_source": true,
+      "arrays_loaded": true,
+      "finite": true,
+      "frames": 764,
+      "commands": 3056
+    },
+    {
+      "id": "left_4028",
+      "sha256_matches_source": true,
+      "arrays_loaded": true,
+      "finite": true,
+      "frames": 672,
+      "commands": 2688
+    },
+    {
+      "id": "right_1067",
+      "sha256_matches_source": true,
+      "arrays_loaded": true,
+      "finite": true,
+      "frames": 764,
+      "commands": 3053
+    }
+  ],
+  "replay": "Source success/verified flags and diagnostics preserved. Packaging did not rerun MuJoCo."
+}

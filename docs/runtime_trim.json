@@ -1,0 +1,1392 @@
+{
+  "retained_symbols": 348,
+  "removed_top_level_definitions": 264,
+  "removed_lines": 7823,
+  "removed": [
+    {
+      "file": "runtime/k1/vision_parallel_train.py",
+      "symbol": "run_batch",
+      "lines": 56
+    },
+    {
+      "file": "runtime/k1/vision_parallel_train.py",
+      "symbol": "run_one",
+      "lines": 10
+    },
+    {
+      "file": "runtime/k1/vision_parallel_train.py",
+      "symbol": "initialize",
+      "lines": 5
+    },
+    {
+      "file": "runtime/k1/vision_continuation.py",
+      "symbol": "test_snapshot",
+      "lines": 40
+    },
+    {
+      "file": "runtime/k1/vision_release_study.py",
+      "symbol": "run",
+      "lines": 58
+    },
+    {
+      "file": "runtime/k1/vision_active_recovery.py",
+      "symbol": "improve",
+      "lines": 72
+    },
+    {
+      "file": "runtime/k1/vision_active_recovery.py",
+      "symbol": "recovery_quality",
+      "lines": 16
+    },
+    {
+      "file": "runtime/k1/vision_active_recovery.py",
+      "symbol": "train_estimator",
+      "lines": 30
+    },
+    {
+      "file": "runtime/k1/vision_active_recovery.py",
+      "symbol": "fit",
+      "lines": 12
+    },
+    {
+      "file": "runtime/k1/vision_finger_retry.py",
+      "symbol": "initial",
+      "lines": 14
+    },
+    {
+      "file": "runtime/k1/vision_finger_retry.py",
+      "symbol": "compare",
+      "lines": 7
+    },
+    {
+      "file": "runtime/k1/vision_finger_retry.py",
+      "symbol": "evaluate",
+      "lines": 7
+    },
+    {
+      "file": "runtime/k1/vision_finger_retry.py",
+      "symbol": "start",
+      "lines": 14
+    },
+    {
+      "file": "runtime/k1/vision_finger_retry.py",
+      "symbol": "rollout",
+      "lines": 20
+    },
+    {
+      "file": "runtime/k1/vision_finger_retry.py",
+      "symbol": "init",
+      "lines": 8
+    },
+    {
+      "file": "runtime/k1/vision_origin_rollouts.py",
+      "symbol": "pilot",
+      "lines": 25
+    },
+    {
+      "file": "runtime/k1/vision_origin_rollouts.py",
+      "symbol": "fresh",
+      "lines": 5
+    },
+    {
+      "file": "runtime/k1/vision_origin_rollouts.py",
+      "symbol": "jobs",
+      "lines": 5
+    },
+    {
+      "file": "runtime/k1/vision_origin_rollouts.py",
+      "symbol": "choose",
+      "lines": 22
+    },
+    {
+      "file": "runtime/k1/vision_origin_rollouts.py",
+      "symbol": "training",
+      "lines": 35
+    },
+    {
+      "file": "runtime/k1/vision_wide_data.py",
+      "symbol": "regress",
+      "lines": 18
+    },
+    {
+      "file": "runtime/k1/vision_wide_data.py",
+      "symbol": "scenes",
+      "lines": 38
+    },
+    {
+      "file": "runtime/k1/test_ikea_peanut_mix.py",
+      "symbol": "Video",
+      "lines": 39
+    },
+    {
+      "file": "runtime/k1/test_ikea_peanut_mix.py",
+      "symbol": "Trial",
+      "lines": 284
+    },
+    {
+      "file": "runtime/k1/test_ikea_peanut_mix.py",
+      "symbol": "load_scene",
+      "lines": 25
+    },
+    {
+      "file": "runtime/k1/test_ikea_peanut_mix.py",
+      "symbol": "add_props",
+      "lines": 36
+    },
+    {
+      "file": "runtime/k1/test_ikea_peanut_mix.py",
+      "symbol": "split_pouch_mesh",
+      "lines": 65
+    },
+    {
+      "file": "runtime/k1/vision_contact_run.py",
+      "symbol": "probe",
+      "lines": 18
+    },
+    {
+      "file": "runtime/k1/vision_contact_run.py",
+      "symbol": "smoke_job",
+      "lines": 22
+    },
+    {
+      "file": "runtime/k1/vision_contact_run.py",
+      "symbol": "episode",
+      "lines": 106
+    },
+    {
+      "file": "runtime/k1/vision_contact_run.py",
+      "symbol": "reward",
+      "lines": 22
+    },
+    {
+      "file": "runtime/k1/vision_balanced_demos.py",
+      "symbol": "progress",
+      "lines": 19
+    },
+    {
+      "file": "runtime/k1/vision_balanced_demos.py",
+      "symbol": "plan",
+      "lines": 59
+    },
+    {
+      "file": "runtime/k1/vision_station.py",
+      "symbol": "choose",
+      "lines": 24
+    },
+    {
+      "file": "runtime/k1/vision_station.py",
+      "symbol": "roll",
+      "lines": 25
+    },
+    {
+      "file": "runtime/k1/vision_station.py",
+      "symbol": "initialize",
+      "lines": 9
+    },
+    {
+      "file": "runtime/k1/vision_station.py",
+      "symbol": "build_paths",
+      "lines": 80
+    },
+    {
+      "file": "runtime/k1/vision_half_joint.py",
+      "symbol": "diagnostic",
+      "lines": 44
+    },
+    {
+      "file": "runtime/k1/vision_half_joint.py",
+      "symbol": "compare",
+      "lines": 14
+    },
+    {
+      "file": "runtime/k1/vision_half_joint.py",
+      "symbol": "work",
+      "lines": 14
+    },
+    {
+      "file": "runtime/k1/vision_mirror_bias.py",
+      "symbol": "train",
+      "lines": 68
+    },
+    {
+      "file": "runtime/k1/vision_mirror_bias.py",
+      "symbol": "collect",
+      "lines": 26
+    },
+    {
+      "file": "runtime/k1/vision_station_replay.py",
+      "symbol": "replay",
+      "lines": 109
+    },
+    {
+      "file": "runtime/k1/vision_station_replay.py",
+      "symbol": "init",
+      "lines": 3
+    },
+    {
+      "file": "runtime/k1/vision_resettle_eval.py",
+      "symbol": "evaluate",
+      "lines": 84
+    },
+    {
+      "file": "runtime/k1/vision_finger_states.py",
+      "symbol": "verify",
+      "lines": 36
+    },
+    {
+      "file": "runtime/k1/vision_finger_states.py",
+      "symbol": "restore",
+      "lines": 17
+    },
+    {
+      "file": "runtime/k1/vision_finger_states.py",
+      "symbol": "prepare",
+      "lines": 48
+    },
+    {
+      "file": "runtime/k1/vision_finger_states.py",
+      "symbol": "key",
+      "lines": 2
+    },
+    {
+      "file": "runtime/k1/vision_finger_states.py",
+      "symbol": "initialize",
+      "lines": 3
+    },
+    {
+      "file": "runtime/k1/vision_finger_states.py",
+      "symbol": "plan",
+      "lines": 46
+    },
+    {
+      "file": "runtime/k1/vision_mirror_bc.py",
+      "symbol": "collect",
+      "lines": 38
+    },
+    {
+      "file": "runtime/k1/vision_mirror_bc.py",
+      "symbol": "feat",
+      "lines": 4
+    },
+    {
+      "file": "runtime/k1/vision_mirror_bc.py",
+      "symbol": "pose",
+      "lines": 7
+    },
+    {
+      "file": "runtime/k1/vision_metered_pour.py",
+      "symbol": "run",
+      "lines": 15
+    },
+    {
+      "file": "runtime/k1/vision_terminal_policy.py",
+      "symbol": "fit",
+      "lines": 75
+    },
+    {
+      "file": "runtime/k1/vision_terminal_policy.py",
+      "symbol": "probs",
+      "lines": 4
+    },
+    {
+      "file": "runtime/k1/vision_prelevel.py",
+      "symbol": "FingerLevel",
+      "lines": 89
+    },
+    {
+      "file": "runtime/k1/vision_prelevel.py",
+      "symbol": "FingerPolicy",
+      "lines": 19
+    },
+    {
+      "file": "runtime/k1/vision_prelevel.py",
+      "symbol": "summary",
+      "lines": 22
+    },
+    {
+      "file": "runtime/k1/vision_prelevel.py",
+      "symbol": "reward",
+      "lines": 16
+    },
+    {
+      "file": "runtime/k1/vision_prelevel.py",
+      "symbol": "Level",
+      "lines": 178
+    },
+    {
+      "file": "runtime/k1/vision_prelevel.py",
+      "symbol": "LevelPolicy",
+      "lines": 16
+    },
+    {
+      "file": "runtime/k1/vision_prelevel.py",
+      "symbol": "tilt_vector",
+      "lines": 4
+    },
+    {
+      "file": "runtime/k1/vision_alignment_engagement.py",
+      "symbol": "fit",
+      "lines": 90
+    },
+    {
+      "file": "runtime/k1/vision_touch_feedback.py",
+      "symbol": "train",
+      "lines": 32
+    },
+    {
+      "file": "runtime/k1/vision_touch_feedback.py",
+      "symbol": "fit",
+      "lines": 12
+    },
+    {
+      "file": "runtime/k1/vision_touch_feedback.py",
+      "symbol": "train_rows",
+      "lines": 22
+    },
+    {
+      "file": "runtime/k1/vision_touch_feedback.py",
+      "symbol": "label",
+      "lines": 14
+    },
+    {
+      "file": "runtime/k1/vision_active_touch.py",
+      "symbol": "batch",
+      "lines": 15
+    },
+    {
+      "file": "runtime/k1/vision_active_touch.py",
+      "symbol": "scenes",
+      "lines": 5
+    },
+    {
+      "file": "runtime/k1/vision_active_touch.py",
+      "symbol": "update",
+      "lines": 33
+    },
+    {
+      "file": "runtime/k1/vision_active_touch.py",
+      "symbol": "work",
+      "lines": 55
+    },
+    {
+      "file": "runtime/k1/vision_active_touch.py",
+      "symbol": "score",
+      "lines": 9
+    },
+    {
+      "file": "runtime/k1/vision_active_touch.py",
+      "symbol": "Null",
+      "lines": 5
+    },
+    {
+      "file": "runtime/k1/vision_active_touch.py",
+      "symbol": "simulate",
+      "lines": 15
+    },
+    {
+      "file": "runtime/k1/vision_active_touch.py",
+      "symbol": "initialize",
+      "lines": 6
+    },
+    {
+      "file": "runtime/k1/vision_active_touch.py",
+      "symbol": "Online",
+      "lines": 4
+    },
+    {
+      "file": "runtime/k1/vision_active_touch.py",
+      "symbol": "Active",
+      "lines": 68
+    },
+    {
+      "file": "runtime/k1/vision_active_touch.py",
+      "symbol": "fingers",
+      "lines": 6
+    },
+    {
+      "file": "runtime/k1/vision_active_touch.py",
+      "symbol": "Probe",
+      "lines": 11
+    },
+    {
+      "file": "runtime/k1/hx4_tactile.py",
+      "symbol": "robot_xml",
+      "lines": 8
+    },
+    {
+      "file": "runtime/k1/vision_curriculum.py",
+      "symbol": "summarize",
+      "lines": 13
+    },
+    {
+      "file": "runtime/k1/vision_curriculum.py",
+      "symbol": "advance",
+      "lines": 17
+    },
+    {
+      "file": "runtime/k1/vision_curriculum.py",
+      "symbol": "batch",
+      "lines": 52
+    },
+    {
+      "file": "runtime/k1/vision_curriculum.py",
+      "symbol": "load_catalog",
+      "lines": 11
+    },
+    {
+      "file": "runtime/k1/vision_curriculum.py",
+      "symbol": "init_progress",
+      "lines": 5
+    },
+    {
+      "file": "runtime/k1/vision_motion.py",
+      "symbol": "fit",
+      "lines": 85
+    },
+    {
+      "file": "runtime/k1/vision_motion.py",
+      "symbol": "calibration",
+      "lines": 22
+    },
+    {
+      "file": "runtime/k1/vision_half_match.py",
+      "symbol": "load_demos",
+      "lines": 23
+    },
+    {
+      "file": "runtime/k1/vision_precision_fit.py",
+      "symbol": "fit",
+      "lines": 147
+    },
+    {
+      "file": "runtime/k1/vision_precision_fit.py",
+      "symbol": "TrackingHistory",
+      "lines": 15
+    },
+    {
+      "file": "runtime/k1/vision_contact_gate.py",
+      "symbol": "train",
+      "lines": 41
+    },
+    {
+      "file": "runtime/k1/vision_contact_gate.py",
+      "symbol": "counts",
+      "lines": 7
+    },
+    {
+      "file": "runtime/k1/vision_alignment_response.py",
+      "symbol": "fit",
+      "lines": 84
+    },
+    {
+      "file": "runtime/k1/vision_alignment_response.py",
+      "symbol": "samples",
+      "lines": 38
+    },
+    {
+      "file": "runtime/k1/vision_improve.py",
+      "symbol": "clone",
+      "lines": 15
+    },
+    {
+      "file": "runtime/k1/water_threads.py",
+      "symbol": "make_cap",
+      "lines": 50
+    },
+    {
+      "file": "runtime/k1/vision_closing_pipeline.py",
+      "symbol": "verified_new",
+      "lines": 10
+    },
+    {
+      "file": "runtime/k1/vision_closing_pipeline.py",
+      "symbol": "summarize",
+      "lines": 35
+    },
+    {
+      "file": "runtime/k1/vision_closing_pipeline.py",
+      "symbol": "save",
+      "lines": 5
+    },
+    {
+      "file": "runtime/k1/vision_closing_pipeline.py",
+      "symbol": "batch",
+      "lines": 18
+    },
+    {
+      "file": "runtime/k1/vision_closing_pipeline.py",
+      "symbol": "worker",
+      "lines": 80
+    },
+    {
+      "file": "runtime/k1/vision_closing_pipeline.py",
+      "symbol": "training_path",
+      "lines": 5
+    },
+    {
+      "file": "runtime/k1/vision_closing_pipeline.py",
+      "symbol": "persist_demo",
+      "lines": 43
+    },
+    {
+      "file": "runtime/k1/vision_level_cycle.py",
+      "symbol": "evidence",
+      "lines": 24
+    },
+    {
+      "file": "runtime/k1/vision_level_cycle.py",
+      "symbol": "objective",
+      "lines": 17
+    },
+    {
+      "file": "runtime/k1/vision_level_cycle.py",
+      "symbol": "feedback",
+      "lines": 46
+    },
+    {
+      "file": "runtime/k1/vision_level_cycle.py",
+      "symbol": "assess",
+      "lines": 14
+    },
+    {
+      "file": "runtime/k1/vision_level_cycle.py",
+      "symbol": "initial",
+      "lines": 2
+    },
+    {
+      "file": "runtime/k1/water_task.py",
+      "symbol": "ParallelCycle",
+      "lines": 5
+    },
+    {
+      "file": "runtime/k1/vision_alignment_audit.py",
+      "symbol": "audit_pair",
+      "lines": 4
+    },
+    {
+      "file": "runtime/k1/vision_wide.py",
+      "symbol": "compare_starts",
+      "lines": 62
+    },
+    {
+      "file": "runtime/k1/vision_wide.py",
+      "symbol": "paired_score",
+      "lines": 21
+    },
+    {
+      "file": "runtime/k1/vision_wide.py",
+      "symbol": "summary",
+      "lines": 2
+    },
+    {
+      "file": "runtime/k1/vision_wide.py",
+      "symbol": "remember",
+      "lines": 23
+    },
+    {
+      "file": "runtime/k1/vision_wide.py",
+      "symbol": "execute",
+      "lines": 37
+    },
+    {
+      "file": "runtime/k1/vision_wide.py",
+      "symbol": "run",
+      "lines": 5
+    },
+    {
+      "file": "runtime/k1/vision_wide.py",
+      "symbol": "initialize",
+      "lines": 4
+    },
+    {
+      "file": "runtime/k1/vision_wide.py",
+      "symbol": "teachers",
+      "lines": 28
+    },
+    {
+      "file": "runtime/k1/vision_mirror_repair.py",
+      "symbol": "jobs_for",
+      "lines": 7
+    },
+    {
+      "file": "runtime/k1/vision_half_temporal.py",
+      "symbol": "sensitivity",
+      "lines": 20
+    },
+    {
+      "file": "runtime/k1/vision_half_temporal.py",
+      "symbol": "diagnostic",
+      "lines": 44
+    },
+    {
+      "file": "runtime/k1/vision_half_temporal.py",
+      "symbol": "work",
+      "lines": 8
+    },
+    {
+      "file": "runtime/k1/vision_half_temporal.py",
+      "symbol": "init",
+      "lines": 4
+    },
+    {
+      "file": "runtime/k1/vision_half_temporal.py",
+      "symbol": "NoChange",
+      "lines": 5
+    },
+    {
+      "file": "runtime/k1/vision_half_temporal.py",
+      "symbol": "Student",
+      "lines": 15
+    },
+    {
+      "file": "runtime/k1/vision_half_temporal.py",
+      "symbol": "Actor",
+      "lines": 12
+    },
+    {
+      "file": "runtime/k1/vision_halfcup_policy.py",
+      "symbol": "worker",
+      "lines": 7
+    },
+    {
+      "file": "runtime/k1/vision_halfcup_policy.py",
+      "symbol": "Control",
+      "lines": 7
+    },
+    {
+      "file": "runtime/k1/vision_halfcup_policy.py",
+      "symbol": "learn_volume",
+      "lines": 20
+    },
+    {
+      "file": "runtime/k1/vision_origin_reference.py",
+      "symbol": "replay",
+      "lines": 35
+    },
+    {
+      "file": "runtime/k1/vision_origin_reference.py",
+      "symbol": "init",
+      "lines": 3
+    },
+    {
+      "file": "runtime/k1/vision_finger_ppo.py",
+      "symbol": "compare",
+      "lines": 23
+    },
+    {
+      "file": "runtime/k1/vision_finger_ppo.py",
+      "symbol": "summarize",
+      "lines": 10
+    },
+    {
+      "file": "runtime/k1/vision_finger_ppo.py",
+      "symbol": "ppo",
+      "lines": 44
+    },
+    {
+      "file": "runtime/k1/vision_finger_ppo.py",
+      "symbol": "simulate",
+      "lines": 56
+    },
+    {
+      "file": "runtime/k1/vision_finger_ppo.py",
+      "symbol": "episode",
+      "lines": 10
+    },
+    {
+      "file": "runtime/k1/vision_finger_ppo.py",
+      "symbol": "inputs",
+      "lines": 6
+    },
+    {
+      "file": "runtime/k1/vision_finger_ppo.py",
+      "symbol": "init",
+      "lines": 4
+    },
+    {
+      "file": "runtime/k1/vision_linked.py",
+      "symbol": "train",
+      "lines": 57
+    },
+    {
+      "file": "runtime/k1/vision_linked.py",
+      "symbol": "compare",
+      "lines": 17
+    },
+    {
+      "file": "runtime/k1/vision_linked.py",
+      "symbol": "status",
+      "lines": 4
+    },
+    {
+      "file": "runtime/k1/vision_linked.py",
+      "symbol": "beats",
+      "lines": 7
+    },
+    {
+      "file": "runtime/k1/vision_linked.py",
+      "symbol": "summarize",
+      "lines": 5
+    },
+    {
+      "file": "runtime/k1/vision_linked.py",
+      "symbol": "refresh",
+      "lines": 10
+    },
+    {
+      "file": "runtime/k1/vision_linked.py",
+      "symbol": "draw",
+      "lines": 25
+    },
+    {
+      "file": "runtime/k1/vision_linked.py",
+      "symbol": "update",
+      "lines": 62
+    },
+    {
+      "file": "runtime/k1/vision_linked.py",
+      "symbol": "smoke",
+      "lines": 46
+    },
+    {
+      "file": "runtime/k1/vision_linked.py",
+      "symbol": "paired_jobs",
+      "lines": 7
+    },
+    {
+      "file": "runtime/k1/vision_linked.py",
+      "symbol": "episode",
+      "lines": 43
+    },
+    {
+      "file": "runtime/k1/vision_linked.py",
+      "symbol": "score",
+      "lines": 17
+    },
+    {
+      "file": "runtime/k1/vision_alignment_policy.py",
+      "symbol": "fit",
+      "lines": 96
+    },
+    {
+      "file": "runtime/k1/vision_alignment_policy.py",
+      "symbol": "add_history",
+      "lines": 6
+    },
+    {
+      "file": "runtime/k1/vision_alignment_policy.py",
+      "symbol": "original_examples",
+      "lines": 63
+    },
+    {
+      "file": "runtime/k1/vision_active_train.py",
+      "symbol": "update",
+      "lines": 94
+    },
+    {
+      "file": "runtime/k1/vision_active_train.py",
+      "symbol": "collect",
+      "lines": 17
+    },
+    {
+      "file": "runtime/k1/vision_active_train.py",
+      "symbol": "jobs_for",
+      "lines": 43
+    },
+    {
+      "file": "runtime/k1/vision_active_train.py",
+      "symbol": "evaluate",
+      "lines": 30
+    },
+    {
+      "file": "runtime/k1/vision_active_train.py",
+      "symbol": "evaluate_vector",
+      "lines": 84
+    },
+    {
+      "file": "runtime/k1/vision_active_train.py",
+      "symbol": "rollout",
+      "lines": 9
+    },
+    {
+      "file": "runtime/k1/vision_active_train.py",
+      "symbol": "init",
+      "lines": 11
+    },
+    {
+      "file": "runtime/k1/vision_origin_audit.py",
+      "symbol": "study",
+      "lines": 22
+    },
+    {
+      "file": "runtime/k1/vision_origin_audit.py",
+      "symbol": "audit",
+      "lines": 16
+    },
+    {
+      "file": "runtime/k1/vision_mirror_recovery.py",
+      "symbol": "init",
+      "lines": 3
+    },
+    {
+      "file": "runtime/k1/vision_paced_status.py",
+      "symbol": "status",
+      "lines": 75
+    },
+    {
+      "file": "runtime/k1/vision_paced_status.py",
+      "symbol": "hd_status",
+      "lines": 36
+    },
+    {
+      "file": "runtime/k1/vision_paced_status.py",
+      "symbol": "origin_status",
+      "lines": 38
+    },
+    {
+      "file": "runtime/k1/vision_paced_status.py",
+      "symbol": "linked_status",
+      "lines": 33
+    },
+    {
+      "file": "runtime/k1/water_bottle_fill.py",
+      "symbol": "render_fill",
+      "lines": 49
+    },
+    {
+      "file": "runtime/k1/water_bottle_fill.py",
+      "symbol": "remaining_ml",
+      "lines": 9
+    },
+    {
+      "file": "runtime/k1/water_bottle_fill.py",
+      "symbol": "fill",
+      "lines": 76
+    },
+    {
+      "file": "runtime/k1/water_bottle_fill.py",
+      "symbol": "cut_height",
+      "lines": 24
+    },
+    {
+      "file": "runtime/k1/water_bottle_fill.py",
+      "symbol": "mesh_ml",
+      "lines": 3
+    },
+    {
+      "file": "runtime/k1/vision_grasp.py",
+      "symbol": "calibrate",
+      "lines": 77
+    },
+    {
+      "file": "runtime/k1/vision_vector.py",
+      "symbol": "diagnostics",
+      "lines": 26
+    },
+    {
+      "file": "runtime/k1/vision_vector.py",
+      "symbol": "improve",
+      "lines": 82
+    },
+    {
+      "file": "runtime/k1/vision_vector.py",
+      "symbol": "assign_credit",
+      "lines": 48
+    },
+    {
+      "file": "runtime/k1/vision_paced_data.py",
+      "symbol": "report",
+      "lines": 37
+    },
+    {
+      "file": "runtime/k1/vision_paced_data.py",
+      "symbol": "original_plan",
+      "lines": 16
+    },
+    {
+      "file": "runtime/k1/vision_paced_data.py",
+      "symbol": "collect",
+      "lines": 64
+    },
+    {
+      "file": "runtime/k1/vision_paced_data.py",
+      "symbol": "initialize",
+      "lines": 5
+    },
+    {
+      "file": "runtime/k1/vision_paced_data.py",
+      "symbol": "Teacher",
+      "lines": 10
+    },
+    {
+      "file": "runtime/k1/vision_seat_rotation.py",
+      "symbol": "run",
+      "lines": 92
+    },
+    {
+      "file": "runtime/k1/vision_seat_rotation.py",
+      "symbol": "make_profiles",
+      "lines": 19
+    },
+    {
+      "file": "runtime/k1/vision_seat_rotation.py",
+      "symbol": "fit",
+      "lines": 20
+    },
+    {
+      "file": "runtime/k1/vision_stage_data.py",
+      "symbol": "project",
+      "lines": 19
+    },
+    {
+      "file": "runtime/k1/vision_contact_train.py",
+      "symbol": "compare",
+      "lines": 38
+    },
+    {
+      "file": "runtime/k1/vision_contact_train.py",
+      "symbol": "better",
+      "lines": 8
+    },
+    {
+      "file": "runtime/k1/vision_contact_train.py",
+      "symbol": "matched",
+      "lines": 25
+    },
+    {
+      "file": "runtime/k1/vision_contact_train.py",
+      "symbol": "make_jobs",
+      "lines": 34
+    },
+    {
+      "file": "runtime/k1/vision_contact_train.py",
+      "symbol": "counts",
+      "lines": 2
+    },
+    {
+      "file": "runtime/k1/vision_contact_train.py",
+      "symbol": "ingest",
+      "lines": 12
+    },
+    {
+      "file": "runtime/k1/vision_contact_train.py",
+      "symbol": "report",
+      "lines": 22
+    },
+    {
+      "file": "runtime/k1/vision_contact_train.py",
+      "symbol": "learn",
+      "lines": 13
+    },
+    {
+      "file": "runtime/k1/vision_contact_train.py",
+      "symbol": "by_role",
+      "lines": 9
+    },
+    {
+      "file": "runtime/k1/vision_contact_train.py",
+      "symbol": "evaluate",
+      "lines": 27
+    },
+    {
+      "file": "runtime/k1/vision_contact_train.py",
+      "symbol": "prior_fixed",
+      "lines": 12
+    },
+    {
+      "file": "runtime/k1/vision_contact_train.py",
+      "symbol": "rollout",
+      "lines": 27
+    },
+    {
+      "file": "runtime/k1/vision_contact_train.py",
+      "symbol": "dispatch",
+      "lines": 19
+    },
+    {
+      "file": "runtime/k1/vision_contact_train.py",
+      "symbol": "execute_job",
+      "lines": 5
+    },
+    {
+      "file": "runtime/k1/vision_contact_train.py",
+      "symbol": "status",
+      "lines": 4
+    },
+    {
+      "file": "runtime/k1/vision_station_gate.py",
+      "symbol": "verify",
+      "lines": 66
+    },
+    {
+      "file": "runtime/k1/vision_contact_analysis.py",
+      "symbol": "pairs",
+      "lines": 18
+    },
+    {
+      "file": "runtime/k1/vision_contact_analysis.py",
+      "symbol": "assess",
+      "lines": 25
+    },
+    {
+      "file": "runtime/k1/vision_contact_analysis.py",
+      "symbol": "predict",
+      "lines": 4
+    },
+    {
+      "file": "runtime/k1/vision_contact_analysis.py",
+      "symbol": "fit",
+      "lines": 8
+    },
+    {
+      "file": "runtime/k1/vision_alignment_dapg.py",
+      "symbol": "preserves_roles",
+      "lines": 12
+    },
+    {
+      "file": "runtime/k1/vision_alignment_dapg.py",
+      "symbol": "balance_returns",
+      "lines": 13
+    },
+    {
+      "file": "runtime/k1/vision_alignment_dapg.py",
+      "symbol": "remember_failures",
+      "lines": 19
+    },
+    {
+      "file": "runtime/k1/vision_alignment_dapg.py",
+      "symbol": "revisit_failures",
+      "lines": 13
+    },
+    {
+      "file": "runtime/k1/vision_alignment_dapg.py",
+      "symbol": "evaluate",
+      "lines": 54
+    },
+    {
+      "file": "runtime/k1/vision_alignment_dapg.py",
+      "symbol": "evaluation_signature",
+      "lines": 12
+    },
+    {
+      "file": "runtime/k1/vision_alignment_dapg.py",
+      "symbol": "summarize",
+      "lines": 10
+    },
+    {
+      "file": "runtime/k1/vision_alignment_dapg.py",
+      "symbol": "bootstrap",
+      "lines": 101
+    },
+    {
+      "file": "runtime/k1/vision_alignment_dapg.py",
+      "symbol": "grasp_groups",
+      "lines": 25
+    },
+    {
+      "file": "runtime/k1/vision_alignment_dapg.py",
+      "symbol": "status",
+      "lines": 5
+    },
+    {
+      "file": "runtime/k1/vision_alignment_dapg.py",
+      "symbol": "training_job",
+      "lines": 37
+    },
+    {
+      "file": "runtime/k1/vision_alignment_dapg.py",
+      "symbol": "outcome",
+      "lines": 52
+    },
+    {
+      "file": "runtime/k1/vision_alignment_dapg.py",
+      "symbol": "paired_rollouts",
+      "lines": 13
+    },
+    {
+      "file": "runtime/k1/vision_alignment_dapg.py",
+      "symbol": "SharedCamera",
+      "lines": 42
+    },
+    {
+      "file": "runtime/k1/vision_alignment_dapg.py",
+      "symbol": "rollout",
+      "lines": 8
+    },
+    {
+      "file": "runtime/k1/vision_alignment_dapg.py",
+      "symbol": "extract",
+      "lines": 41
+    },
+    {
+      "file": "runtime/k1/vision_search.py",
+      "symbol": "proposed",
+      "lines": 29
+    },
+    {
+      "file": "runtime/k1/vision_resettle_gate.py",
+      "symbol": "train",
+      "lines": 61
+    },
+    {
+      "file": "runtime/k1/vision_resettle_gate.py",
+      "symbol": "confusion",
+      "lines": 10
+    },
+    {
+      "file": "runtime/k1/vision_resettle_gate.py",
+      "symbol": "fit",
+      "lines": 39
+    },
+    {
+      "file": "runtime/k1/water_search.py",
+      "symbol": "run",
+      "lines": 6
+    },
+    {
+      "file": "runtime/k1/water_search.py",
+      "symbol": "screen",
+      "lines": 48
+    },
+    {
+      "file": "runtime/k1/water_search.py",
+      "symbol": "init",
+      "lines": 3
+    },
+    {
+      "file": "runtime/k1/vision_station_data.py",
+      "symbol": "anchors_from_source",
+      "lines": 20
+    },
+    {
+      "file": "runtime/k1/vision_station_data.py",
+      "symbol": "check_file",
+      "lines": 53
+    },
+    {
+      "file": "runtime/k1/vision_touch.py",
+      "symbol": "prepare",
+      "lines": 61
+    },
+    {
+      "file": "runtime/k1/vision_touch.py",
+      "symbol": "demo_features",
+      "lines": 9
+    },
+    {
+      "file": "runtime/k1/vision_mirror_ppo.py",
+      "symbol": "update",
+      "lines": 26
+    },
+    {
+      "file": "runtime/k1/vision_mirror_credit.py",
+      "symbol": "init",
+      "lines": 3
+    },
+    {
+      "file": "runtime/k1/vision_alignment_probe.py",
+      "symbol": "fit",
+      "lines": 43
+    },
+    {
+      "file": "runtime/k1/vision_grasp_pose_control.py",
+      "symbol": "rollout",
+      "lines": 17
+    },
+    {
+      "file": "runtime/k1/vision_grasp_pose_control.py",
+      "symbol": "fit",
+      "lines": 30
+    },
+    {
+      "file": "runtime/k1/vision_grasp_pose_control.py",
+      "symbol": "collect",
+      "lines": 33
+    },
+    {
+      "file": "runtime/k1/vision_grasp_pose_control.py",
+      "symbol": "init",
+      "lines": 8
+    },
+    {
+      "file": "runtime/k1/vision_paced_train.py",
+      "symbol": "refresh_misses",
+      "lines": 17
+    },
+    {
+      "file": "runtime/k1/vision_paced_train.py",
+      "symbol": "right_misses",
+      "lines": 22
+    },
+    {
+      "file": "runtime/k1/vision_paced_train.py",
+      "symbol": "beats",
+      "lines": 7
+    },
+    {
+      "file": "runtime/k1/vision_paced_train.py",
+      "symbol": "rank",
+      "lines": 7
+    },
+    {
+      "file": "runtime/k1/vision_paced_train.py",
+      "symbol": "comparison",
+      "lines": 43
+    },
+    {
+      "file": "runtime/k1/vision_paced_train.py",
+      "symbol": "evaluation_case",
+      "lines": 8
+    },
+    {
+      "file": "runtime/k1/vision_paced_train.py",
+      "symbol": "variants",
+      "lines": 50
+    },
+    {
+      "file": "runtime/k1/vision_paced_train.py",
+      "symbol": "clipped_ppo",
+      "lines": 47
+    },
+    {
+      "file": "runtime/k1/vision_paced_train.py",
+      "symbol": "sensor_errors",
+      "lines": 55
+    },
+    {
+      "file": "runtime/k1/vision_paced_train.py",
+      "symbol": "initialize_bc",
+      "lines": 63
+    },
+    {
+      "file": "runtime/k1/vision_paced_train.py",
+      "symbol": "verified_rows",
+      "lines": 45
+    },
+    {
+      "file": "runtime/k1/vision_station_train.py",
+      "symbol": "rank",
+      "lines": 5
+    },
+    {
+      "file": "runtime/k1/vision_station_train.py",
+      "symbol": "metrics",
+      "lines": 2
+    },
+    {
+      "file": "runtime/k1/vision_station_train.py",
+      "symbol": "jobs_for_training",
+      "lines": 18
+    },
+    {
+      "file": "runtime/k1/vision_station_train.py",
+      "symbol": "run",
+      "lines": 28
+    },
+    {
+      "file": "runtime/k1/vision_station_train.py",
+      "symbol": "initialize",
+      "lines": 5
+    },
+    {
+      "file": "runtime/k1/vision_station_train.py",
+      "symbol": "JointBonus",
+      "lines": 22
+    },
+    {
+      "file": "runtime/k1/vision_paced_release.py",
+      "symbol": "diagnose",
+      "lines": 70
+    },
+    {
+      "file": "simulation/core/demonstrations.py",
+      "symbol": "load_paths",
+      "lines": 13
+    },
+    {
+      "file": "simulation/core/demonstrations.py",
+      "symbol": "collect",
+      "lines": 26
+    },
+    {
+      "file": "simulation/core/demonstrations.py",
+      "symbol": "record",
+      "lines": 20
+    },
+    {
+      "file": "simulation/core/demonstrations.py",
+      "symbol": "reset_state",
+      "lines": 3
+    },
+    {
+      "file": "simulation/core/demonstrations.py",
+      "symbol": "expert",
+      "lines": 45
+    }
+  ],
+  "public_roots": {
+    "policy.common.bootstrap": [
+      "setup"
+    ],
+    "policy.train": [
+      "main"
+    ],
+    "policy.pipeline": [
+      "main"
+    ],
+    "policy.ppo.train": [
+      "update"
+    ],
+    "policy.dapg.train": [
+      "update"
+    ],
+    "policy.common.model": [
+      "Actor",
+      "BaseActor"
+    ],
+    "simulation.viewer": [
+      "main"
+    ],
+    "validation.dataset": [
+      "main"
+    ],
+    "validation.replay": [
+      "main"
+    ],
+    "validation.evaluate": [
+      "main"
+    ],
+    "validation.handoff": [
+      "main"
+    ],
+    "data.generation.collect": [
+      "main"
+    ],
+    "data.generation.publish": [
+      "publish"
+    ],
+    "data.generation.run": [
+      "main"
+    ],
+    "data.generation.label_dapg": [
+      "main"
+    ],
+    "data.generation.label_angle": [
+      "main"
+    ],
+    "data.generation.fit_angle": [
+      "main"
+    ],
+    "data.generation.relabel_angle": [
+      "main"
+    ],
+    "vision_fixed": [
+      "FixedEnv",
+      "fixed_model"
+    ],
+    "vision_halfcup": [
+      "enable_camera"
+    ]
+  },
+  "backup_outside_handoff": "/home/robotis-ai/rl_intern_archive/handoff_code_before_trim_20261216"
+}

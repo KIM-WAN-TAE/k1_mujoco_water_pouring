@@ -1,0 +1,15 @@
+{
+  "attempts": 161,
+  "physical_pass": 133,
+  "too_little": 0,
+  "too_much": 31,
+  "pairs": 48,
+  "paired_episodes": 96,
+  "verified_left": 54,
+  "verified_right": 48,
+  "min_max_ml": [
+    75.34100628437193,
+    84.82915080078627
+  ],
+  "updated": "2026-12-16 16:50:03"
+}

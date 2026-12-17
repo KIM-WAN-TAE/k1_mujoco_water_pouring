@@ -1,0 +1,20 @@
+{
+  "python": "3.12",
+  "os": "Linux x86_64 / Ubuntu 24.04 baseline",
+  "runtime": "environment/site-packages",
+  "native_libraries": "environment/lib",
+  "execution": "run.sh (Python -S; no external site-packages)",
+  "creator_environment_required": false,
+  "os_components": [
+    "Python 3.12 standard library",
+    "Linux libc/loader",
+    "installed graphics driver and display server for GUI"
+  ],
+  "versions": {
+    "numpy": "1.26.4",
+    "scipy": "1.11.4",
+    "OpenCV": "4.6.0",
+    "mujoco": "3.12.0",
+    "torch": "2.11.0+cu130"
+  }
+}

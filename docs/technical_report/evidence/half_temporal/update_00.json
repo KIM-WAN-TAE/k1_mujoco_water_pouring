@@ -1,0 +1,49 @@
+{
+  "ppo": {
+    "steps": 960,
+    "episodes": 28,
+    "epochs": 8,
+    "loss": 0.08364568650722504,
+    "nonzero": 911,
+    "mean": 0.04373012533518541,
+    "std": 0.630305167087179,
+    "mean_abs_action": 0.012527798302471638,
+    "old_logp_error": 0.0,
+    "started": 1797409092.5842826,
+    "ended": 1797409092.6533136,
+    "temporal": {
+      "actions": 960,
+      "changed_input": 960,
+      "changed_output": 960,
+      "mean_abs_shift": 0.0011572674848139286,
+      "by_hand": [
+        0.000725401914678514,
+        0.0017292540287598968
+      ]
+    }
+  },
+  "dapg": {
+    "accepted": true,
+    "kl": 0.004819056484848261,
+    "step_scale": 1.0,
+    "demo_weight": 0.1,
+    "steps": 960,
+    "expert_steps": 527,
+    "verified_kl": 0.004819057881832123,
+    "old_logp_error": 0.0,
+    "critic_loss": 0.4066919684410095,
+    "mean_shift": 0.008444931358098984,
+    "started": 1797409092.6615968,
+    "ended": 1797409092.6947522,
+    "temporal": {
+      "actions": 960,
+      "changed_input": 960,
+      "changed_output": 960,
+      "mean_abs_shift": 0.002728639403358102,
+      "by_hand": [
+        0.00198868615552783,
+        0.0037086743395775557
+      ]
+    }
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "complete": true,
+  "requested": 2,
+  "accepted": 2,
+  "rejected": [],
+  "files": [
+    {
+      "success": true,
+      "seat": 1719,
+      "closed": 2358,
+      "end_tick": 2698,
+      "caught_ml": 80.73425683526696,
+      "spilled_ml": 0.0,
+      "max_cup_motion_m": 2.3789141035231174e-05,
+      "windows": {
+        "contact": 57,
+        "position_contact": 3,
+        "angle_contact": 57,
+        "both_contact": 3,
+        "closest_factor": 0.8595013635590596
+      },
+      "id": "left_0004",
+      "scene": {
+        "id": "new_1727238151",
+        "seed": 693448688,
+        "placement": [
+          0.30408605720537807,
+          -0.629382761817058,
+          0.25896613017487274,
+          -0.5631556255146637
+        ],
+        "hand": "left",
+        "domain": "random",
+        "split": "train"
+      },
+      "policy_seed": 66104001,
+      "hand": "left",
+      "split": "train",
+      "source": "teacher",
+      "stress": false,
+      "placement": [
+        0.30408605720537807,
+        -0.629382761817058,
+        0.25896613017487274,
+        -0.5631556255146637
+      ],
+      "file": "data/left_0004.npz",
+      "sha256": "d1af207225605532559647a019239b895b04a55e7d5239e28303a8e6506071c1",
+      "full_hash": "efef8d1cf49e030edc33fefc2d487805508401a38c1eb836d46ddda4cc2d6b06",
+      "release_step": 15289,
+      "images": 675,
+      "commands": 2698,
+      "verified": true,
+      "cut": 128,
+      "pair": 0,
+      "generation": "halfcup_00"
+    },
+    {
+      "success": true,
+      "seat": 1795,
+      "closed": 2910,
+      "end_tick": 3250,
+      "caught_ml": 79.42375580518323,
+      "spilled_ml": 0.0,
+      "max_cup_motion_m": 2.3854970606911845e-05,
+      "windows": {
+        "contact": 59,
+        "position_contact": 3,
+        "angle_contact": 37,
+        "both_contact": 3,
+        "closest_factor": 0.8498057912500719
+      },
+      "id": "right_2000",
+      "scene": {
+        "id": "new_1727238151",
+        "seed": 693448688,
+        "placement": [
+          0.30408605720537807,
+          -0.629382761817058,
+          0.25896613017487274,
+          -0.5631556255146637
+        ],
+        "hand": "right",
+        "domain": "random",
+        "split": "train"
+      },
+      "policy_seed": 66104001,
+      "hand": "right",
+      "split": "train",
+      "source": "teacher",
+      "stress": false,
+      "placement": [
+        0.30408605720537807,
+        -0.629382761817058,
+        0.25896613017487274,
+        -0.5631556255146637
+      ],
+      "file": "data/right_2000.npz",
+      "sha256": "91af866dbbba260ee8b25bd66028e52b24b5fadec7721ba1742c345763b050c3",
+      "full_hash": "81507c45c4f880e523955c68d77dcd42e1b0054ea397d95dda797846b5e57644",
+      "release_step": 14912,
+      "images": 813,
+      "commands": 3250,
+      "verified": true,
+      "cut": 108,
+      "pair": 0,
+      "generation": "halfcup_00"
+    }
+  ]
+}

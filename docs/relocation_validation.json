@@ -1,0 +1,60 @@
+{
+  "started": "2026-12-16T18:19:32",
+  "original": "/home/robotis-ai/K1_water_RL_handoff",
+  "temporary_location": "/home/robotis-ai/.K1_handoff_relocation_test",
+  "checks": [
+    {
+      "command": [
+        "./run.sh",
+        "doctor",
+        "--full"
+      ],
+      "returncode": 0,
+      "stdout": "{\n  \"time\": \"2026-12-16T18:19:34\",\n  \"project\": \"/home/robotis-ai/.K1_handoff_relocation_test\",\n  \"status\": \"PASS\",\n  \"episodes\": 96,\n  \"model_nq\": 62,\n  \"model_nu\": 39,\n  \"broken_links\": [],\n  \"external_links\": [],\n  \"python_site_packages_outside_bundle\": [],\n  \"full_inputs\": true,\n  \"bc_examples\": 3848,\n  \"dapg_examples\": 527\n}\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "./run.sh",
+        "check",
+        "--hash"
+      ],
+      "returncode": 0,
+      "stdout": "{\"episodes\": 96, \"paired_layouts\": 48, \"left\": 48, \"right\": 48, \"raw_hashes_checked\": true, \"status\": \"PASS\"}\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "./run.sh",
+        "view",
+        "--headless",
+        "--output",
+        "outputs/relocated_environment.png"
+      ],
+      "returncode": 0,
+      "stdout": "/home/robotis-ai/.K1_handoff_relocation_test/outputs/relocated_environment.png\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "./run.sh",
+        "evaluate",
+        "--algorithm",
+        "ppo",
+        "--checkpoint",
+        "outputs/current/ppo_00.pt",
+        "--workers",
+        "1",
+        "--limit",
+        "1",
+        "--output",
+        "outputs/verification_evaluation"
+      ],
+      "returncode": 0,
+      "stdout": "evaluate 0 left 37 None False\n/home/robotis-ai/.K1_handoff_relocation_test/outputs/verification_evaluation/evaluation.json\n",
+      "stderr": ""
+    }
+  ],
+  "status": "PASS",
+  "finished": "2026-12-16T18:20:13"
+}

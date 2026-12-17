@@ -1,0 +1,22 @@
+{
+  "id": "right_2502",
+  "source_sha256": "37acea2de8275b6173677c134fd0c01e3b7e23c0833293cbaea0467d45870193",
+  "fresh_command_replay": true,
+  "info": {
+    "success": true,
+    "caught_ml": 82.01176151649264,
+    "spilled_ml": 0.0,
+    "max_cup_motion_m": 2.390743841072127e-05,
+    "release_step": 14795,
+    "seat": 1792,
+    "closed": 2891
+  },
+  "captured_ticks": [
+    100,
+    754,
+    1064,
+    1780,
+    2991,
+    3227
+  ]
+}

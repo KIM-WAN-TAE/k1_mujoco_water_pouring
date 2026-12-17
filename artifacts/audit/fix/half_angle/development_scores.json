@@ -1,0 +1,308 @@
+{
+  "0": {
+    "ppo": {
+      "score": {
+        "n": 48,
+        "approach": 36,
+        "seat": 5,
+        "seal": 4,
+        "complete": 4,
+        "left": 4,
+        "right": 0,
+        "within_volume": 37,
+        "contact": 35,
+        "angle": 20,
+        "position": 24
+      },
+      "right": {
+        "before": {
+          "n": 24,
+          "approach": 14,
+          "seat": 1,
+          "seal": 1,
+          "complete": 1,
+          "left": 0,
+          "right": 1,
+          "within_volume": 15,
+          "contact": 13,
+          "angle": 1,
+          "position": 5
+        },
+        "after": {
+          "n": 24,
+          "approach": 14,
+          "seat": 0,
+          "seal": 0,
+          "complete": 0,
+          "left": 0,
+          "right": 0,
+          "within_volume": 15,
+          "contact": 14,
+          "angle": 3,
+          "position": 5
+        },
+        "gains": 0,
+        "losses": 1
+      },
+      "delta_pp_vs_joint00": -4.166666666666666,
+      "ci95": [
+        -12.5,
+        4.166666666666666
+      ]
+    },
+    "dapg": {
+      "score": {
+        "n": 48,
+        "approach": 36,
+        "seat": 3,
+        "seal": 2,
+        "complete": 2,
+        "left": 2,
+        "right": 0,
+        "within_volume": 37,
+        "contact": 35,
+        "angle": 19,
+        "position": 20
+      },
+      "right": {
+        "before": {
+          "n": 24,
+          "approach": 14,
+          "seat": 1,
+          "seal": 1,
+          "complete": 1,
+          "left": 0,
+          "right": 1,
+          "within_volume": 15,
+          "contact": 12,
+          "angle": 1,
+          "position": 5
+        },
+        "after": {
+          "n": 24,
+          "approach": 14,
+          "seat": 0,
+          "seal": 0,
+          "complete": 0,
+          "left": 0,
+          "right": 0,
+          "within_volume": 15,
+          "contact": 14,
+          "angle": 3,
+          "position": 6
+        },
+        "gains": 0,
+        "losses": 1
+      },
+      "delta_pp_vs_joint00": -8.333333333333332,
+      "ci95": [
+        -16.666666666666664,
+        0.0
+      ]
+    }
+  },
+  "1": {
+    "ppo": {
+      "score": {
+        "n": 48,
+        "approach": 36,
+        "seat": 5,
+        "seal": 5,
+        "complete": 5,
+        "left": 5,
+        "right": 0,
+        "within_volume": 37,
+        "contact": 35,
+        "angle": 17,
+        "position": 21
+      },
+      "right": {
+        "before": {
+          "n": 24,
+          "approach": 14,
+          "seat": 1,
+          "seal": 1,
+          "complete": 1,
+          "left": 0,
+          "right": 1,
+          "within_volume": 15,
+          "contact": 13,
+          "angle": 1,
+          "position": 5
+        },
+        "after": {
+          "n": 24,
+          "approach": 14,
+          "seat": 0,
+          "seal": 0,
+          "complete": 0,
+          "left": 0,
+          "right": 0,
+          "within_volume": 15,
+          "contact": 14,
+          "angle": 0,
+          "position": 4
+        },
+        "gains": 0,
+        "losses": 1
+      },
+      "delta_pp_vs_joint00": -2.083333333333333,
+      "ci95": [
+        -10.416666666666668,
+        6.25
+      ]
+    },
+    "dapg": {
+      "score": {
+        "n": 48,
+        "approach": 36,
+        "seat": 4,
+        "seal": 4,
+        "complete": 4,
+        "left": 4,
+        "right": 0,
+        "within_volume": 37,
+        "contact": 35,
+        "angle": 17,
+        "position": 18
+      },
+      "right": {
+        "before": {
+          "n": 24,
+          "approach": 14,
+          "seat": 1,
+          "seal": 1,
+          "complete": 1,
+          "left": 0,
+          "right": 1,
+          "within_volume": 15,
+          "contact": 12,
+          "angle": 1,
+          "position": 5
+        },
+        "after": {
+          "n": 24,
+          "approach": 14,
+          "seat": 0,
+          "seal": 0,
+          "complete": 0,
+          "left": 0,
+          "right": 0,
+          "within_volume": 15,
+          "contact": 14,
+          "angle": 1,
+          "position": 4
+        },
+        "gains": 0,
+        "losses": 1
+      },
+      "delta_pp_vs_joint00": -4.166666666666666,
+      "ci95": [
+        -14.583333333333334,
+        6.25
+      ]
+    }
+  },
+  "2": {
+    "ppo": {
+      "score": {
+        "n": 48,
+        "approach": 36,
+        "seat": 2,
+        "seal": 2,
+        "complete": 2,
+        "left": 2,
+        "right": 0,
+        "within_volume": 37,
+        "contact": 35,
+        "angle": 20,
+        "position": 21
+      },
+      "right": {
+        "before": {
+          "n": 24,
+          "approach": 14,
+          "seat": 1,
+          "seal": 1,
+          "complete": 1,
+          "left": 0,
+          "right": 1,
+          "within_volume": 15,
+          "contact": 13,
+          "angle": 1,
+          "position": 5
+        },
+        "after": {
+          "n": 24,
+          "approach": 14,
+          "seat": 0,
+          "seal": 0,
+          "complete": 0,
+          "left": 0,
+          "right": 0,
+          "within_volume": 15,
+          "contact": 14,
+          "angle": 2,
+          "position": 4
+        },
+        "gains": 0,
+        "losses": 1
+      },
+      "delta_pp_vs_joint00": -8.333333333333332,
+      "ci95": [
+        -14.583333333333334,
+        -2.083333333333333
+      ]
+    },
+    "dapg": {
+      "score": {
+        "n": 48,
+        "approach": 36,
+        "seat": 6,
+        "seal": 6,
+        "complete": 6,
+        "left": 6,
+        "right": 0,
+        "within_volume": 37,
+        "contact": 35,
+        "angle": 18,
+        "position": 19
+      },
+      "right": {
+        "before": {
+          "n": 24,
+          "approach": 14,
+          "seat": 1,
+          "seal": 1,
+          "complete": 1,
+          "left": 0,
+          "right": 1,
+          "within_volume": 15,
+          "contact": 12,
+          "angle": 1,
+          "position": 5
+        },
+        "after": {
+          "n": 24,
+          "approach": 14,
+          "seat": 0,
+          "seal": 0,
+          "complete": 0,
+          "left": 0,
+          "right": 0,
+          "within_volume": 15,
+          "contact": 14,
+          "angle": 3,
+          "position": 4
+        },
+        "gains": 0,
+        "losses": 1
+      },
+      "delta_pp_vs_joint00": 0.0,
+      "ci95": [
+        -10.416666666666668,
+        10.416666666666668
+      ]
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "episodes": 36,
+  "actions": 960,
+  "nonzero_joint": 960,
+  "nonzero_load": 960
+}

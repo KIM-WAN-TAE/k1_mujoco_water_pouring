@@ -1,0 +1,30 @@
+{
+  "ppo": {
+    "steps": 960,
+    "episodes": 28,
+    "epochs": 8,
+    "loss": 0.08352899551391602,
+    "nonzero": 911,
+    "mean": 0.04373012533518541,
+    "std": 0.630305167087179,
+    "mean_abs_action": 0.01175940316170454,
+    "old_logp_error": 0.0,
+    "started": 1797407575.1091425,
+    "ended": 1797407575.2018034
+  },
+  "dapg": {
+    "accepted": true,
+    "kl": 0.004855649080127478,
+    "step_scale": 1.0,
+    "demo_weight": 0.1,
+    "steps": 960,
+    "expert_steps": 527,
+    "verified_kl": 0.00485565047711134,
+    "old_logp_error": 0.0,
+    "critic_loss": 0.40788301825523376,
+    "mean_shift": 0.00843327958136797,
+    "started": 1797407575.1107392,
+    "ended": 1797407575.1777105
+  },
+  "ppo_matches_reference": true
+}

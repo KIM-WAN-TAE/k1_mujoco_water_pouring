@@ -1,0 +1,122 @@
+[
+  {
+    "slide": 12,
+    "id": "features",
+    "latex": "x_k=[h,\\ t/100,\\ q,\\dot q,\\ q^{\\rm prev}_{\\rm target}-q,\\log(1+F),\\log(1+G)]"
+  },
+  {
+    "slide": 13,
+    "id": "policy",
+    "latex": "u_k\\sim\\mathcal{N}(\\mu_\\theta(x_k),\\ 0.28^2 I),\\qquad \\mu_\\theta=\\tanh(f_\\theta(x_k))"
+  },
+  {
+    "slide": 13,
+    "id": "action",
+    "latex": "\\hat e_k^{+}=\\hat e_k+U\\,\\mathrm{clip}(u_k,-1,1)"
+  },
+  {
+    "slide": 14,
+    "id": "bc_target",
+    "latex": "y_k^{\\rm BC}=\\mathrm{clip}\\!\\left(\\frac{a_{t_k+3}-a_{t_k-1}}{0.012},-3,3\\right)"
+  },
+  {
+    "slide": 14,
+    "id": "bc_loss",
+    "latex": "\\mathcal{L}_{\\rm BC}=\\mathbb{E}\\!\\left[\\|b_\\theta(x_k)-y_k^{\\rm BC}\\|_2^2/38\\right]"
+  },
+  {
+    "slide": 15,
+    "id": "label",
+    "latex": "y_k^{D}=\\mathrm{clip}\\!\\left(U^{-1}(e_k^{\\rm truth}-\\hat e_k),-1,1\\right)"
+  },
+  {
+    "slide": 16,
+    "id": "quality_m",
+    "latex": "m_t=\\max\\!\\left(\\frac{d_t}{0.12\\,{\\rm mm}},\\frac{\\theta_t}{0.012\\,{\\rm rad}}\\right)"
+  },
+  {
+    "slide": 16,
+    "id": "quality_q",
+    "latex": "Q_t=\\frac{0.25+0.75\\,\\mathrm{clip}(c_t/20,0,1)}{1+m_t}"
+  },
+  {
+    "slide": 17,
+    "id": "r_shape",
+    "latex": "r_k^{\\rm shape}=2.5\\,[\\bar Q(e_k)-\\bar Q(s_k)]+0.18\\,\\max_j\\min(Q_j,Q_{j+1},Q_{j+2})"
+  },
+  {
+    "slide": 17,
+    "id": "r_end",
+    "latex": "r_{K-1}\\leftarrow r_{K-1}+8I_{\\rm success}+2I_{\\rm closed}+3I_{\\rm new\\ seat}-0.4I_{\\rm false\\ turn}"
+  },
+  {
+    "slide": 18,
+    "id": "gae_delta",
+    "latex": "\\delta_k=r_k+0.992\\,V(x_{k+1})-V(x_k)"
+  },
+  {
+    "slide": 18,
+    "id": "gae_a",
+    "latex": "\\hat A_k=\\delta_k+0.992\\cdot0.94\\,\\hat A_{k+1},\\qquad \\hat R_k=\\hat A_k+V(x_k)"
+  },
+  {
+    "slide": 18,
+    "id": "value_loss",
+    "latex": "\\mathcal{L}_V=\\mathbb{E}\\,[\\mathrm{Huber}(V(x_k),\\hat R_k)]"
+  },
+  {
+    "slide": 19,
+    "id": "ratio",
+    "latex": "\\rho_k(\\theta)=\\exp\\!\\left[\\log\\pi_\\theta(u_k|x_k)-\\log\\pi_{\\rm old}(u_k|x_k)\\right]"
+  },
+  {
+    "slide": 19,
+    "id": "ppo",
+    "latex": "\\mathcal{L}_{\\rm clip}=-\\mathbb{E}\\,\\min\\!\\left[\\rho_k\\hat A_k,\\mathrm{clip}(\\rho_k,0.82,1.18)\\hat A_k\\right]"
+  },
+  {
+    "slide": 19,
+    "id": "ppo_all",
+    "latex": "\\mathcal{L}_{\\rm PPO}=\\mathcal{L}_{\\rm clip}+0.25\\mathcal{L}_V+0.25(0.95)^n\\mathcal{L}_{\\rm demo}"
+  },
+  {
+    "slide": 21,
+    "id": "dapg_obj",
+    "latex": "J_n(\\theta)=\\mathbb{E}_{\\tau}\\,[\\log\\pi_\\theta(u_k|x_k)\\,\\tilde A_k]+\\lambda_n\\mathbb{E}_{D}\\,[\\log\\pi_\\theta(y_k^D|x_k^D)]"
+  },
+  {
+    "slide": 21,
+    "id": "dapg_weight",
+    "latex": "\\lambda_n=0.10\\,(0.95)^n,\\qquad g_n=\\nabla_\\theta J_n(\\theta)"
+  },
+  {
+    "slide": 22,
+    "id": "fisher",
+    "latex": "(F_n+10^{-3}I)v_n=g_n,\\qquad F_n=\\nabla_\\theta^2\\,\\mathbb{E}[D_{\\rm KL}(\\pi_{\\rm old}\\Vert\\pi_\\theta)]"
+  },
+  {
+    "slide": 22,
+    "id": "ng_step",
+    "latex": "\\Delta\\theta=\\sqrt{\\frac{2\\cdot0.005}{g_n^\\top v_n}}\\,v_n,\\qquad \\theta^{+}=\\theta+\\alpha\\Delta\\theta"
+  },
+  {
+    "slide": 24,
+    "id": "volume_label",
+    "latex": "y_i^{\\rm cut}=c_i+\\frac{V_i-80}{0.65},\\quad w=(Z^\\top Z+70I)^{-1}Z^\\top(y-\\bar y)"
+  },
+  {
+    "slide": 24,
+    "id": "cut",
+    "latex": "c=\\mathrm{clip}\\!\\left(4\\,\\mathrm{round}(\\hat c/4),68,152\\right)"
+  },
+  {
+    "slide": 25,
+    "id": "temporal",
+    "latex": "x_k^{\\rm temporal}=[x_k^{196},\\Delta f_k^{40\\,{\\rm ms}},\\Delta f_k^{120\\,{\\rm ms}}]\\in\\mathbb{R}^{276}"
+  },
+  {
+    "slide": 31,
+    "id": "env_reward",
+    "latex": "r_t^{\\rm env}=s_t\\frac{\\Delta\\psi_t}{\\mathrm{TURN}}+\\frac{\\Delta V_{\\rm cup}-2\\Delta V_{\\rm spill}}{75}+I_{\\rm seat}+I_{\\rm closed}+3I_{\\rm stable}"
+  }
+]

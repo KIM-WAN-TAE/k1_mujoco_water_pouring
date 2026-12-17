@@ -1,0 +1,4517 @@
+{
+  "description": "Shapes are episode dependent. See README for coordinate conventions.",
+  "episodes": {
+    "left_0004": {
+      "joint_target": {
+        "shape": [
+          2698,
+          38
+        ],
+        "dtype": "float64"
+      },
+      "sensor": {
+        "shape": [
+          675,
+          508
+        ],
+        "dtype": "float32"
+      },
+      "head_rgb": {
+        "shape": [
+          675,
+          180,
+          320,
+          3
+        ],
+        "dtype": "uint8"
+      },
+      "tactile_n": {
+        "shape": [
+          675,
+          2,
+          4,
+          3,
+          3
+        ],
+        "dtype": "float64"
+      },
+      "phase": {
+        "shape": [
+          2698
+        ],
+        "dtype": "int64"
+      },
+      "observation_tick": {
+        "shape": [
+          675
+        ],
+        "dtype": "int64"
+      }
+    },
+    "right_2000": {
+      "joint_target": {
+        "shape": [
+          3250,
+          38
+        ],
+        "dtype": "float64"
+      },
+      "sensor": {
+        "shape": [
+          813,
+          508
+        ],
+        "dtype": "float32"
+      },
+      "head_rgb": {
+        "shape": [
+          813,
+          180,
+          320,
+          3
+        ],
+        "dtype": "uint8"
+      },
+      "tactile_n": {
+        "shape": [
+          813,
+          2,
+          4,
+          3,
+          3
+        ],
+        "dtype": "float64"
+      },
+      "phase": {
+        "shape": [
+          3250
+        ],
+        "dtype": "int64"
+      },
+      "observation_tick": {
+        "shape": [
+          813
+        ],
+        "dtype": "int64"
+      }
+    },
+    "left_0020": {
+      "joint_target": {
+        "shape": [
+          2702,
+          38
+        ],
+        "dtype": "float64"
+      },
+      "sensor": {
+        "shape": [
+          676,
+          508
+        ],
+        "dtype": "float32"
+      },
+      "head_rgb": {
+        "shape": [
+          676,
+          180,
+          320,
+          3
+        ],
+        "dtype": "uint8"
+      },
+      "tactile_n": {
+        "shape": [
+          676,
+          2,
+          4,
+          3,
+          3
+        ],
+        "dtype": "float64"
+      },
+      "phase": {
+        "shape": [
+          2702
+        ],
+        "dtype": "int64"
+      },
+      "observation_tick": {
+        "shape": [
+          676
+        ],
+        "dtype": "int64"
+      }
+    },
+    "right_2502": {
+      "joint_target": {
+        "shape": [
+          3231,
+          38
+        ],
+        "dtype": "float64"
+      },
+      "sensor": {
+        "shape": [
+          808,
+          508
+        ],
+        "dtype": "float32"
+      },
+      "head_rgb": {
+        "shape": [
+          808,
+          180,
+          320,
+          3
+        ],
+        "dtype": "uint8"
+      },
+      "tactile_n": {
+        "shape": [
+          808,
+          2,
+          4,
+          3,
+          3
+        ],
+        "dtype": "float64"
+      },
+      "phase": {
+        "shape": [
+          3231
+        ],
+        "dtype": "int64"
+      },
+      "observation_tick": {
+        "shape": [
+          808
+        ],
+        "dtype": "int64"
+      }
+    },
+    "left_0034": {
+      "joint_target": {
+        "shape": [
+          2708,
+          38
+        ],
+        "dtype": "float64"
+      },
+      "sensor": {
+        "shape": [
+          677,
+          508
+        ],
+        "dtype": "float32"
+      },
+      "head_rgb": {
+        "shape": [
+          677,
+          180,
+          320,
+          3
+        ],
+        "dtype": "uint8"
+      },
+      "tactile_n": {
+        "shape": [
+          677,
+          2,
+          4,
+          3,
+          3
+        ],
+        "dtype": "float64"
+      },
+      "phase": {
+        "shape": [
+          2708
+        ],
+        "dtype": "int64"
+      },
+      "observation_tick": {
+        "shape": [
+          677
+        ],
+        "dtype": "int64"
+      }
+    },
+    "right_2803": {
+      "joint_target": {
+        "shape": [
+          3062,
+          38
+        ],
+        "dtype": "float64"
+      },
+      "sensor": {
+        "shape": [
+          766,
+          508
+        ],
+        "dtype": "float32"
+      },
+      "head_rgb": {
+        "shape": [
+          766,
+          180,
+          320,
+          3
+        ],
+        "dtype": "uint8"
+      },
+      "tactile_n": {
+        "shape": [
+          766,
+          2,
+          4,
+          3,
+          3
+        ],
+        "dtype": "float64"
+      },
+      "phase": {
+        "shape": [
+          3062
+        ],
+        "dtype": "int64"
+      },
+      "observation_tick": {
+        "shape": [
+          766
+        ],
+        "dtype": "int64"
+      }
+    },
+    "left_0040": {
+      "joint_target": {
+        "shape": [
+          2700,
+          38
+        ],
+        "dtype": "float64"
+      },
+      "sensor": {
+        "shape": [
+          675,
+          508
+        ],
+        "dtype": "float32"
+      },
+      "head_rgb": {
+        "shape": [
+          675,
+          180,
+          320,
+          3
+        ],
+        "dtype": "uint8"
+      },
+      "tactile_n": {
+        "shape": [
+          675,
+          2,
+          4,
+          3,
+          3
+        ],
+        "dtype": "float64"
+      },
+      "phase": {
+        "shape": [
+          2700
+        ],
+        "dtype": "int64"
+      },
+      "observation_tick": {
+        "shape": [
+          675
+        ],
+        "dtype": "int64"
+      }
+    },
+    "right_2004": {
+      "joint_target": {
+        "shape": [
+          3052,
+          38
+        ],
+        "dtype": "float64"
+      },
+      "sensor": {
+        "shape": [
+          763,
+          508
+        ],
+        "dtype": "float32"
+      },
+      "head_rgb": {
+        "shape": [
+          763,
+          180,
+          320,
+          3
+        ],
+        "dtype": "uint8"
+      },
+      "tactile_n": {
+        "shape": [
+          763,
+          2,
+          4,
+          3,
+          3
+        ],
+        "dtype": "float64"
+      },
+      "phase": {
+        "shape": [
+          3052
+        ],
+        "dtype": "int64"
+      },
+      "observation_tick": {
+        "shape": [
+          763
+        ],
+        "dtype": "int64"
+      }
+    },
+    "left_0048": {
+      "joint_target": {
+        "shape": [
+          2701,
+          38
+        ],
+        "dtype": "float64"
+      },
+      "sensor": {
+        "shape": [
+          676,
+          508
+        ],
+        "dtype": "float32"
+      },
+      "head_rgb": {
+        "shape": [
+          676,
+          180,
+          320,
+          3
+        ],
+        "dtype": "uint8"
+      },
+      "tactile_n": {
+        "shape": [
+          676,
+          2,
+          4,
+          3,
+          3
+        ],
+        "dtype": "float64"
+      },
+      "phase": {
+        "shape": [
+          2701
+        ],
+        "dtype": "int64"
+      },
+      "observation_tick": {
+        "shape": [
+          676
+        ],
+        "dtype": "int64"
+      }
+    },
+    "right_2005": {
+      "joint_target": {
+        "shape": [
+          3054,
+          38
+        ],
+        "dtype": "float64"
+      },
+      "sensor": {
+        "shape": [
+          764,
+          508
+        ],
+        "dtype": "float32"
+      },
+      "head_rgb": {
+        "shape": [
+          764,
+          180,
+          320,
+          3
+        ],
+        "dtype": "uint8"
+      },
+      "tactile_n": {
+        "shape": [
+          764,
+          2,
+          4,
+          3,
+          3
+        ],
+        "dtype": "float64"
+      },
+      "phase": {
+        "shape": [
+          3054
+        ],
+        "dtype": "int64"
+      },
+      "observation_tick": {
+        "shape": [
+          764
+        ],
+        "dtype": "int64"
+      }
+    },
+    "left_0066": {
+      "joint_target": {
+        "shape": [
+          2715,
+          38
+        ],
+        "dtype": "float64"
+      },
+      "sensor": {
+        "shape": [
+          679,
+          508
+        ],
+        "dtype": "float32"
+      },
+      "head_rgb": {
+        "shape": [
+          679,
+          180,
+          320,
+          3
+        ],
+        "dtype": "uint8"
+      },
+      "tactile_n": {
+        "shape": [
+          679,
+          2,
+          4,
+          3,
+          3
+        ],
+        "dtype": "float64"
+      },
+      "phase": {
+        "shape": [
+          2715
+        ],
+        "dtype": "int64"
+      },
+      "observation_tick": {
+        "shape": [
+          679
+        ],
+        "dtype": "int64"
+      }
+    },
+    "right_2806": {
+      "joint_target": {
+        "shape": [
+          3057,
+          38
+        ],
+        "dtype": "float64"
+      },
+      "sensor": {
+        "shape": [
+          765,
+          508
+        ],
+        "dtype": "float32"
+      },
+      "head_rgb": {
+        "shape": [
+          765,
+          180,
+          320,
+          3
+        ],
+        "dtype": "uint8"
+      },
+      "tactile_n": {
+        "shape": [
+          765,
+          2,
+          4,
+          3,
+          3
+        ],
+        "dtype": "float64"
+      },
+      "phase": {
+        "shape": [
+          3057
+        ],
+        "dtype": "int64"
+      },
+      "observation_tick": {
+        "shape": [
+          765
+        ],
+        "dtype": "int64"
+      }
+    },
+    "left_1003": {
+      "joint_target": {
+        "shape": [
+          2710,
+          38
+        ],
+        "dtype": "float64"
+      },
+      "sensor": {
+        "shape": [
+          678,
+          508
+        ],
+        "dtype": "float32"
+      },
+      "head_rgb": {
+        "shape": [
+          678,
+          180,
+          320,
+          3
+        ],
+        "dtype": "uint8"
+      },
+      "tactile_n": {
+        "shape": [
+          678,
+          2,
+          4,
+          3,
+          3
+        ],
+        "dtype": "float64"
+      },
+      "phase": {
+        "shape": [
+          2710
+        ],
+        "dtype": "int64"
+      },
+      "observation_tick": {
+        "shape": [
+          678
+        ],
+        "dtype": "int64"
+      }
+    },
+    "right_2508": {
+      "joint_target": {
+        "shape": [
+          3046,
+          38
+        ],
+        "dtype": "float64"
+      },
+      "sensor": {
+        "shape": [
+          762,
+          508
+        ],
+        "dtype": "float32"
+      },
+      "head_rgb": {
+        "shape": [
+          762,
+          180,
+          320,
+          3
+        ],
+        "dtype": "uint8"
+      },
+      "tactile_n": {
+        "shape": [
+          762,
+          2,
+          4,
+          3,
+          3
+        ],
+        "dtype": "float64"
+      },
+      "phase": {
+        "shape": [
+          3046
+        ],
+        "dtype": "int64"
+      },
+      "observation_tick": {
+        "shape": [
+          762
+        ],
+        "dtype": "int64"
+      }
+    },
+    "left_1005": {
+      "joint_target": {
+        "shape": [
+          2708,
+          38
+        ],
+        "dtype": "float64"
+      },
+      "sensor": {
+        "shape": [
+          677,
+          508
+        ],
+        "dtype": "float32"
+      },
+      "head_rgb": {
+        "shape": [
+          677,
+          180,
+          320,
+          3
+        ],
+        "dtype": "uint8"
+      },
+      "tactile_n": {
+        "shape": [
+          677,
+          2,
+          4,
+          3,
+          3
+        ],
+        "dtype": "float64"
+      },
+      "phase": {
+        "shape": [
+          2708
+        ],
+        "dtype": "int64"
+      },
+      "observation_tick": {
+        "shape": [
+          677
+        ],
+        "dtype": "int64"
+      }
+    },
+    "right_2010": {
+      "joint_target": {
+        "shape": [
+          3055,
+          38
+        ],
+        "dtype": "float64"
+      },
+      "sensor": {
+        "shape": [
+          764,
+          508
+        ],
+        "dtype": "float32"
+      },
+      "head_rgb": {
+        "shape": [
+          764,
+          180,
+          320,
+          3
+        ],
+        "dtype": "uint8"
+      },
+      "tactile_n": {
+        "shape": [
+          764,
+          2,
+          4,
+          3,
+          3
+        ],
+        "dtype": "float64"
+      },
+      "phase": {
+        "shape": [
+          3055
+        ],
+        "dtype": "int64"
+      },
+      "observation_tick": {
+        "shape": [
+          764
+        ],
+        "dtype": "int64"
+      }
+    },
+    "left_1006": {
+      "joint_target": {
+        "shape": [
+          2711,
+          38
+        ],
+        "dtype": "float64"
+      },
+      "sensor": {
+        "shape": [
+          678,
+          508
+        ],
+        "dtype": "float32"
+      },
+      "head_rgb": {
+        "shape": [
+          678,
+          180,
+          320,
+          3
+        ],
+        "dtype": "uint8"
+      },
+      "tactile_n": {
+        "shape": [
+          678,
+          2,
+          4,
+          3,
+          3
+        ],
+        "dtype": "float64"
+      },
+      "phase": {
+        "shape": [
+          2711
+        ],
+        "dtype": "int64"
+      },
+      "observation_tick": {
+        "shape": [
+          678
+        ],
+        "dtype": "int64"
+      }
+    },
+    "right_2411": {
+      "joint_target": {
+        "shape": [
+          3246,
+          38
+        ],
+        "dtype": "float64"
+      },
+      "sensor": {
+        "shape": [
+          812,
+          508
+        ],
+        "dtype": "float32"
+      },
+      "head_rgb": {
+        "shape": [
+          812,
+          180,
+          320,
+          3
+        ],
+        "dtype": "uint8"
+      },
+      "tactile_n": {
+        "shape": [
+          812,
+          2,
+          4,
+          3,
+          3
+        ],
+        "dtype": "float64"
+      },
+      "phase": {
+        "shape": [
+          3246
+        ],
+        "dtype": "int64"
+      },
+      "observation_tick": {
+        "shape": [
+          812
+        ],
+        "dtype": "int64"
+      }
+    },
+    "left_1007": {
+      "joint_target": {
+        "shape": [
+          2702,
+          38
+        ],
+        "dtype": "float64"
+      },
+      "sensor": {
+        "shape": [
+          676,
+          508
+        ],
+        "dtype": "float32"
+      },
+      "head_rgb": {
+        "shape": [
+          676,
+          180,
+          320,
+          3
+        ],
+        "dtype": "uint8"
+      },
+      "tactile_n": {
+        "shape": [
+          676,
+          2,
+          4,
+          3,
+          3
+        ],
+        "dtype": "float64"
+      },
+      "phase": {
+        "shape": [
+          2702
+        ],
+        "dtype": "int64"
+      },
+      "observation_tick": {
+        "shape": [
+          676
+        ],
+        "dtype": "int64"
+      }
+    },
+    "right_2912": {
+      "joint_target": {
+        "shape": [
+          3029,
+          38
+        ],
+        "dtype": "float64"
+      },
+      "sensor": {
+        "shape": [
+          758,
+          508
+        ],
+        "dtype": "float32"
+      },
+      "head_rgb": {
+        "shape": [
+          758,
+          180,
+          320,
+          3
+        ],
+        "dtype": "uint8"
+      },
+      "tactile_n": {
+        "shape": [
+          758,
+          2,
+          4,
+          3,
+          3
+        ],
+        "dtype": "float64"
+      },
+      "phase": {
+        "shape": [
+          3029
+        ],
+        "dtype": "int64"
+      },
+      "observation_tick": {
+        "shape": [
+          758
+        ],
+        "dtype": "int64"
+      }
+    },
+    "left_1009": {
+      "joint_target": {
+        "shape": [
+          2712,
+          38
+        ],
+        "dtype": "float64"
+      },
+      "sensor": {
+        "shape": [
+          678,
+          508
+        ],
+        "dtype": "float32"
+      },
+      "head_rgb": {
+        "shape": [
+          678,
+          180,
+          320,
+          3
+        ],
+        "dtype": "uint8"
+      },
+      "tactile_n": {
+        "shape": [
+          678,
+          2,
+          4,
+          3,
+          3
+        ],
+        "dtype": "float64"
+      },
+      "phase": {
+        "shape": [
+          2712
+        ],
+        "dtype": "int64"
+      },
+      "observation_tick": {
+        "shape": [
+          678
+        ],
+        "dtype": "int64"
+      }
+    },
+    "right_2614": {
+      "joint_target": {
+        "shape": [
+          3239,
+          38
+        ],
+        "dtype": "float64"
+      },
+      "sensor": {
+        "shape": [
+          810,
+          508
+        ],
+        "dtype": "float32"
+      },
+      "head_rgb": {
+        "shape": [
+          810,
+          180,
+          320,
+          3
+        ],
+        "dtype": "uint8"
+      },
+      "tactile_n": {
+        "shape": [
+          810,
+          2,
+          4,
+          3,
+          3
+        ],
+        "dtype": "float64"
+      },
+      "phase": {
+        "shape": [
+          3239
+        ],
+        "dtype": "int64"
+      },
+      "observation_tick": {
+        "shape": [
+          810
+        ],
+        "dtype": "int64"
+      }
+    },
+    "left_1012": {
+      "joint_target": {
+        "shape": [
+          2711,
+          38
+        ],
+        "dtype": "float64"
+      },
+      "sensor": {
+        "shape": [
+          678,
+          508
+        ],
+        "dtype": "float32"
+      },
+      "head_rgb": {
+        "shape": [
+          678,
+          180,
+          320,
+          3
+        ],
+        "dtype": "uint8"
+      },
+      "tactile_n": {
+        "shape": [
+          678,
+          2,
+          4,
+          3,
+          3
+        ],
+        "dtype": "float64"
+      },
+      "phase": {
+        "shape": [
+          2711
+        ],
+        "dtype": "int64"
+      },
+      "observation_tick": {
+        "shape": [
+          678
+        ],
+        "dtype": "int64"
+      }
+    },
+    "right_2316": {
+      "joint_target": {
+        "shape": [
+          3061,
+          38
+        ],
+        "dtype": "float64"
+      },
+      "sensor": {
+        "shape": [
+          766,
+          508
+        ],
+        "dtype": "float32"
+      },
+      "head_rgb": {
+        "shape": [
+          766,
+          180,
+          320,
+          3
+        ],
+        "dtype": "uint8"
+      },
+      "tactile_n": {
+        "shape": [
+          766,
+          2,
+          4,
+          3,
+          3
+        ],
+        "dtype": "float64"
+      },
+      "phase": {
+        "shape": [
+          3061
+        ],
+        "dtype": "int64"
+      },
+      "observation_tick": {
+        "shape": [
+          766
+        ],
+        "dtype": "int64"
+      }
+    },
+    "left_1013": {
+      "joint_target": {
+        "shape": [
+          2691,
+          38
+        ],
+        "dtype": "float64"
+      },
+      "sensor": {
+        "shape": [
+          673,
+          508
+        ],
+        "dtype": "float32"
+      },
+      "head_rgb": {
+        "shape": [
+          673,
+          180,
+          320,
+          3
+        ],
+        "dtype": "uint8"
+      },
+      "tactile_n": {
+        "shape": [
+          673,
+          2,
+          4,
+          3,
+          3
+        ],
+        "dtype": "float64"
+      },
+      "phase": {
+        "shape": [
+          2691
+        ],
+        "dtype": "int64"
+      },
+      "observation_tick": {
+        "shape": [
+          673
+        ],
+        "dtype": "int64"
+      }
+    },
+    "right_2117": {
+      "joint_target": {
+        "shape": [
+          3114,
+          38
+        ],
+        "dtype": "float64"
+      },
+      "sensor": {
+        "shape": [
+          779,
+          508
+        ],
+        "dtype": "float32"
+      },
+      "head_rgb": {
+        "shape": [
+          779,
+          180,
+          320,
+          3
+        ],
+        "dtype": "uint8"
+      },
+      "tactile_n": {
+        "shape": [
+          779,
+          2,
+          4,
+          3,
+          3
+        ],
+        "dtype": "float64"
+      },
+      "phase": {
+        "shape": [
+          3114
+        ],
+        "dtype": "int64"
+      },
+      "observation_tick": {
+        "shape": [
+          779
+        ],
+        "dtype": "int64"
+      }
+    },
+    "left_1015": {
+      "joint_target": {
+        "shape": [
+          2710,
+          38
+        ],
+        "dtype": "float64"
+      },
+      "sensor": {
+        "shape": [
+          678,
+          508
+        ],
+        "dtype": "float32"
+      },
+      "head_rgb": {
+        "shape": [
+          678,
+          180,
+          320,
+          3
+        ],
+        "dtype": "uint8"
+      },
+      "tactile_n": {
+        "shape": [
+          678,
+          2,
+          4,
+          3,
+          3
+        ],
+        "dtype": "float64"
+      },
+      "phase": {
+        "shape": [
+          2710
+        ],
+        "dtype": "int64"
+      },
+      "observation_tick": {
+        "shape": [
+          678
+        ],
+        "dtype": "int64"
+      }
+    },
+    "right_2319": {
+      "joint_target": {
+        "shape": [
+          3052,
+          38
+        ],
+        "dtype": "float64"
+      },
+      "sensor": {
+        "shape": [
+          763,
+          508
+        ],
+        "dtype": "float32"
+      },
+      "head_rgb": {
+        "shape": [
+          763,
+          180,
+          320,
+          3
+        ],
+        "dtype": "uint8"
+      },
+      "tactile_n": {
+        "shape": [
+          763,
+          2,
+          4,
+          3,
+          3
+        ],
+        "dtype": "float64"
+      },
+      "phase": {
+        "shape": [
+          3052
+        ],
+        "dtype": "int64"
+      },
+      "observation_tick": {
+        "shape": [
+          763
+        ],
+        "dtype": "int64"
+      }
+    },
+    "left_1018": {
+      "joint_target": {
+        "shape": [
+          2710,
+          38
+        ],
+        "dtype": "float64"
+      },
+      "sensor": {
+        "shape": [
+          678,
+          508
+        ],
+        "dtype": "float32"
+      },
+      "head_rgb": {
+        "shape": [
+          678,
+          180,
+          320,
+          3
+        ],
+        "dtype": "uint8"
+      },
+      "tactile_n": {
+        "shape": [
+          678,
+          2,
+          4,
+          3,
+          3
+        ],
+        "dtype": "float64"
+      },
+      "phase": {
+        "shape": [
+          2710
+        ],
+        "dtype": "int64"
+      },
+      "observation_tick": {
+        "shape": [
+          678
+        ],
+        "dtype": "int64"
+      }
+    },
+    "right_2522": {
+      "joint_target": {
+        "shape": [
+          3229,
+          38
+        ],
+        "dtype": "float64"
+      },
+      "sensor": {
+        "shape": [
+          808,
+          508
+        ],
+        "dtype": "float32"
+      },
+      "head_rgb": {
+        "shape": [
+          808,
+          180,
+          320,
+          3
+        ],
+        "dtype": "uint8"
+      },
+      "tactile_n": {
+        "shape": [
+          808,
+          2,
+          4,
+          3,
+          3
+        ],
+        "dtype": "float64"
+      },
+      "phase": {
+        "shape": [
+          3229
+        ],
+        "dtype": "int64"
+      },
+      "observation_tick": {
+        "shape": [
+          808
+        ],
+        "dtype": "int64"
+      }
+    },
+    "left_1020": {
+      "joint_target": {
+        "shape": [
+          2694,
+          38
+        ],
+        "dtype": "float64"
+      },
+      "sensor": {
+        "shape": [
+          674,
+          508
+        ],
+        "dtype": "float32"
+      },
+      "head_rgb": {
+        "shape": [
+          674,
+          180,
+          320,
+          3
+        ],
+        "dtype": "uint8"
+      },
+      "tactile_n": {
+        "shape": [
+          674,
+          2,
+          4,
+          3,
+          3
+        ],
+        "dtype": "float64"
+      },
+      "phase": {
+        "shape": [
+          2694
+        ],
+        "dtype": "int64"
+      },
+      "observation_tick": {
+        "shape": [
+          674
+        ],
+        "dtype": "int64"
+      }
+    },
+    "right_2523": {
+      "joint_target": {
+        "shape": [
+          3246,
+          38
+        ],
+        "dtype": "float64"
+      },
+      "sensor": {
+        "shape": [
+          812,
+          508
+        ],
+        "dtype": "float32"
+      },
+      "head_rgb": {
+        "shape": [
+          812,
+          180,
+          320,
+          3
+        ],
+        "dtype": "uint8"
+      },
+      "tactile_n": {
+        "shape": [
+          812,
+          2,
+          4,
+          3,
+          3
+        ],
+        "dtype": "float64"
+      },
+      "phase": {
+        "shape": [
+          3246
+        ],
+        "dtype": "int64"
+      },
+      "observation_tick": {
+        "shape": [
+          812
+        ],
+        "dtype": "int64"
+      }
+    },
+    "left_1021": {
+      "joint_target": {
+        "shape": [
+          2705,
+          38
+        ],
+        "dtype": "float64"
+      },
+      "sensor": {
+        "shape": [
+          677,
+          508
+        ],
+        "dtype": "float32"
+      },
+      "head_rgb": {
+        "shape": [
+          677,
+          180,
+          320,
+          3
+        ],
+        "dtype": "uint8"
+      },
+      "tactile_n": {
+        "shape": [
+          677,
+          2,
+          4,
+          3,
+          3
+        ],
+        "dtype": "float64"
+      },
+      "phase": {
+        "shape": [
+          2705
+        ],
+        "dtype": "int64"
+      },
+      "observation_tick": {
+        "shape": [
+          677
+        ],
+        "dtype": "int64"
+      }
+    },
+    "right_2024": {
+      "joint_target": {
+        "shape": [
+          3041,
+          38
+        ],
+        "dtype": "float64"
+      },
+      "sensor": {
+        "shape": [
+          761,
+          508
+        ],
+        "dtype": "float32"
+      },
+      "head_rgb": {
+        "shape": [
+          761,
+          180,
+          320,
+          3
+        ],
+        "dtype": "uint8"
+      },
+      "tactile_n": {
+        "shape": [
+          761,
+          2,
+          4,
+          3,
+          3
+        ],
+        "dtype": "float64"
+      },
+      "phase": {
+        "shape": [
+          3041
+        ],
+        "dtype": "int64"
+      },
+      "observation_tick": {
+        "shape": [
+          761
+        ],
+        "dtype": "int64"
+      }
+    },
+    "left_1022": {
+      "joint_target": {
+        "shape": [
+          2728,
+          38
+        ],
+        "dtype": "float64"
+      },
+      "sensor": {
+        "shape": [
+          682,
+          508
+        ],
+        "dtype": "float32"
+      },
+      "head_rgb": {
+        "shape": [
+          682,
+          180,
+          320,
+          3
+        ],
+        "dtype": "uint8"
+      },
+      "tactile_n": {
+        "shape": [
+          682,
+          2,
+          4,
+          3,
+          3
+        ],
+        "dtype": "float64"
+      },
+      "phase": {
+        "shape": [
+          2728
+        ],
+        "dtype": "int64"
+      },
+      "observation_tick": {
+        "shape": [
+          682
+        ],
+        "dtype": "int64"
+      }
+    },
+    "right_2025": {
+      "joint_target": {
+        "shape": [
+          3042,
+          38
+        ],
+        "dtype": "float64"
+      },
+      "sensor": {
+        "shape": [
+          761,
+          508
+        ],
+        "dtype": "float32"
+      },
+      "head_rgb": {
+        "shape": [
+          761,
+          180,
+          320,
+          3
+        ],
+        "dtype": "uint8"
+      },
+      "tactile_n": {
+        "shape": [
+          761,
+          2,
+          4,
+          3,
+          3
+        ],
+        "dtype": "float64"
+      },
+      "phase": {
+        "shape": [
+          3042
+        ],
+        "dtype": "int64"
+      },
+      "observation_tick": {
+        "shape": [
+          761
+        ],
+        "dtype": "int64"
+      }
+    },
+    "left_1026": {
+      "joint_target": {
+        "shape": [
+          2705,
+          38
+        ],
+        "dtype": "float64"
+      },
+      "sensor": {
+        "shape": [
+          677,
+          508
+        ],
+        "dtype": "float32"
+      },
+      "head_rgb": {
+        "shape": [
+          677,
+          180,
+          320,
+          3
+        ],
+        "dtype": "uint8"
+      },
+      "tactile_n": {
+        "shape": [
+          677,
+          2,
+          4,
+          3,
+          3
+        ],
+        "dtype": "float64"
+      },
+      "phase": {
+        "shape": [
+          2705
+        ],
+        "dtype": "int64"
+      },
+      "observation_tick": {
+        "shape": [
+          677
+        ],
+        "dtype": "int64"
+      }
+    },
+    "right_2126": {
+      "joint_target": {
+        "shape": [
+          3103,
+          38
+        ],
+        "dtype": "float64"
+      },
+      "sensor": {
+        "shape": [
+          776,
+          508
+        ],
+        "dtype": "float32"
+      },
+      "head_rgb": {
+        "shape": [
+          776,
+          180,
+          320,
+          3
+        ],
+        "dtype": "uint8"
+      },
+      "tactile_n": {
+        "shape": [
+          776,
+          2,
+          4,
+          3,
+          3
+        ],
+        "dtype": "float64"
+      },
+      "phase": {
+        "shape": [
+          3103
+        ],
+        "dtype": "int64"
+      },
+      "observation_tick": {
+        "shape": [
+          776
+        ],
+        "dtype": "int64"
+      }
+    },
+    "left_1027": {
+      "joint_target": {
+        "shape": [
+          2710,
+          38
+        ],
+        "dtype": "float64"
+      },
+      "sensor": {
+        "shape": [
+          678,
+          508
+        ],
+        "dtype": "float32"
+      },
+      "head_rgb": {
+        "shape": [
+          678,
+          180,
+          320,
+          3
+        ],
+        "dtype": "uint8"
+      },
+      "tactile_n": {
+        "shape": [
+          678,
+          2,
+          4,
+          3,
+          3
+        ],
+        "dtype": "float64"
+      },
+      "phase": {
+        "shape": [
+          2710
+        ],
+        "dtype": "int64"
+      },
+      "observation_tick": {
+        "shape": [
+          678
+        ],
+        "dtype": "int64"
+      }
+    },
+    "right_2427": {
+      "joint_target": {
+        "shape": [
+          3232,
+          38
+        ],
+        "dtype": "float64"
+      },
+      "sensor": {
+        "shape": [
+          808,
+          508
+        ],
+        "dtype": "float32"
+      },
+      "head_rgb": {
+        "shape": [
+          808,
+          180,
+          320,
+          3
+        ],
+        "dtype": "uint8"
+      },
+      "tactile_n": {
+        "shape": [
+          808,
+          2,
+          4,
+          3,
+          3
+        ],
+        "dtype": "float64"
+      },
+      "phase": {
+        "shape": [
+          3232
+        ],
+        "dtype": "int64"
+      },
+      "observation_tick": {
+        "shape": [
+          808
+        ],
+        "dtype": "int64"
+      }
+    },
+    "left_1028": {
+      "joint_target": {
+        "shape": [
+          2702,
+          38
+        ],
+        "dtype": "float64"
+      },
+      "sensor": {
+        "shape": [
+          676,
+          508
+        ],
+        "dtype": "float32"
+      },
+      "head_rgb": {
+        "shape": [
+          676,
+          180,
+          320,
+          3
+        ],
+        "dtype": "uint8"
+      },
+      "tactile_n": {
+        "shape": [
+          676,
+          2,
+          4,
+          3,
+          3
+        ],
+        "dtype": "float64"
+      },
+      "phase": {
+        "shape": [
+          2702
+        ],
+        "dtype": "int64"
+      },
+      "observation_tick": {
+        "shape": [
+          676
+        ],
+        "dtype": "int64"
+      }
+    },
+    "right_2128": {
+      "joint_target": {
+        "shape": [
+          3058,
+          38
+        ],
+        "dtype": "float64"
+      },
+      "sensor": {
+        "shape": [
+          765,
+          508
+        ],
+        "dtype": "float32"
+      },
+      "head_rgb": {
+        "shape": [
+          765,
+          180,
+          320,
+          3
+        ],
+        "dtype": "uint8"
+      },
+      "tactile_n": {
+        "shape": [
+          765,
+          2,
+          4,
+          3,
+          3
+        ],
+        "dtype": "float64"
+      },
+      "phase": {
+        "shape": [
+          3058
+        ],
+        "dtype": "int64"
+      },
+      "observation_tick": {
+        "shape": [
+          765
+        ],
+        "dtype": "int64"
+      }
+    },
+    "left_1257": {
+      "joint_target": {
+        "shape": [
+          2699,
+          38
+        ],
+        "dtype": "float64"
+      },
+      "sensor": {
+        "shape": [
+          675,
+          508
+        ],
+        "dtype": "float32"
+      },
+      "head_rgb": {
+        "shape": [
+          675,
+          180,
+          320,
+          3
+        ],
+        "dtype": "uint8"
+      },
+      "tactile_n": {
+        "shape": [
+          675,
+          2,
+          4,
+          3,
+          3
+        ],
+        "dtype": "float64"
+      },
+      "phase": {
+        "shape": [
+          2699
+        ],
+        "dtype": "int64"
+      },
+      "observation_tick": {
+        "shape": [
+          675
+        ],
+        "dtype": "int64"
+      }
+    },
+    "right_2129": {
+      "joint_target": {
+        "shape": [
+          3053,
+          38
+        ],
+        "dtype": "float64"
+      },
+      "sensor": {
+        "shape": [
+          764,
+          508
+        ],
+        "dtype": "float32"
+      },
+      "head_rgb": {
+        "shape": [
+          764,
+          180,
+          320,
+          3
+        ],
+        "dtype": "uint8"
+      },
+      "tactile_n": {
+        "shape": [
+          764,
+          2,
+          4,
+          3,
+          3
+        ],
+        "dtype": "float64"
+      },
+      "phase": {
+        "shape": [
+          3053
+        ],
+        "dtype": "int64"
+      },
+      "observation_tick": {
+        "shape": [
+          764
+        ],
+        "dtype": "int64"
+      }
+    },
+    "left_4001": {
+      "joint_target": {
+        "shape": [
+          2731,
+          38
+        ],
+        "dtype": "float64"
+      },
+      "sensor": {
+        "shape": [
+          683,
+          508
+        ],
+        "dtype": "float32"
+      },
+      "head_rgb": {
+        "shape": [
+          683,
+          180,
+          320,
+          3
+        ],
+        "dtype": "uint8"
+      },
+      "tactile_n": {
+        "shape": [
+          683,
+          2,
+          4,
+          3,
+          3
+        ],
+        "dtype": "float64"
+      },
+      "phase": {
+        "shape": [
+          2731
+        ],
+        "dtype": "int64"
+      },
+      "observation_tick": {
+        "shape": [
+          683
+        ],
+        "dtype": "int64"
+      }
+    },
+    "right_1001": {
+      "joint_target": {
+        "shape": [
+          3044,
+          38
+        ],
+        "dtype": "float64"
+      },
+      "sensor": {
+        "shape": [
+          761,
+          508
+        ],
+        "dtype": "float32"
+      },
+      "head_rgb": {
+        "shape": [
+          761,
+          180,
+          320,
+          3
+        ],
+        "dtype": "uint8"
+      },
+      "tactile_n": {
+        "shape": [
+          761,
+          2,
+          4,
+          3,
+          3
+        ],
+        "dtype": "float64"
+      },
+      "phase": {
+        "shape": [
+          3044
+        ],
+        "dtype": "int64"
+      },
+      "observation_tick": {
+        "shape": [
+          761
+        ],
+        "dtype": "int64"
+      }
+    },
+    "left_4002": {
+      "joint_target": {
+        "shape": [
+          2694,
+          38
+        ],
+        "dtype": "float64"
+      },
+      "sensor": {
+        "shape": [
+          674,
+          508
+        ],
+        "dtype": "float32"
+      },
+      "head_rgb": {
+        "shape": [
+          674,
+          180,
+          320,
+          3
+        ],
+        "dtype": "uint8"
+      },
+      "tactile_n": {
+        "shape": [
+          674,
+          2,
+          4,
+          3,
+          3
+        ],
+        "dtype": "float64"
+      },
+      "phase": {
+        "shape": [
+          2694
+        ],
+        "dtype": "int64"
+      },
+      "observation_tick": {
+        "shape": [
+          674
+        ],
+        "dtype": "int64"
+      }
+    },
+    "right_1004": {
+      "joint_target": {
+        "shape": [
+          3058,
+          38
+        ],
+        "dtype": "float64"
+      },
+      "sensor": {
+        "shape": [
+          765,
+          508
+        ],
+        "dtype": "float32"
+      },
+      "head_rgb": {
+        "shape": [
+          765,
+          180,
+          320,
+          3
+        ],
+        "dtype": "uint8"
+      },
+      "tactile_n": {
+        "shape": [
+          765,
+          2,
+          4,
+          3,
+          3
+        ],
+        "dtype": "float64"
+      },
+      "phase": {
+        "shape": [
+          3058
+        ],
+        "dtype": "int64"
+      },
+      "observation_tick": {
+        "shape": [
+          765
+        ],
+        "dtype": "int64"
+      }
+    },
+    "left_4003": {
+      "joint_target": {
+        "shape": [
+          2696,
+          38
+        ],
+        "dtype": "float64"
+      },
+      "sensor": {
+        "shape": [
+          674,
+          508
+        ],
+        "dtype": "float32"
+      },
+      "head_rgb": {
+        "shape": [
+          674,
+          180,
+          320,
+          3
+        ],
+        "dtype": "uint8"
+      },
+      "tactile_n": {
+        "shape": [
+          674,
+          2,
+          4,
+          3,
+          3
+        ],
+        "dtype": "float64"
+      },
+      "phase": {
+        "shape": [
+          2696
+        ],
+        "dtype": "int64"
+      },
+      "observation_tick": {
+        "shape": [
+          674
+        ],
+        "dtype": "int64"
+      }
+    },
+    "right_1005": {
+      "joint_target": {
+        "shape": [
+          3069,
+          38
+        ],
+        "dtype": "float64"
+      },
+      "sensor": {
+        "shape": [
+          768,
+          508
+        ],
+        "dtype": "float32"
+      },
+      "head_rgb": {
+        "shape": [
+          768,
+          180,
+          320,
+          3
+        ],
+        "dtype": "uint8"
+      },
+      "tactile_n": {
+        "shape": [
+          768,
+          2,
+          4,
+          3,
+          3
+        ],
+        "dtype": "float64"
+      },
+      "phase": {
+        "shape": [
+          3069
+        ],
+        "dtype": "int64"
+      },
+      "observation_tick": {
+        "shape": [
+          768
+        ],
+        "dtype": "int64"
+      }
+    },
+    "left_4004": {
+      "joint_target": {
+        "shape": [
+          2694,
+          38
+        ],
+        "dtype": "float64"
+      },
+      "sensor": {
+        "shape": [
+          674,
+          508
+        ],
+        "dtype": "float32"
+      },
+      "head_rgb": {
+        "shape": [
+          674,
+          180,
+          320,
+          3
+        ],
+        "dtype": "uint8"
+      },
+      "tactile_n": {
+        "shape": [
+          674,
+          2,
+          4,
+          3,
+          3
+        ],
+        "dtype": "float64"
+      },
+      "phase": {
+        "shape": [
+          2694
+        ],
+        "dtype": "int64"
+      },
+      "observation_tick": {
+        "shape": [
+          674
+        ],
+        "dtype": "int64"
+      }
+    },
+    "right_1006": {
+      "joint_target": {
+        "shape": [
+          3061,
+          38
+        ],
+        "dtype": "float64"
+      },
+      "sensor": {
+        "shape": [
+          766,
+          508
+        ],
+        "dtype": "float32"
+      },
+      "head_rgb": {
+        "shape": [
+          766,
+          180,
+          320,
+          3
+        ],
+        "dtype": "uint8"
+      },
+      "tactile_n": {
+        "shape": [
+          766,
+          2,
+          4,
+          3,
+          3
+        ],
+        "dtype": "float64"
+      },
+      "phase": {
+        "shape": [
+          3061
+        ],
+        "dtype": "int64"
+      },
+      "observation_tick": {
+        "shape": [
+          766
+        ],
+        "dtype": "int64"
+      }
+    },
+    "left_4005": {
+      "joint_target": {
+        "shape": [
+          2701,
+          38
+        ],
+        "dtype": "float64"
+      },
+      "sensor": {
+        "shape": [
+          676,
+          508
+        ],
+        "dtype": "float32"
+      },
+      "head_rgb": {
+        "shape": [
+          676,
+          180,
+          320,
+          3
+        ],
+        "dtype": "uint8"
+      },
+      "tactile_n": {
+        "shape": [
+          676,
+          2,
+          4,
+          3,
+          3
+        ],
+        "dtype": "float64"
+      },
+      "phase": {
+        "shape": [
+          2701
+        ],
+        "dtype": "int64"
+      },
+      "observation_tick": {
+        "shape": [
+          676
+        ],
+        "dtype": "int64"
+      }
+    },
+    "right_1008": {
+      "joint_target": {
+        "shape": [
+          3061,
+          38
+        ],
+        "dtype": "float64"
+      },
+      "sensor": {
+        "shape": [
+          766,
+          508
+        ],
+        "dtype": "float32"
+      },
+      "head_rgb": {
+        "shape": [
+          766,
+          180,
+          320,
+          3
+        ],
+        "dtype": "uint8"
+      },
+      "tactile_n": {
+        "shape": [
+          766,
+          2,
+          4,
+          3,
+          3
+        ],
+        "dtype": "float64"
+      },
+      "phase": {
+        "shape": [
+          3061
+        ],
+        "dtype": "int64"
+      },
+      "observation_tick": {
+        "shape": [
+          766
+        ],
+        "dtype": "int64"
+      }
+    },
+    "left_4006": {
+      "joint_target": {
+        "shape": [
+          2702,
+          38
+        ],
+        "dtype": "float64"
+      },
+      "sensor": {
+        "shape": [
+          676,
+          508
+        ],
+        "dtype": "float32"
+      },
+      "head_rgb": {
+        "shape": [
+          676,
+          180,
+          320,
+          3
+        ],
+        "dtype": "uint8"
+      },
+      "tactile_n": {
+        "shape": [
+          676,
+          2,
+          4,
+          3,
+          3
+        ],
+        "dtype": "float64"
+      },
+      "phase": {
+        "shape": [
+          2702
+        ],
+        "dtype": "int64"
+      },
+      "observation_tick": {
+        "shape": [
+          676
+        ],
+        "dtype": "int64"
+      }
+    },
+    "right_1012": {
+      "joint_target": {
+        "shape": [
+          3031,
+          38
+        ],
+        "dtype": "float64"
+      },
+      "sensor": {
+        "shape": [
+          758,
+          508
+        ],
+        "dtype": "float32"
+      },
+      "head_rgb": {
+        "shape": [
+          758,
+          180,
+          320,
+          3
+        ],
+        "dtype": "uint8"
+      },
+      "tactile_n": {
+        "shape": [
+          758,
+          2,
+          4,
+          3,
+          3
+        ],
+        "dtype": "float64"
+      },
+      "phase": {
+        "shape": [
+          3031
+        ],
+        "dtype": "int64"
+      },
+      "observation_tick": {
+        "shape": [
+          758
+        ],
+        "dtype": "int64"
+      }
+    },
+    "left_4007": {
+      "joint_target": {
+        "shape": [
+          2697,
+          38
+        ],
+        "dtype": "float64"
+      },
+      "sensor": {
+        "shape": [
+          675,
+          508
+        ],
+        "dtype": "float32"
+      },
+      "head_rgb": {
+        "shape": [
+          675,
+          180,
+          320,
+          3
+        ],
+        "dtype": "uint8"
+      },
+      "tactile_n": {
+        "shape": [
+          675,
+          2,
+          4,
+          3,
+          3
+        ],
+        "dtype": "float64"
+      },
+      "phase": {
+        "shape": [
+          2697
+        ],
+        "dtype": "int64"
+      },
+      "observation_tick": {
+        "shape": [
+          675
+        ],
+        "dtype": "int64"
+      }
+    },
+    "right_1016": {
+      "joint_target": {
+        "shape": [
+          3061,
+          38
+        ],
+        "dtype": "float64"
+      },
+      "sensor": {
+        "shape": [
+          766,
+          508
+        ],
+        "dtype": "float32"
+      },
+      "head_rgb": {
+        "shape": [
+          766,
+          180,
+          320,
+          3
+        ],
+        "dtype": "uint8"
+      },
+      "tactile_n": {
+        "shape": [
+          766,
+          2,
+          4,
+          3,
+          3
+        ],
+        "dtype": "float64"
+      },
+      "phase": {
+        "shape": [
+          3061
+        ],
+        "dtype": "int64"
+      },
+      "observation_tick": {
+        "shape": [
+          766
+        ],
+        "dtype": "int64"
+      }
+    },
+    "left_4008": {
+      "joint_target": {
+        "shape": [
+          2702,
+          38
+        ],
+        "dtype": "float64"
+      },
+      "sensor": {
+        "shape": [
+          676,
+          508
+        ],
+        "dtype": "float32"
+      },
+      "head_rgb": {
+        "shape": [
+          676,
+          180,
+          320,
+          3
+        ],
+        "dtype": "uint8"
+      },
+      "tactile_n": {
+        "shape": [
+          676,
+          2,
+          4,
+          3,
+          3
+        ],
+        "dtype": "float64"
+      },
+      "phase": {
+        "shape": [
+          2702
+        ],
+        "dtype": "int64"
+      },
+      "observation_tick": {
+        "shape": [
+          676
+        ],
+        "dtype": "int64"
+      }
+    },
+    "right_1017": {
+      "joint_target": {
+        "shape": [
+          3061,
+          38
+        ],
+        "dtype": "float64"
+      },
+      "sensor": {
+        "shape": [
+          766,
+          508
+        ],
+        "dtype": "float32"
+      },
+      "head_rgb": {
+        "shape": [
+          766,
+          180,
+          320,
+          3
+        ],
+        "dtype": "uint8"
+      },
+      "tactile_n": {
+        "shape": [
+          766,
+          2,
+          4,
+          3,
+          3
+        ],
+        "dtype": "float64"
+      },
+      "phase": {
+        "shape": [
+          3061
+        ],
+        "dtype": "int64"
+      },
+      "observation_tick": {
+        "shape": [
+          766
+        ],
+        "dtype": "int64"
+      }
+    },
+    "left_4009": {
+      "joint_target": {
+        "shape": [
+          2705,
+          38
+        ],
+        "dtype": "float64"
+      },
+      "sensor": {
+        "shape": [
+          677,
+          508
+        ],
+        "dtype": "float32"
+      },
+      "head_rgb": {
+        "shape": [
+          677,
+          180,
+          320,
+          3
+        ],
+        "dtype": "uint8"
+      },
+      "tactile_n": {
+        "shape": [
+          677,
+          2,
+          4,
+          3,
+          3
+        ],
+        "dtype": "float64"
+      },
+      "phase": {
+        "shape": [
+          2705
+        ],
+        "dtype": "int64"
+      },
+      "observation_tick": {
+        "shape": [
+          677
+        ],
+        "dtype": "int64"
+      }
+    },
+    "right_1018": {
+      "joint_target": {
+        "shape": [
+          3047,
+          38
+        ],
+        "dtype": "float64"
+      },
+      "sensor": {
+        "shape": [
+          762,
+          508
+        ],
+        "dtype": "float32"
+      },
+      "head_rgb": {
+        "shape": [
+          762,
+          180,
+          320,
+          3
+        ],
+        "dtype": "uint8"
+      },
+      "tactile_n": {
+        "shape": [
+          762,
+          2,
+          4,
+          3,
+          3
+        ],
+        "dtype": "float64"
+      },
+      "phase": {
+        "shape": [
+          3047
+        ],
+        "dtype": "int64"
+      },
+      "observation_tick": {
+        "shape": [
+          762
+        ],
+        "dtype": "int64"
+      }
+    },
+    "left_4010": {
+      "joint_target": {
+        "shape": [
+          2701,
+          38
+        ],
+        "dtype": "float64"
+      },
+      "sensor": {
+        "shape": [
+          676,
+          508
+        ],
+        "dtype": "float32"
+      },
+      "head_rgb": {
+        "shape": [
+          676,
+          180,
+          320,
+          3
+        ],
+        "dtype": "uint8"
+      },
+      "tactile_n": {
+        "shape": [
+          676,
+          2,
+          4,
+          3,
+          3
+        ],
+        "dtype": "float64"
+      },
+      "phase": {
+        "shape": [
+          2701
+        ],
+        "dtype": "int64"
+      },
+      "observation_tick": {
+        "shape": [
+          676
+        ],
+        "dtype": "int64"
+      }
+    },
+    "right_1020": {
+      "joint_target": {
+        "shape": [
+          3056,
+          38
+        ],
+        "dtype": "float64"
+      },
+      "sensor": {
+        "shape": [
+          764,
+          508
+        ],
+        "dtype": "float32"
+      },
+      "head_rgb": {
+        "shape": [
+          764,
+          180,
+          320,
+          3
+        ],
+        "dtype": "uint8"
+      },
+      "tactile_n": {
+        "shape": [
+          764,
+          2,
+          4,
+          3,
+          3
+        ],
+        "dtype": "float64"
+      },
+      "phase": {
+        "shape": [
+          3056
+        ],
+        "dtype": "int64"
+      },
+      "observation_tick": {
+        "shape": [
+          764
+        ],
+        "dtype": "int64"
+      }
+    },
+    "left_4011": {
+      "joint_target": {
+        "shape": [
+          2701,
+          38
+        ],
+        "dtype": "float64"
+      },
+      "sensor": {
+        "shape": [
+          676,
+          508
+        ],
+        "dtype": "float32"
+      },
+      "head_rgb": {
+        "shape": [
+          676,
+          180,
+          320,
+          3
+        ],
+        "dtype": "uint8"
+      },
+      "tactile_n": {
+        "shape": [
+          676,
+          2,
+          4,
+          3,
+          3
+        ],
+        "dtype": "float64"
+      },
+      "phase": {
+        "shape": [
+          2701
+        ],
+        "dtype": "int64"
+      },
+      "observation_tick": {
+        "shape": [
+          676
+        ],
+        "dtype": "int64"
+      }
+    },
+    "right_1022": {
+      "joint_target": {
+        "shape": [
+          3070,
+          38
+        ],
+        "dtype": "float64"
+      },
+      "sensor": {
+        "shape": [
+          768,
+          508
+        ],
+        "dtype": "float32"
+      },
+      "head_rgb": {
+        "shape": [
+          768,
+          180,
+          320,
+          3
+        ],
+        "dtype": "uint8"
+      },
+      "tactile_n": {
+        "shape": [
+          768,
+          2,
+          4,
+          3,
+          3
+        ],
+        "dtype": "float64"
+      },
+      "phase": {
+        "shape": [
+          3070
+        ],
+        "dtype": "int64"
+      },
+      "observation_tick": {
+        "shape": [
+          768
+        ],
+        "dtype": "int64"
+      }
+    },
+    "left_4012": {
+      "joint_target": {
+        "shape": [
+          2704,
+          38
+        ],
+        "dtype": "float64"
+      },
+      "sensor": {
+        "shape": [
+          676,
+          508
+        ],
+        "dtype": "float32"
+      },
+      "head_rgb": {
+        "shape": [
+          676,
+          180,
+          320,
+          3
+        ],
+        "dtype": "uint8"
+      },
+      "tactile_n": {
+        "shape": [
+          676,
+          2,
+          4,
+          3,
+          3
+        ],
+        "dtype": "float64"
+      },
+      "phase": {
+        "shape": [
+          2704
+        ],
+        "dtype": "int64"
+      },
+      "observation_tick": {
+        "shape": [
+          676
+        ],
+        "dtype": "int64"
+      }
+    },
+    "right_1023": {
+      "joint_target": {
+        "shape": [
+          3101,
+          38
+        ],
+        "dtype": "float64"
+      },
+      "sensor": {
+        "shape": [
+          776,
+          508
+        ],
+        "dtype": "float32"
+      },
+      "head_rgb": {
+        "shape": [
+          776,
+          180,
+          320,
+          3
+        ],
+        "dtype": "uint8"
+      },
+      "tactile_n": {
+        "shape": [
+          776,
+          2,
+          4,
+          3,
+          3
+        ],
+        "dtype": "float64"
+      },
+      "phase": {
+        "shape": [
+          3101
+        ],
+        "dtype": "int64"
+      },
+      "observation_tick": {
+        "shape": [
+          776
+        ],
+        "dtype": "int64"
+      }
+    },
+    "left_4013": {
+      "joint_target": {
+        "shape": [
+          2700,
+          38
+        ],
+        "dtype": "float64"
+      },
+      "sensor": {
+        "shape": [
+          675,
+          508
+        ],
+        "dtype": "float32"
+      },
+      "head_rgb": {
+        "shape": [
+          675,
+          180,
+          320,
+          3
+        ],
+        "dtype": "uint8"
+      },
+      "tactile_n": {
+        "shape": [
+          675,
+          2,
+          4,
+          3,
+          3
+        ],
+        "dtype": "float64"
+      },
+      "phase": {
+        "shape": [
+          2700
+        ],
+        "dtype": "int64"
+      },
+      "observation_tick": {
+        "shape": [
+          675
+        ],
+        "dtype": "int64"
+      }
+    },
+    "right_1029": {
+      "joint_target": {
+        "shape": [
+          3104,
+          38
+        ],
+        "dtype": "float64"
+      },
+      "sensor": {
+        "shape": [
+          776,
+          508
+        ],
+        "dtype": "float32"
+      },
+      "head_rgb": {
+        "shape": [
+          776,
+          180,
+          320,
+          3
+        ],
+        "dtype": "uint8"
+      },
+      "tactile_n": {
+        "shape": [
+          776,
+          2,
+          4,
+          3,
+          3
+        ],
+        "dtype": "float64"
+      },
+      "phase": {
+        "shape": [
+          3104
+        ],
+        "dtype": "int64"
+      },
+      "observation_tick": {
+        "shape": [
+          776
+        ],
+        "dtype": "int64"
+      }
+    },
+    "left_4014": {
+      "joint_target": {
+        "shape": [
+          2701,
+          38
+        ],
+        "dtype": "float64"
+      },
+      "sensor": {
+        "shape": [
+          676,
+          508
+        ],
+        "dtype": "float32"
+      },
+      "head_rgb": {
+        "shape": [
+          676,
+          180,
+          320,
+          3
+        ],
+        "dtype": "uint8"
+      },
+      "tactile_n": {
+        "shape": [
+          676,
+          2,
+          4,
+          3,
+          3
+        ],
+        "dtype": "float64"
+      },
+      "phase": {
+        "shape": [
+          2701
+        ],
+        "dtype": "int64"
+      },
+      "observation_tick": {
+        "shape": [
+          676
+        ],
+        "dtype": "int64"
+      }
+    },
+    "right_1030": {
+      "joint_target": {
+        "shape": [
+          3050,
+          38
+        ],
+        "dtype": "float64"
+      },
+      "sensor": {
+        "shape": [
+          763,
+          508
+        ],
+        "dtype": "float32"
+      },
+      "head_rgb": {
+        "shape": [
+          763,
+          180,
+          320,
+          3
+        ],
+        "dtype": "uint8"
+      },
+      "tactile_n": {
+        "shape": [
+          763,
+          2,
+          4,
+          3,
+          3
+        ],
+        "dtype": "float64"
+      },
+      "phase": {
+        "shape": [
+          3050
+        ],
+        "dtype": "int64"
+      },
+      "observation_tick": {
+        "shape": [
+          763
+        ],
+        "dtype": "int64"
+      }
+    },
+    "left_4015": {
+      "joint_target": {
+        "shape": [
+          2702,
+          38
+        ],
+        "dtype": "float64"
+      },
+      "sensor": {
+        "shape": [
+          676,
+          508
+        ],
+        "dtype": "float32"
+      },
+      "head_rgb": {
+        "shape": [
+          676,
+          180,
+          320,
+          3
+        ],
+        "dtype": "uint8"
+      },
+      "tactile_n": {
+        "shape": [
+          676,
+          2,
+          4,
+          3,
+          3
+        ],
+        "dtype": "float64"
+      },
+      "phase": {
+        "shape": [
+          2702
+        ],
+        "dtype": "int64"
+      },
+      "observation_tick": {
+        "shape": [
+          676
+        ],
+        "dtype": "int64"
+      }
+    },
+    "right_1031": {
+      "joint_target": {
+        "shape": [
+          3057,
+          38
+        ],
+        "dtype": "float64"
+      },
+      "sensor": {
+        "shape": [
+          765,
+          508
+        ],
+        "dtype": "float32"
+      },
+      "head_rgb": {
+        "shape": [
+          765,
+          180,
+          320,
+          3
+        ],
+        "dtype": "uint8"
+      },
+      "tactile_n": {
+        "shape": [
+          765,
+          2,
+          4,
+          3,
+          3
+        ],
+        "dtype": "float64"
+      },
+      "phase": {
+        "shape": [
+          3057
+        ],
+        "dtype": "int64"
+      },
+      "observation_tick": {
+        "shape": [
+          765
+        ],
+        "dtype": "int64"
+      }
+    },
+    "left_4017": {
+      "joint_target": {
+        "shape": [
+          2700,
+          38
+        ],
+        "dtype": "float64"
+      },
+      "sensor": {
+        "shape": [
+          675,
+          508
+        ],
+        "dtype": "float32"
+      },
+      "head_rgb": {
+        "shape": [
+          675,
+          180,
+          320,
+          3
+        ],
+        "dtype": "uint8"
+      },
+      "tactile_n": {
+        "shape": [
+          675,
+          2,
+          4,
+          3,
+          3
+        ],
+        "dtype": "float64"
+      },
+      "phase": {
+        "shape": [
+          2700
+        ],
+        "dtype": "int64"
+      },
+      "observation_tick": {
+        "shape": [
+          675
+        ],
+        "dtype": "int64"
+      }
+    },
+    "right_1038": {
+      "joint_target": {
+        "shape": [
+          3066,
+          38
+        ],
+        "dtype": "float64"
+      },
+      "sensor": {
+        "shape": [
+          767,
+          508
+        ],
+        "dtype": "float32"
+      },
+      "head_rgb": {
+        "shape": [
+          767,
+          180,
+          320,
+          3
+        ],
+        "dtype": "uint8"
+      },
+      "tactile_n": {
+        "shape": [
+          767,
+          2,
+          4,
+          3,
+          3
+        ],
+        "dtype": "float64"
+      },
+      "phase": {
+        "shape": [
+          3066
+        ],
+        "dtype": "int64"
+      },
+      "observation_tick": {
+        "shape": [
+          767
+        ],
+        "dtype": "int64"
+      }
+    },
+    "left_4018": {
+      "joint_target": {
+        "shape": [
+          2696,
+          38
+        ],
+        "dtype": "float64"
+      },
+      "sensor": {
+        "shape": [
+          674,
+          508
+        ],
+        "dtype": "float32"
+      },
+      "head_rgb": {
+        "shape": [
+          674,
+          180,
+          320,
+          3
+        ],
+        "dtype": "uint8"
+      },
+      "tactile_n": {
+        "shape": [
+          674,
+          2,
+          4,
+          3,
+          3
+        ],
+        "dtype": "float64"
+      },
+      "phase": {
+        "shape": [
+          2696
+        ],
+        "dtype": "int64"
+      },
+      "observation_tick": {
+        "shape": [
+          674
+        ],
+        "dtype": "int64"
+      }
+    },
+    "right_1043": {
+      "joint_target": {
+        "shape": [
+          3052,
+          38
+        ],
+        "dtype": "float64"
+      },
+      "sensor": {
+        "shape": [
+          763,
+          508
+        ],
+        "dtype": "float32"
+      },
+      "head_rgb": {
+        "shape": [
+          763,
+          180,
+          320,
+          3
+        ],
+        "dtype": "uint8"
+      },
+      "tactile_n": {
+        "shape": [
+          763,
+          2,
+          4,
+          3,
+          3
+        ],
+        "dtype": "float64"
+      },
+      "phase": {
+        "shape": [
+          3052
+        ],
+        "dtype": "int64"
+      },
+      "observation_tick": {
+        "shape": [
+          763
+        ],
+        "dtype": "int64"
+      }
+    },
+    "left_4019": {
+      "joint_target": {
+        "shape": [
+          2706,
+          38
+        ],
+        "dtype": "float64"
+      },
+      "sensor": {
+        "shape": [
+          677,
+          508
+        ],
+        "dtype": "float32"
+      },
+      "head_rgb": {
+        "shape": [
+          677,
+          180,
+          320,
+          3
+        ],
+        "dtype": "uint8"
+      },
+      "tactile_n": {
+        "shape": [
+          677,
+          2,
+          4,
+          3,
+          3
+        ],
+        "dtype": "float64"
+      },
+      "phase": {
+        "shape": [
+          2706
+        ],
+        "dtype": "int64"
+      },
+      "observation_tick": {
+        "shape": [
+          677
+        ],
+        "dtype": "int64"
+      }
+    },
+    "right_1044": {
+      "joint_target": {
+        "shape": [
+          3049,
+          38
+        ],
+        "dtype": "float64"
+      },
+      "sensor": {
+        "shape": [
+          763,
+          508
+        ],
+        "dtype": "float32"
+      },
+      "head_rgb": {
+        "shape": [
+          763,
+          180,
+          320,
+          3
+        ],
+        "dtype": "uint8"
+      },
+      "tactile_n": {
+        "shape": [
+          763,
+          2,
+          4,
+          3,
+          3
+        ],
+        "dtype": "float64"
+      },
+      "phase": {
+        "shape": [
+          3049
+        ],
+        "dtype": "int64"
+      },
+      "observation_tick": {
+        "shape": [
+          763
+        ],
+        "dtype": "int64"
+      }
+    },
+    "left_4020": {
+      "joint_target": {
+        "shape": [
+          2706,
+          38
+        ],
+        "dtype": "float64"
+      },
+      "sensor": {
+        "shape": [
+          677,
+          508
+        ],
+        "dtype": "float32"
+      },
+      "head_rgb": {
+        "shape": [
+          677,
+          180,
+          320,
+          3
+        ],
+        "dtype": "uint8"
+      },
+      "tactile_n": {
+        "shape": [
+          677,
+          2,
+          4,
+          3,
+          3
+        ],
+        "dtype": "float64"
+      },
+      "phase": {
+        "shape": [
+          2706
+        ],
+        "dtype": "int64"
+      },
+      "observation_tick": {
+        "shape": [
+          677
+        ],
+        "dtype": "int64"
+      }
+    },
+    "right_1048": {
+      "joint_target": {
+        "shape": [
+          3039,
+          38
+        ],
+        "dtype": "float64"
+      },
+      "sensor": {
+        "shape": [
+          760,
+          508
+        ],
+        "dtype": "float32"
+      },
+      "head_rgb": {
+        "shape": [
+          760,
+          180,
+          320,
+          3
+        ],
+        "dtype": "uint8"
+      },
+      "tactile_n": {
+        "shape": [
+          760,
+          2,
+          4,
+          3,
+          3
+        ],
+        "dtype": "float64"
+      },
+      "phase": {
+        "shape": [
+          3039
+        ],
+        "dtype": "int64"
+      },
+      "observation_tick": {
+        "shape": [
+          760
+        ],
+        "dtype": "int64"
+      }
+    },
+    "left_4021": {
+      "joint_target": {
+        "shape": [
+          2685,
+          38
+        ],
+        "dtype": "float64"
+      },
+      "sensor": {
+        "shape": [
+          672,
+          508
+        ],
+        "dtype": "float32"
+      },
+      "head_rgb": {
+        "shape": [
+          672,
+          180,
+          320,
+          3
+        ],
+        "dtype": "uint8"
+      },
+      "tactile_n": {
+        "shape": [
+          672,
+          2,
+          4,
+          3,
+          3
+        ],
+        "dtype": "float64"
+      },
+      "phase": {
+        "shape": [
+          2685
+        ],
+        "dtype": "int64"
+      },
+      "observation_tick": {
+        "shape": [
+          672
+        ],
+        "dtype": "int64"
+      }
+    },
+    "right_1049": {
+      "joint_target": {
+        "shape": [
+          3051,
+          38
+        ],
+        "dtype": "float64"
+      },
+      "sensor": {
+        "shape": [
+          763,
+          508
+        ],
+        "dtype": "float32"
+      },
+      "head_rgb": {
+        "shape": [
+          763,
+          180,
+          320,
+          3
+        ],
+        "dtype": "uint8"
+      },
+      "tactile_n": {
+        "shape": [
+          763,
+          2,
+          4,
+          3,
+          3
+        ],
+        "dtype": "float64"
+      },
+      "phase": {
+        "shape": [
+          3051
+        ],
+        "dtype": "int64"
+      },
+      "observation_tick": {
+        "shape": [
+          763
+        ],
+        "dtype": "int64"
+      }
+    },
+    "left_4022": {
+      "joint_target": {
+        "shape": [
+          2706,
+          38
+        ],
+        "dtype": "float64"
+      },
+      "sensor": {
+        "shape": [
+          677,
+          508
+        ],
+        "dtype": "float32"
+      },
+      "head_rgb": {
+        "shape": [
+          677,
+          180,
+          320,
+          3
+        ],
+        "dtype": "uint8"
+      },
+      "tactile_n": {
+        "shape": [
+          677,
+          2,
+          4,
+          3,
+          3
+        ],
+        "dtype": "float64"
+      },
+      "phase": {
+        "shape": [
+          2706
+        ],
+        "dtype": "int64"
+      },
+      "observation_tick": {
+        "shape": [
+          677
+        ],
+        "dtype": "int64"
+      }
+    },
+    "right_1054": {
+      "joint_target": {
+        "shape": [
+          3226,
+          38
+        ],
+        "dtype": "float64"
+      },
+      "sensor": {
+        "shape": [
+          807,
+          508
+        ],
+        "dtype": "float32"
+      },
+      "head_rgb": {
+        "shape": [
+          807,
+          180,
+          320,
+          3
+        ],
+        "dtype": "uint8"
+      },
+      "tactile_n": {
+        "shape": [
+          807,
+          2,
+          4,
+          3,
+          3
+        ],
+        "dtype": "float64"
+      },
+      "phase": {
+        "shape": [
+          3226
+        ],
+        "dtype": "int64"
+      },
+      "observation_tick": {
+        "shape": [
+          807
+        ],
+        "dtype": "int64"
+      }
+    },
+    "left_4024": {
+      "joint_target": {
+        "shape": [
+          2701,
+          38
+        ],
+        "dtype": "float64"
+      },
+      "sensor": {
+        "shape": [
+          676,
+          508
+        ],
+        "dtype": "float32"
+      },
+      "head_rgb": {
+        "shape": [
+          676,
+          180,
+          320,
+          3
+        ],
+        "dtype": "uint8"
+      },
+      "tactile_n": {
+        "shape": [
+          676,
+          2,
+          4,
+          3,
+          3
+        ],
+        "dtype": "float64"
+      },
+      "phase": {
+        "shape": [
+          2701
+        ],
+        "dtype": "int64"
+      },
+      "observation_tick": {
+        "shape": [
+          676
+        ],
+        "dtype": "int64"
+      }
+    },
+    "right_1056": {
+      "joint_target": {
+        "shape": [
+          3041,
+          38
+        ],
+        "dtype": "float64"
+      },
+      "sensor": {
+        "shape": [
+          761,
+          508
+        ],
+        "dtype": "float32"
+      },
+      "head_rgb": {
+        "shape": [
+          761,
+          180,
+          320,
+          3
+        ],
+        "dtype": "uint8"
+      },
+      "tactile_n": {
+        "shape": [
+          761,
+          2,
+          4,
+          3,
+          3
+        ],
+        "dtype": "float64"
+      },
+      "phase": {
+        "shape": [
+          3041
+        ],
+        "dtype": "int64"
+      },
+      "observation_tick": {
+        "shape": [
+          761
+        ],
+        "dtype": "int64"
+      }
+    },
+    "left_4025": {
+      "joint_target": {
+        "shape": [
+          2705,
+          38
+        ],
+        "dtype": "float64"
+      },
+      "sensor": {
+        "shape": [
+          677,
+          508
+        ],
+        "dtype": "float32"
+      },
+      "head_rgb": {
+        "shape": [
+          677,
+          180,
+          320,
+          3
+        ],
+        "dtype": "uint8"
+      },
+      "tactile_n": {
+        "shape": [
+          677,
+          2,
+          4,
+          3,
+          3
+        ],
+        "dtype": "float64"
+      },
+      "phase": {
+        "shape": [
+          2705
+        ],
+        "dtype": "int64"
+      },
+      "observation_tick": {
+        "shape": [
+          677
+        ],
+        "dtype": "int64"
+      }
+    },
+    "right_1060": {
+      "joint_target": {
+        "shape": [
+          3102,
+          38
+        ],
+        "dtype": "float64"
+      },
+      "sensor": {
+        "shape": [
+          776,
+          508
+        ],
+        "dtype": "float32"
+      },
+      "head_rgb": {
+        "shape": [
+          776,
+          180,
+          320,
+          3
+        ],
+        "dtype": "uint8"
+      },
+      "tactile_n": {
+        "shape": [
+          776,
+          2,
+          4,
+          3,
+          3
+        ],
+        "dtype": "float64"
+      },
+      "phase": {
+        "shape": [
+          3102
+        ],
+        "dtype": "int64"
+      },
+      "observation_tick": {
+        "shape": [
+          776
+        ],
+        "dtype": "int64"
+      }
+    },
+    "left_4026": {
+      "joint_target": {
+        "shape": [
+          2702,
+          38
+        ],
+        "dtype": "float64"
+      },
+      "sensor": {
+        "shape": [
+          676,
+          508
+        ],
+        "dtype": "float32"
+      },
+      "head_rgb": {
+        "shape": [
+          676,
+          180,
+          320,
+          3
+        ],
+        "dtype": "uint8"
+      },
+      "tactile_n": {
+        "shape": [
+          676,
+          2,
+          4,
+          3,
+          3
+        ],
+        "dtype": "float64"
+      },
+      "phase": {
+        "shape": [
+          2702
+        ],
+        "dtype": "int64"
+      },
+      "observation_tick": {
+        "shape": [
+          676
+        ],
+        "dtype": "int64"
+      }
+    },
+    "right_1064": {
+      "joint_target": {
+        "shape": [
+          3052,
+          38
+        ],
+        "dtype": "float64"
+      },
+      "sensor": {
+        "shape": [
+          763,
+          508
+        ],
+        "dtype": "float32"
+      },
+      "head_rgb": {
+        "shape": [
+          763,
+          180,
+          320,
+          3
+        ],
+        "dtype": "uint8"
+      },
+      "tactile_n": {
+        "shape": [
+          763,
+          2,
+          4,
+          3,
+          3
+        ],
+        "dtype": "float64"
+      },
+      "phase": {
+        "shape": [
+          3052
+        ],
+        "dtype": "int64"
+      },
+      "observation_tick": {
+        "shape": [
+          763
+        ],
+        "dtype": "int64"
+      }
+    },
+    "left_4027": {
+      "joint_target": {
+        "shape": [
+          2700,
+          38
+        ],
+        "dtype": "float64"
+      },
+      "sensor": {
+        "shape": [
+          675,
+          508
+        ],
+        "dtype": "float32"
+      },
+      "head_rgb": {
+        "shape": [
+          675,
+          180,
+          320,
+          3
+        ],
+        "dtype": "uint8"
+      },
+      "tactile_n": {
+        "shape": [
+          675,
+          2,
+          4,
+          3,
+          3
+        ],
+        "dtype": "float64"
+      },
+      "phase": {
+        "shape": [
+          2700
+        ],
+        "dtype": "int64"
+      },
+      "observation_tick": {
+        "shape": [
+          675
+        ],
+        "dtype": "int64"
+      }
+    },
+    "right_1066": {
+      "joint_target": {
+        "shape": [
+          3056,
+          38
+        ],
+        "dtype": "float64"
+      },
+      "sensor": {
+        "shape": [
+          764,
+          508
+        ],
+        "dtype": "float32"
+      },
+      "head_rgb": {
+        "shape": [
+          764,
+          180,
+          320,
+          3
+        ],
+        "dtype": "uint8"
+      },
+      "tactile_n": {
+        "shape": [
+          764,
+          2,
+          4,
+          3,
+          3
+        ],
+        "dtype": "float64"
+      },
+      "phase": {
+        "shape": [
+          3056
+        ],
+        "dtype": "int64"
+      },
+      "observation_tick": {
+        "shape": [
+          764
+        ],
+        "dtype": "int64"
+      }
+    },
+    "left_4028": {
+      "joint_target": {
+        "shape": [
+          2688,
+          38
+        ],
+        "dtype": "float64"
+      },
+      "sensor": {
+        "shape": [
+          672,
+          508
+        ],
+        "dtype": "float32"
+      },
+      "head_rgb": {
+        "shape": [
+          672,
+          180,
+          320,
+          3
+        ],
+        "dtype": "uint8"
+      },
+      "tactile_n": {
+        "shape": [
+          672,
+          2,
+          4,
+          3,
+          3
+        ],
+        "dtype": "float64"
+      },
+      "phase": {
+        "shape": [
+          2688
+        ],
+        "dtype": "int64"
+      },
+      "observation_tick": {
+        "shape": [
+          672
+        ],
+        "dtype": "int64"
+      }
+    },
+    "right_1067": {
+      "joint_target": {
+        "shape": [
+          3053,
+          38
+        ],
+        "dtype": "float64"
+      },
+      "sensor": {
+        "shape": [
+          764,
+          508
+        ],
+        "dtype": "float32"
+      },
+      "head_rgb": {
+        "shape": [
+          764,
+          180,
+          320,
+          3
+        ],
+        "dtype": "uint8"
+      },
+      "tactile_n": {
+        "shape": [
+          764,
+          2,
+          4,
+          3,
+          3
+        ],
+        "dtype": "float64"
+      },
+      "phase": {
+        "shape": [
+          3053
+        ],
+        "dtype": "int64"
+      },
+      "observation_tick": {
+        "shape": [
+          764
+        ],
+        "dtype": "int64"
+      }
+    }
+  }
+}

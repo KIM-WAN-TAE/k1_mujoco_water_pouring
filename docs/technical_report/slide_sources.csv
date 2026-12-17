@@ -1,0 +1,41 @@
+﻿slide,title,sources
+1,K1 양팔 물 따르기,근거 기준시각 2026-12-16 17:22 KST · 현재 실행 코드와 고정 스냅샷
+2,기술 보고의 구성,
+3,작업 성공은 따르기 이후까지 확인한다,vision_env.py · vision_halfcup_policy.py · source manifest
+4,기존 시각 정책 위에 정렬 보정을 추가한다,vision_fixed.py · vision_mirror_ppo.py · vision_half_match.py
+5,외부 시점과 헤드캠은 같은 물리 상태를 본다,visual_replay.json · right_2502/raw.npz · 새 명령 재생 외부 렌더 / 저장 원본 RGB
+6,접촉 교사로 생성한 뒤 명령만 재생한다,vision_halfcup.py · vision_halfcup_publish.py · source_manifest.json
+7,시범 생성 전반 · 파지에서 물 따르기까지,right_2502 · visual_replay.json · MuJoCo 외부 카메라
+8,시범 생성 후반 · 정렬에서 최종 종료까지,right_2502 · visual_replay.json · MuJoCo 외부 카메라
+9,기하학적 안착과 물리적 종료를 함께 검사한다,vision_halfcup_publish.py · vision_env.py · attempts / diagnostics JSON
+10,헤드캠도 에피소드별 NPZ에 포함된다,K1_water_pouring_96_dataset/schema.json · joints.json · tools/load_demo.py
+11,MuJoCo 상태를 카메라로 렌더링해 RGB를 저장한다,vision_env.py/HeadCamera.capture · vision_fixed.py/observe · right_2502
+12,원본 RGB와 16×9 축소 특징을 함께 보존한다,"vision_env.py/features · raw.npz/head_rgb,sensor,observation_tick"
+13,원본 헤드캠으로 본 좌우 작업,episodes/left/left_0004/raw.npz · episodes/right/right_2000/raw.npz
+14,48개 배치를 좌우 대칭으로 실행했다,manifest.json/world_xy_m · positions_96.csv
+15,팔이 닿는 범위와 성공 수집 범위를 겹친다,reachability_grid.npz · reachability_method.json · 2 cm grid IK
+16,현재 수집 범위는 성공 조건으로 걸러진 영역이다,source_manifest / generation · fixed torso model · reachability_method.json
+17,현재 정렬 정책의 입력은 196차원이다,vision_mirror_ppo.py/features · Actor · STD / UNIT
+18,정규화된 6축 출력을 작은 정렬량으로 바꾼다,vision_mirror_ppo.py/Trial.correct · UNIT · STD
+19,관절 변화량을 학습해 residual encoder를 준비한다,"vision_mirror_ppo.py/demos,warm · half_dapg/bc.json"
+20,교사 명령을 재생하며 6축 보정 정답을 만든다,"vision_half_dapg_labels.py/Shadow.correct,extract · half_dapg/labels.json"
+21,접촉이 유지되는 정렬 품질을 먼저 정의한다,vision_mirror_credit.py/quality · truth used for training score only
+22,안착 직전 화면과 촉각 패드가 제공하는 정보,right_2502 · 외부 화면 tick 1780 / 가장 가까운 촉각 관측 tick 1780
+23,160 ms 보정 구간의 개선과 종료 이벤트를 결합한다,vision_mirror_credit.py/rewards · current matched PPO/DAPG reward
+24,GAE로 개입의 장기 기여도를 계산한다,"vision_mirror_credit.py/advantages,train · vision_half_match.py/trajectory"
+25,확률비 clipping으로 정책 갱신을 제한한다,vision_mirror_credit.py/train · PPO paper arXiv:1707.06347
+26,8회 epoch와 추가 KL 가드로 갱신량을 관리한다,vision_mirror_credit.py/train · vision_mirror_ppo.py/STD
+27,시범 likelihood를 더한 정책경사를 계산한다,dapg.py/update_policy · vision_half_match.py/ng · arXiv:1709.10087
+28,Fisher 방향과 KL 제한으로 DAPG를 갱신한다,"dapg.py/conjugate_gradient,update_policy · vision_half_match.py/ng"
+29,동일 residual과 보상에서 갱신 방식을 비교한다,vision_half_match.py · vision_mirror_credit.py · dapg.py
+30,센서로 cut을 예측해 80 mL 부근에서 복귀한다,"vision_halfcup_policy.py/learn_volume,Volume.capture · vision_halfcup.py"
+31,40 ms·120 ms의 접촉 변화를 추가로 관측한다,vision_touch_window.py · vision_half_temporal.py · window_check.json
+32,학습·선택·독립 검증의 역할을 나눈다,"half_match/protocol.json · train_jobs,compare · selected.json"
+33,개발 평가에서는 DAPG 우위를 확인하지 못했다,half_match/development_scores.json · selected.json · snapshot 17:22 KST
+34,"평가는 진행 중이며, 중간 수치로 결론을 내리지 않는다",snapshot.json · half_match/progress.json · half_temporal/progress.json
+35,PPO·DAPG 작업자의 저장 상태를 같은 시점으로 본다,visual_sources.json · MATCH / TIME 작업자 텔레메트리 · 데스크톱 캡처 아님
+36,센서 관측부터 정책 갱신까지 연결한다,vision_half_match.py · vision_mirror_ppo.py/Trial · vision_mirror_recovery.py
+37,보정 효과와 전체 작업 일반화를 나눠 검증한다,dataset manifest · reachability_method.json · half_match / half_temporal evidence
+38,환경 step reward와 residual 학습 보상을 분리한다,vision_env.py/JointEnv.step · vision_mirror_credit.py/rewards
+39,주기와 좌표를 맞춰야 같은 메커니즘이 실행된다,joints.json · load_demo.py · vision_env.py · vision_mirror_ppo.py
+40,수식·수치·실험 설정을 코드와 연결했다,evidence/SHA256SUMS · snapshot.json · equations.tex · slide_sources.csv

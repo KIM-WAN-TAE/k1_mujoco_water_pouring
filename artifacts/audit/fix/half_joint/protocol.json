@@ -1,0 +1,28 @@
+{
+  "inputs": 288,
+  "joint_lags_ms": [
+    40,
+    120
+  ],
+  "finger_load_lags_ms": [
+    40,
+    120
+  ],
+  "observations_hz": 25,
+  "updates": 3,
+  "episodes": 36,
+  "seed": 751407,
+  "mode": 0,
+  "selection": "development complete, right, seat, earliest",
+  "ablation": "same weights without load history or without motion history on dev",
+  "hashes": {
+    "plan.json": "c5a24d4bd4ccc781c8d2be13ee6eda7eeb515b5f57e0bc3cf74dc8c09b8b8e27",
+    "development.json": "9a7f34559e34749d3ef6376980b1f494dd9301c8ab80f3a37572188dee2d4cf6",
+    "independent.json": "992294d5f7f7be560e727f8b5b33b1947a34be45866cd77605f6865eb9d2d8be",
+    "vision_half_joint.py": "080f5d93bd6fd17d9117b76132226f807c8dd3da32650b16d60f362dcfc1e770",
+    "vision_joint_load.py": "f66fdc7a3332ef793b95d34c6a57202d4cba4a2a97c7288039956add2acac63a",
+    "vision_half_temporal.py": "3edd55eaf38862b0a2833a669300c4142ab8268c4703b40517802ad225d84ffc",
+    "vision_half_match.py": "25ee41af4112b5fb016d6e03ce39dfeb768b5b3e15677fb0bc4797a26b7982dd",
+    "vision_mirror_ppo.py": "953be5c5970fe02d6216cf1aedef205efb29ad8318888a1c8cc9ff66e71658e2"
+  }
+}

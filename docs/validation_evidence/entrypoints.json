@@ -1,0 +1,34 @@
+{
+  "view": {
+    "returncode": 0,
+    "stderr": ""
+  },
+  "doctor": {
+    "returncode": 0,
+    "stderr": ""
+  },
+  "replay": {
+    "returncode": 0,
+    "stderr": ""
+  },
+  "check": {
+    "returncode": 0,
+    "stderr": ""
+  },
+  "collect": {
+    "returncode": 0,
+    "stderr": ""
+  },
+  "train": {
+    "returncode": 0,
+    "stderr": ""
+  },
+  "evaluate": {
+    "returncode": 0,
+    "stderr": ""
+  },
+  "generate": {
+    "returncode": 0,
+    "stderr": ""
+  }
+}

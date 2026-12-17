@@ -1,0 +1,15 @@
+{
+  "slides": 40,
+  "pdf_pages": 40,
+  "latex_equations": 24,
+  "pptx_unique_zip_parts": true,
+  "pdf_text_outside_page": [],
+  "fonts": "Noto Sans / Noto Sans CJK KR, PDF embedded",
+  "conversion": "LibreOffice Impress 24.2.7.2",
+  "snapshot": "2026-12-16 17:22 KST",
+  "independent_evaluation": "in progress at snapshot",
+  "math_objects": "LaTeX-rendered images with source in notes and equations.tex",
+  "visual_review": "All pages rendered to contact sheets; detailed inspection of math and high-density slides.",
+  "revision": "Smaller formulas and explanations for all 24 equations across 13 slides; 7 added visual explanation slides",
+  "visual_validation": "Archived right_2502 replay succeeded with matching final volume; original RAW images, external replay renders and stored worker telemetry separately labeled"
+}

@@ -1,0 +1,25 @@
+{
+  "updates": 3,
+  "seed": 751407,
+  "mode": 0,
+  "episodes_per_batch": 36,
+  "labels": {
+    "episodes": 48,
+    "labels": 321,
+    "angular_targets_updated": 308,
+    "calibration": "5091a775009f17eacf60b008fe1702d3cd5b9b40ced2423fc7d71a84e070ce90"
+  },
+  "selection": "most complete, most right, most seated, earliest on 48 development cases",
+  "baseline": "joint load first update and 17/240 independent benchmark; no automatic replacement",
+  "hashes": {
+    "vision_half_angle.py": "ddf3ab2a260d1e6f236b5d57c600ebf6c55ad09b6e996db09b0db1bb03380b2c",
+    "vision_angle_student.py": "9927f2e35b664382f2606841bfd27c30843c220515b4f87ddd74ac47e5599f40",
+    "vision_angle_fit.py": "63df8bbf88d34b9322dff3007c2b49e5c7e72b3e4c11eea6ee0caf47b2df36e3",
+    "vision_angle_collect.py": "42bb8df9ba31367b82276b2e50cfde985631be054c7bf52271b700a9e0a6a973",
+    "vision_half_joint.py": "080f5d93bd6fd17d9117b76132226f807c8dd3da32650b16d60f362dcfc1e770",
+    "plan.json": "c5a24d4bd4ccc781c8d2be13ee6eda7eeb515b5f57e0bc3cf74dc8c09b8b8e27",
+    "development.json": "9a7f34559e34749d3ef6376980b1f494dd9301c8ab80f3a37572188dee2d4cf6",
+    "independent.json": "992294d5f7f7be560e727f8b5b33b1947a34be45866cd77605f6865eb9d2d8be",
+    "warm.pt": "f39e80c1d5d814d033a046aa2ee896b031b2fee089bd61ac49ed56a68a2be506"
+  }
+}

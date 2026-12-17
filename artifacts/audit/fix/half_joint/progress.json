@@ -1,0 +1,18 @@
+{
+  "at": "2026-12-16T17:35:42",
+  "limit": 16,
+  "groups": {
+    "ppo_dev_01": {
+      "done": 28,
+      "total": 48,
+      "success": 2,
+      "active": 7
+    },
+    "dapg_dev_01": {
+      "done": 25,
+      "total": 48,
+      "success": 3,
+      "active": 9
+    }
+  }
+}

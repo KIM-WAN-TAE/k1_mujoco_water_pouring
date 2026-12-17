@@ -1,0 +1,19 @@
+{
+  "algorithm": "ppo",
+  "checkpoint": "/home/robotis-ai/.K1_handoff_relocation_test/outputs/current/ppo_00.pt",
+  "checkpoint_sha256": "e89225a364b3de7907a53da092f92a52ada833675060bb522ca3a49c09a3260e",
+  "split": "independent",
+  "evaluated": 1,
+  "total": 240,
+  "complete_split": false,
+  "score": {
+    "n": 1,
+    "approach": 1,
+    "seat": 0,
+    "seal": 0,
+    "complete": 0,
+    "left": 0,
+    "right": 0,
+    "within_volume": 1
+  }
+}

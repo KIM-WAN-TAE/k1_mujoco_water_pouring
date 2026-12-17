@@ -1,0 +1,154 @@
+{
+  "backup": "/home/robotis-ai/rl_intern_archive/20261216_175031",
+  "moves": [
+    {
+      "from": "/home/robotis-ai/rl_intern/cyclo_inteligence_k1",
+      "to": "/home/robotis-ai/rl_intern_archive/20261216_175031/cyclo_inteligence_k1"
+    },
+    {
+      "from": "/home/robotis-ai/rl_intern/final_pipeline",
+      "to": "/home/robotis-ai/rl_intern_archive/20261216_175031/final_pipeline"
+    },
+    {
+      "from": "/home/robotis-ai/rl_intern/eval",
+      "to": "/home/robotis-ai/rl_intern_archive/20261216_175031/eval"
+    },
+    {
+      "from": "/home/robotis-ai/rl_intern/src",
+      "to": "/home/robotis-ai/rl_intern_archive/20261216_175031/src"
+    },
+    {
+      "from": "/home/robotis-ai/rl_intern/tests",
+      "to": "/home/robotis-ai/rl_intern_archive/20261216_175031/tests"
+    },
+    {
+      "from": "/home/robotis-ai/rl_intern/runs",
+      "to": "/home/robotis-ai/rl_intern_archive/20261216_175031/runs"
+    },
+    {
+      "from": "/home/robotis-ai/rl_intern/tech_report",
+      "to": "/home/robotis-ai/rl_intern_archive/20261216_175031/tech_report"
+    },
+    {
+      "from": "/home/robotis-ai/rl_intern/sync_xr1_checkpoint_archive.py",
+      "to": "/home/robotis-ai/rl_intern_archive/20261216_175031/sync_xr1_checkpoint_archive.py"
+    },
+    {
+      "from": "/home/robotis-ai/rl_intern/README.md",
+      "to": "/home/robotis-ai/rl_intern_archive/20261216_175031/README.md"
+    },
+    {
+      "from": "/home/robotis-ai/rl_intern/__pycache__",
+      "to": "/home/robotis-ai/rl_intern_archive/20261216_175031/__pycache__"
+    },
+    {
+      "from": "/home/robotis-ai/rl_intern/.pytest_cache",
+      "to": "/home/robotis-ai/rl_intern_archive/20261216_175031/.pytest_cache"
+    },
+    {
+      "from": "/home/robotis-ai/rl_intern/.runtime-cache",
+      "to": "/home/robotis-ai/rl_intern_archive/20261216_175031/.runtime-cache"
+    },
+    {
+      "from": "/home/robotis-ai/rl_intern/docs/2026-12-07_10-17-20_k1_goal_image_docking.md",
+      "to": "/home/robotis-ai/rl_intern_archive/20261216_175031/docs/2026-12-07_10-17-20_k1_goal_image_docking.md"
+    },
+    {
+      "from": "/home/robotis-ai/rl_intern/docs/2026-12-07_09-52-30_k1_vla_recovery.md",
+      "to": "/home/robotis-ai/rl_intern_archive/20261216_175031/docs/2026-12-07_09-52-30_k1_vla_recovery.md"
+    },
+    {
+      "from": "/home/robotis-ai/rl_intern/docs/2026-12-07_10-01-28_k1_return_candidate_selection.md",
+      "to": "/home/robotis-ai/rl_intern_archive/20261216_175031/docs/2026-12-07_10-01-28_k1_return_candidate_selection.md"
+    },
+    {
+      "from": "/home/robotis-ai/rl_intern/docs/2026-12-07_09-41-10_k1_vla_references.md",
+      "to": "/home/robotis-ai/rl_intern_archive/20261216_175031/docs/2026-12-07_09-41-10_k1_vla_references.md"
+    },
+    {
+      "from": "/home/robotis-ai/rl_intern/docs/2026-12-07_10-11-35_k1_independent_autonomy.md",
+      "to": "/home/robotis-ai/rl_intern_archive/20261216_175031/docs/2026-12-07_10-11-35_k1_independent_autonomy.md"
+    },
+    {
+      "from": "/home/robotis-ai/rl_intern/docs/2026-12-07_10-28-10_k1_docking_retraining.md",
+      "to": "/home/robotis-ai/rl_intern_archive/20261216_175031/docs/2026-12-07_10-28-10_k1_docking_retraining.md"
+    },
+    {
+      "from": "/home/robotis-ai/rl_intern/docs/KR",
+      "to": "/home/robotis-ai/rl_intern_archive/20261216_175031/docs/KR"
+    },
+    {
+      "from": "/home/robotis-ai/rl_intern/docs/2026-12-07_09-41-10_k1_vla_run.md",
+      "to": "/home/robotis-ai/rl_intern_archive/20261216_175031/docs/2026-12-07_09-41-10_k1_vla_run.md"
+    },
+    {
+      "from": "/home/robotis-ai/rl_intern/ikea_water_dapg/physical",
+      "to": "/home/robotis-ai/rl_intern/simulation/assets/physical"
+    },
+    {
+      "from": "/home/robotis-ai/rl_intern/ikea_water_dapg/fluid",
+      "to": "/home/robotis-ai/rl_intern/simulation/assets/fluid"
+    },
+    {
+      "from": "/home/robotis-ai/rl_intern/ikea_water_dapg/requirements.txt",
+      "to": "/home/robotis-ai/rl_intern_archive/20261216_175031/ikea_water_dapg/requirements.txt"
+    },
+    {
+      "from": "/home/robotis-ai/rl_intern/ikea_water_dapg/run.py",
+      "to": "/home/robotis-ai/rl_intern_archive/20261216_175031/ikea_water_dapg/run.py"
+    },
+    {
+      "from": "/home/robotis-ai/rl_intern/ikea_water_dapg/dapg.py",
+      "to": "/home/robotis-ai/rl_intern_archive/20261216_175031/ikea_water_dapg/dapg.py"
+    },
+    {
+      "from": "/home/robotis-ai/rl_intern/ikea_water_dapg/scene.py",
+      "to": "/home/robotis-ai/rl_intern_archive/20261216_175031/ikea_water_dapg/scene.py"
+    },
+    {
+      "from": "/home/robotis-ai/rl_intern/ikea_water_dapg/LICENSE",
+      "to": "/home/robotis-ai/rl_intern_archive/20261216_175031/ikea_water_dapg/LICENSE"
+    },
+    {
+      "from": "/home/robotis-ai/rl_intern/ikea_water_dapg/learning.py",
+      "to": "/home/robotis-ai/rl_intern_archive/20261216_175031/ikea_water_dapg/learning.py"
+    },
+    {
+      "from": "/home/robotis-ai/rl_intern/ikea_water_dapg/environment.py",
+      "to": "/home/robotis-ai/rl_intern_archive/20261216_175031/ikea_water_dapg/environment.py"
+    },
+    {
+      "from": "/home/robotis-ai/rl_intern/ikea_water_dapg/__pycache__",
+      "to": "/home/robotis-ai/rl_intern_archive/20261216_175031/ikea_water_dapg/__pycache__"
+    },
+    {
+      "from": "/home/robotis-ai/rl_intern/ikea_water_dapg/runs",
+      "to": "/home/robotis-ai/rl_intern_archive/20261216_175031/ikea_water_dapg/runs"
+    },
+    {
+      "from": "/home/robotis-ai/rl_intern/ikea_water_dapg/MUJOCO_LOG.TXT",
+      "to": "/home/robotis-ai/rl_intern_archive/20261216_175031/ikea_water_dapg/MUJOCO_LOG.TXT"
+    },
+    {
+      "from": "/home/robotis-ai/rl_intern/ikea_water_dapg/.gitignore",
+      "to": "/home/robotis-ai/rl_intern_archive/20261216_175031/ikea_water_dapg/.gitignore"
+    },
+    {
+      "from": "/home/robotis-ai/rl_intern/ikea_water_dapg/README.md",
+      "to": "/home/robotis-ai/rl_intern_archive/20261216_175031/ikea_water_dapg/README.md"
+    },
+    {
+      "from": "/home/robotis-ai/rl_intern/ikea_water_dapg/video.py",
+      "to": "/home/robotis-ai/rl_intern_archive/20261216_175031/ikea_water_dapg/video.py"
+    },
+    {
+      "from": "/home/robotis-ai/rl_intern/ikea_water_dapg/.runtime",
+      "to": "/home/robotis-ai/rl_intern_archive/20261216_175031/ikea_water_dapg/.runtime"
+    },
+    {
+      "from": "/home/robotis-ai/rl_intern/ikea_water_dapg/demonstrations.py",
+      "to": "/home/robotis-ai/rl_intern_archive/20261216_175031/ikea_water_dapg/demonstrations.py"
+    }
+  ],
+  "policy": "No permanent deletion; running K1 source files and original audit outputs remain intact."
+}

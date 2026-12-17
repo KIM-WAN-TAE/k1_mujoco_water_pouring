@@ -1,0 +1,34 @@
+{
+  "left": {
+    "n": 4939,
+    "layouts": 154,
+    "old_reapplied": {
+      "tp": 496,
+      "tn": 4090,
+      "fp": 333,
+      "fn": 20
+    },
+    "out_of_fold": {
+      "tp": 504,
+      "tn": 4344,
+      "fp": 79,
+      "fn": 12
+    }
+  },
+  "right": {
+    "n": 8298,
+    "layouts": 129,
+    "old_reapplied": {
+      "tp": 277,
+      "tn": 6863,
+      "fp": 1063,
+      "fn": 95
+    },
+    "out_of_fold": {
+      "tp": 244,
+      "tn": 7700,
+      "fp": 226,
+      "fn": 128
+    }
+  }
+}

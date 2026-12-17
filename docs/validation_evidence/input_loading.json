@@ -1,0 +1,14 @@
+{
+  "time": "2026-12-16T18:21:20",
+  "project": "/home/robotis-ai/K1_water_RL_handoff",
+  "status": "PASS",
+  "episodes": 96,
+  "model_nq": 62,
+  "model_nu": 39,
+  "broken_links": [],
+  "external_links": [],
+  "python_site_packages_outside_bundle": [],
+  "full_inputs": true,
+  "bc_examples": 3848,
+  "dapg_examples": 527
+}

@@ -1,0 +1,23 @@
+{
+  "inputs": 276,
+  "lags_ms": [
+    40,
+    120
+  ],
+  "frames_hz": 25,
+  "source": "c5a24d4bd4ccc781c8d2be13ee6eda7eeb515b5f57e0bc3cf74dc8c09b8b8e27",
+  "development": "9a7f34559e34749d3ef6376980b1f494dd9301c8ab80f3a37572188dee2d4cf6",
+  "test": "992294d5f7f7be560e727f8b5b33b1947a34be45866cd77605f6865eb9d2d8be",
+  "code": {
+    "vision_half_temporal.py": "3edd55eaf38862b0a2833a669300c4142ab8268c4703b40517802ad225d84ffc",
+    "vision_touch_window.py": "47b93f6701f568dda53dd3c5beda078b2490d0673146190e2eb8c3d541571327",
+    "vision_mirror_ppo.py": "953be5c5970fe02d6216cf1aedef205efb29ad8318888a1c8cc9ff66e71658e2",
+    "vision_half_match.py": "25ee41af4112b5fb016d6e03ce39dfeb768b5b3e15677fb0bc4797a26b7982dd"
+  },
+  "seed": 751407,
+  "updates": 3,
+  "mode": 0,
+  "episodes": 36,
+  "selection": "complete, right, seat, earliest on dev",
+  "comparisons": "static retrained control and same weights with raw changes zeroed; no promotion"
+}

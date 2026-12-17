@@ -1,0 +1,36 @@
+{
+  "index": 52,
+  "placement": [
+    0.2774117288124211,
+    -0.6404548336800943,
+    0.3226855086435136,
+    -0.5377703748836852
+  ],
+  "pair": 13,
+  "hand": "left",
+  "stress": false,
+  "split": "independent",
+  "train": false,
+  "success": false,
+  "seat": 2148,
+  "closed": null,
+  "windows": {
+    "contact": 74,
+    "position_contact": 3,
+    "angle_contact": 38,
+    "both_contact": 3,
+    "closest_factor": 0.9951589855655523
+  },
+  "reward": 4.201455828172934,
+  "n": 21,
+  "full_hash": "6377f73d2846e4e9164d383994aa61a5b30fb4ebe37919832c1e27a3767b04b0",
+  "entry": [
+    "722640c3ce8946af4d2c",
+    "a6c309c2ed604db55c73",
+    "a6bb36ad00357473fdb9"
+  ],
+  "approach": 1572,
+  "caught_ml": 79.72135754972005,
+  "spilled_ml": 0.0,
+  "cup_motion": 2.3893905525204638e-05
+}

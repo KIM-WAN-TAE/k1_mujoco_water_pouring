@@ -1,0 +1,100 @@
+{
+  "modes": {
+    "baseline": {
+      "n": 48,
+      "release": 46,
+      "approach": 35,
+      "contact": 30,
+      "position": 13,
+      "rotation": 15,
+      "seat": 2,
+      "seal": 2,
+      "complete": 2,
+      "early_turn": 26,
+      "left": 2,
+      "right": 0
+    },
+    "grip": {
+      "n": 48,
+      "release": 46,
+      "approach": 35,
+      "contact": 32,
+      "position": 14,
+      "rotation": 13,
+      "seat": 3,
+      "seal": 3,
+      "complete": 3,
+      "early_turn": 27,
+      "left": 3,
+      "right": 0
+    },
+    "pose": {
+      "n": 48,
+      "release": 46,
+      "approach": 35,
+      "contact": 32,
+      "position": 8,
+      "rotation": 10,
+      "seat": 5,
+      "seal": 5,
+      "complete": 4,
+      "early_turn": 12,
+      "left": 4,
+      "right": 0
+    },
+    "track": {
+      "n": 48,
+      "release": 47,
+      "approach": 37,
+      "contact": 34,
+      "position": 16,
+      "rotation": 15,
+      "seat": 4,
+      "seal": 4,
+      "complete": 4,
+      "early_turn": 24,
+      "left": 4,
+      "right": 0
+    },
+    "track_pose": {
+      "n": 48,
+      "release": 47,
+      "approach": 36,
+      "contact": 34,
+      "position": 12,
+      "rotation": 14,
+      "seat": 7,
+      "seal": 3,
+      "complete": 3,
+      "early_turn": 15,
+      "left": 3,
+      "right": 0
+    }
+  },
+  "chosen": "track",
+  "layout_count": 120,
+  "ranking": [
+    "complete",
+    "right",
+    "approach",
+    "negative early turn",
+    "seat"
+  ],
+  "gate": "paired 60-layout bootstrap lower 95% > 0, right gain > 0, left gain >= 0, no repeated-run mismatch",
+  "files": {
+    "/home/robotis-ai/k1/k1_water_audit_20261216_1438/fix/independent.json": "992294d5f7f7be560e727f8b5b33b1947a34be45866cd77605f6865eb9d2d8be",
+    "/home/robotis-ai/k1/k1_water_audit_20261216_1438/fix/development.json": "9a7f34559e34749d3ef6376980b1f494dd9301c8ab80f3a37572188dee2d4cf6",
+    "/home/robotis-ai/k1/k1_water_audit_20261216_1438/fix/tracking/left.npz": "5db191e2826788be96923cb3d53bf2150a8ae573db1a3ff2205538c362529255",
+    "/home/robotis-ai/k1/k1_water_audit_20261216_1438/fix/tracking/left_data.npz": "03847f6c48fdefe09c7955b0df5fca1c458f24495b8d93c685d94068445bcfe8",
+    "/home/robotis-ai/k1/k1_water_audit_20261216_1438/fix/tracking/right.npz": "28a29f27bed23f6a3fcb6a2f7be2abba08603c3c39cc992de6f32bc0fe12daa2",
+    "/home/robotis-ai/k1/k1_water_audit_20261216_1438/fix/tracking/right_data.npz": "c7e97a4f609bcc026c41e0d5c02359ecfc0d6ff6d440ba1ea319c25589c3158c",
+    "/home/robotis-ai/k1/k1_water_audit_20261216_1438/fix/pose_fit/left.npz": "59af9db851d0cd5a0f718479a30fa0f1e230cd1af1e14299d92c2dd45a669b7c",
+    "/home/robotis-ai/k1/k1_water_audit_20261216_1438/fix/pose_fit/right.npz": "dc9ab3231988f2d9acf26a211a4cccb27124fe311f3bfcd663a98483662c58ff",
+    "vision_origin_policy.py": "4736c529b2d00a4260d3b9f8121ccc59b6d1bbf40fa38a1138f0b2d2cc6ae85b",
+    "vision_resettle_eval.py": "59b082eeb8abbcc301a1472d899ccf5af365f47f115a0932fd1aa5dcf105d032",
+    "vision_resettle_pose.py": "cab5d9279db3ad2ba581175f368566ec7caeae6fb983ea0f8d8bb23b9f2467fc",
+    "vision_resettle_tracking.py": "b78d0bb29a57d8815556ef0cbe80921c566ab5bc06909f1f3ed5d3ee9148934b",
+    "vision_resettle.py": "b69776f67ae06b27aa18cb43c09c6742470c4deed605fa2bb8e5d0a7079d41bf",
+    "vision_resettle_review.py": "4c273f494ebc215a32df131b4aa1ccdebc7a1b9d7e2868df226460136931f34e"
+  }
+}

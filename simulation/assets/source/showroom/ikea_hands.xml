@@ -1,0 +1,222 @@
+<mujoco model="K1 / ROBOTIS IKEA Showroom">
+  <include file="k1_hx4.xml" />
+  <visual>
+    <headlight diffuse="0.6 0.6 0.6" ambient="0.3 0.3 0.3" specular="0 0 0" />
+    <rgba haze="0.15 0.25 0.35 1" />
+    <global azimuth="-130" elevation="-20" offwidth="960" offheight="640" />
+  </visual>
+  <asset>
+    <texture type="skybox" builtin="gradient" rgb1="0.3 0.5 0.7" rgb2="0 0 0" width="512" height="3072" />
+    <texture name="groundplane" type="2d" builtin="checker" rgb1="0.2 0.3 0.4" rgb2="0.1 0.2 0.3" mark="edge" markrgb="0.8 0.8 0.8" width="300" height="300" />
+    <material name="groundplane" texture="groundplane" texuniform="true" texrepeat="5 5" reflectance="0.2" />
+    <material name="ikea_material_0" rgba="0.66000003 0.66000003 0.63999999 1" specular="0.15" shininess="0.15" />
+    <material name="ikea_material_1" rgba="0.34 0.34 0.34 1" specular="0.15" shininess="0.15" />
+    <material name="ikea_material_2" rgba="0.92000002 0.92000002 0.92000002 1" specular="0.15" shininess="0.15" />
+    <texture name="ikea_texture_0" type="2d" file="files/09468f787460_ikea_texture_0.png" />
+    <material name="ikea_material_3" rgba="1 1 1 1" specular="0.15" shininess="0.15" texture="ikea_texture_0" />
+    <mesh name="ikea_ShowroomShell_visual_24" file="files/9b5a6dba9a84_ikea_ShowroomShell_visual_24.msh" inertia="shell" />
+    <mesh name="ikea_ShowroomShell_visual_25" file="files/f82d8a5fac0a_ikea_ShowroomShell_visual_25.msh" inertia="shell" />
+    <texture name="ikea_texture_1" type="2d" file="files/acbb88488315_ikea_texture_1.png" />
+    <material name="ikea_material_4" rgba="1 1 1 1" specular="0.15" shininess="0.15" texture="ikea_texture_1" />
+    <mesh name="ikea_bar_stool_1_visual_0" file="files/248564d4f538_ikea_bar_stool_1_visual_0.msh" inertia="shell" />
+    <mesh name="ikea_bar_stool_1_collision_2" file="files/5cd7b2e81a15_ikea_bar_stool_1_collision_2.msh" inertia="shell" />
+    <mesh name="ikea_bar_stool_2_visual_0" file="files/6b637091402c_ikea_bar_stool_2_visual_0.msh" inertia="shell" />
+    <mesh name="ikea_bar_stool_2_collision_2" file="files/1054f3fc372d_ikea_bar_stool_2_collision_2.msh" inertia="shell" />
+    <texture name="ikea_texture_2" type="2d" file="files/a1b67f6ed931_ikea_texture_2.png" />
+    <material name="ikea_material_5" rgba="1 1 1 1" specular="0.15" shininess="0.15" texture="ikea_texture_2" />
+    <mesh name="ikea_bar_table_visual_0" file="files/7dd94e16027e_ikea_bar_table_visual_0.msh" inertia="shell" />
+    <texture name="ikea_texture_3" type="2d" file="files/0f07879823d3_ikea_texture_3.png" />
+    <material name="ikea_material_6" rgba="1 1 1 1" specular="0.15" shininess="0.15" texture="ikea_texture_3" />
+    <mesh name="ikea_central_dining_set_visual_0" file="files/13f02ddedf2e_ikea_central_dining_set_visual_0.msh" inertia="shell" />
+    <mesh name="ikea_central_dining_set_visual_2" file="files/e58296119ad5_ikea_central_dining_set_visual_2.msh" inertia="shell" />
+    <mesh name="ikea_central_dining_set_collision_1" file="files/7b3dd16ddd1d_ikea_central_dining_set_collision_1.msh" inertia="shell" />
+    <mesh name="ikea_central_dining_set_collision_2" file="files/25e8b0c267a0_ikea_central_dining_set_collision_2.msh" inertia="shell" />
+    <mesh name="ikea_central_dining_set_collision_3" file="files/78b06f045a7a_ikea_central_dining_set_collision_3.msh" inertia="shell" />
+    <mesh name="ikea_central_dining_set_collision_4" file="files/a4f9e2b819a3_ikea_central_dining_set_collision_4.msh" inertia="shell" />
+    <texture name="ikea_texture_4" type="2d" file="files/fc8395890ec6_ikea_texture_4.png" />
+    <material name="ikea_material_7" rgba="1 1 1 1" specular="0.15" shininess="0.15" texture="ikea_texture_4" />
+    <mesh name="ikea_kolbjorn_cabinet_02_visual_0" file="files/309f76dd8572_ikea_kolbjorn_cabinet_02_visual_0.msh" inertia="shell" />
+    <mesh name="ikea_kolbjorn_cabinet_1_visual_0" file="files/bc149ac41c03_ikea_kolbjorn_cabinet_1_visual_0.msh" inertia="shell" />
+    <texture name="ikea_texture_5" type="2d" file="files/5b891656170b_ikea_texture_5.png" />
+    <material name="ikea_material_8" rgba="1 1 1 1" specular="0.15" shininess="0.15" texture="ikea_texture_5" />
+    <mesh name="ikea_right_lounge_chair_back_visual_0" file="files/425f824d6991_ikea_right_lounge_chair_back_visual_0.msh" inertia="shell" />
+    <mesh name="ikea_right_side_table_front_visual_0" file="files/b7f933d0db57_ikea_right_side_table_front_visual_0.msh" inertia="shell" />
+    <mesh name="ikea_right_side_table_front_collision_1" file="files/84e7ed9c0074_ikea_right_side_table_front_collision_1.msh" inertia="shell" />
+    <texture name="ikea_texture_6" type="2d" file="files/a3bc35b1725c_ikea_texture_6.png" />
+    <material name="ikea_material_9" rgba="1 1 1 1" specular="0.15" shininess="0.15" texture="ikea_texture_6" />
+    <mesh name="ikea_small_chair_visual_0" file="files/8d428e3c8d57_ikea_small_chair_visual_0.msh" inertia="shell" />
+    <texture name="ikea_texture_7" type="2d" file="files/e077774ac5e9_ikea_texture_7.png" />
+    <material name="ikea_material_10" rgba="1 1 1 1" specular="0.15" shininess="0.15" texture="ikea_texture_7" />
+    <mesh name="ikea_vihals_low_cabinet_visual_0" file="files/a6e57deb67bb_ikea_vihals_low_cabinet_visual_0.msh" inertia="shell" />
+    <texture name="ikea_texture_8" type="2d" file="files/bc08a1fc5fb6_ikea_texture_8.png" />
+    <material name="ikea_material_11" rgba="1 1 1 1" specular="0.15" shininess="0.15" texture="ikea_texture_8" />
+    <mesh name="ikea_vihals_low_cabinet_visual_1" file="files/05a317679af0_ikea_vihals_low_cabinet_visual_1.msh" inertia="shell" />
+    <mesh name="ikea_vihals_low_cabinet_collision_2" file="files/6f2bc25f2eea_ikea_vihals_low_cabinet_collision_2.msh" inertia="shell" />
+    <texture name="ikea_texture_9" type="2d" file="files/e7f390704ee1_ikea_texture_9.png" />
+    <material name="ikea_material_12" rgba="1 1 1 1" specular="0.15" shininess="0.15" texture="ikea_texture_9" />
+    <mesh name="ikea_shelf_jelly_bag_01_0" file="files/2629941768b2_ikea_shelf_jelly_bag_01_0.msh" inertia="shell" />
+    <mesh name="ikea_shelf_jelly_bag_02_0" file="files/60d18d33ef1c_ikea_shelf_jelly_bag_02_0.msh" inertia="shell" />
+    <mesh name="ikea_shelf_jelly_bag_03_0" file="files/80a9250223e6_ikea_shelf_jelly_bag_03_0.msh" inertia="shell" />
+    <mesh name="ikea_shelf_jelly_bag_04_0" file="files/235d4201bf50_ikea_shelf_jelly_bag_04_0.msh" inertia="shell" />
+    <mesh name="ikea_shelf_jelly_bag_05_0" file="files/46e87f3e3bb8_ikea_shelf_jelly_bag_05_0.msh" inertia="shell" />
+    <mesh name="ikea_shelf_jelly_bag_06_0" file="files/40758fe814bf_ikea_shelf_jelly_bag_06_0.msh" inertia="shell" />
+    <mesh name="ikea_shelf_jelly_bag_07_0" file="files/11d72bb4768e_ikea_shelf_jelly_bag_07_0.msh" inertia="shell" />
+    <mesh name="ikea_shelf_jelly_bag_08_0" file="files/61bbdd05907d_ikea_shelf_jelly_bag_08_0.msh" inertia="shell" />
+    <mesh name="ikea_shelf_jelly_bag_09_0" file="files/c42addb92f07_ikea_shelf_jelly_bag_09_0.msh" inertia="shell" />
+    <mesh name="ikea_shelf_jelly_bag_10_0" file="files/c434b805def9_ikea_shelf_jelly_bag_10_0.msh" inertia="shell" />
+    <mesh name="ikea_shelf_jelly_bag_11_0" file="files/446a6ab82759_ikea_shelf_jelly_bag_11_0.msh" inertia="shell" />
+    <mesh name="ikea_shelf_jelly_bag_12_0" file="files/de15080b0455_ikea_shelf_jelly_bag_12_0.msh" inertia="shell" />
+    <texture name="ikea_texture_10" type="2d" file="files/1fd50d0b1137_ikea_texture_10.png" />
+    <material name="ikea_material_13" rgba="1 1 1 1" specular="0.15" shininess="0.15" texture="ikea_texture_10" />
+    <mesh name="ikea_shelf_peanut_mix_bag_0" file="files/1a0b54b63d42_ikea_shelf_peanut_mix_bag_0.msh" inertia="shell" />
+    <mesh name="ikea_shelf_peanut_mix_bag_01_0" file="files/4148ae05901e_ikea_shelf_peanut_mix_bag_01_0.msh" inertia="shell" />
+    <mesh name="ikea_shelf_peanut_mix_bag_02_0" file="files/ad882ed0ca5f_ikea_shelf_peanut_mix_bag_02_0.msh" inertia="shell" />
+    <mesh name="ikea_shelf_peanut_mix_bag_03_0" file="files/40150c23e6ec_ikea_shelf_peanut_mix_bag_03_0.msh" inertia="shell" />
+    <mesh name="ikea_shelf_peanut_mix_bag_04_0" file="files/b7b31e2a3698_ikea_shelf_peanut_mix_bag_04_0.msh" inertia="shell" />
+    <mesh name="ikea_shelf_peanut_mix_bag_05_0" file="files/070b6bce4bfb_ikea_shelf_peanut_mix_bag_05_0.msh" inertia="shell" />
+    <texture name="ikea_texture_11" type="2d" file="files/31797393d31e_ikea_texture_11.png" />
+    <material name="ikea_material_14" rgba="1 1 1 1" specular="0.15" shininess="0.15" texture="ikea_texture_11" />
+    <mesh name="ikea_shelf_roasted_chestnut_bag_0" file="files/9ac1d0dcfae3_ikea_shelf_roasted_chestnut_bag_0.msh" inertia="shell" />
+    <mesh name="ikea_shelf_roasted_chestnut_bag_01_0" file="files/bb56874ad57c_ikea_shelf_roasted_chestnut_bag_01_0.msh" inertia="shell" />
+    <mesh name="ikea_shelf_roasted_chestnut_bag_02_0" file="files/f374687d4d90_ikea_shelf_roasted_chestnut_bag_02_0.msh" inertia="shell" />
+    <mesh name="ikea_shelf_roasted_chestnut_bag_03_0" file="files/132943fb59c8_ikea_shelf_roasted_chestnut_bag_03_0.msh" inertia="shell" />
+    <mesh name="ikea_shelf_roasted_chestnut_bag_04_0" file="files/168e37fe7c58_ikea_shelf_roasted_chestnut_bag_04_0.msh" inertia="shell" />
+    <mesh name="ikea_shelf_roasted_chestnut_bag_05_0" file="files/c691151b4b18_ikea_shelf_roasted_chestnut_bag_05_0.msh" inertia="shell" />
+    <texture name="ikea_texture_12" type="2d" file="files/821556b79d77_ikea_texture_12.png" />
+    <material name="ikea_material_15" rgba="1 1 1 1" specular="0.15" shininess="0.15" texture="ikea_texture_12" />
+    <mesh name="ikea_shelf_plastic_basket_5" file="files/4172c8488f8a_ikea_shelf_plastic_basket_5.msh" inertia="shell" />
+    <mesh name="ikea_shelf_plastic_basket_01_5" file="files/63f764586c7f_ikea_shelf_plastic_basket_01_5.msh" inertia="shell" />
+  </asset>
+  <worldbody>
+    <light pos="0 0 1.5" dir="0 0 -1" directional="true" />
+    <geom name="floor" type="plane" size="0 0 0.05" rgba=".25 .25 .25 0" />
+    <body name="gantry" mocap="true" pos="0.6 -0.76 1.60">
+      <geom name="gantry_beam" type="box" size="0.35 0.03 0.03" contype="0" conaffinity="0" rgba="0 0 0 0" />
+      <geom name="gantry_cable" type="cylinder" size="0.006 0.28" pos="0 0 -0.31" contype="0" conaffinity="0" rgba="0 0 0 0" />
+    </body>
+    <geom name="ikea_ShowroomShell_visual_0" type="box" size="2.542397 2.4315622 0.00050000002" pos="-0.044008642 -0.059951829 0.001" xyaxes="1 0 0 0 1 0" material="ikea_material_0" contype="0" conaffinity="0" group="2" density="0" />
+    <geom name="ikea_ShowroomShell_visual_1" type="box" size="0.0049999999 2.4315622 0.00050000002" pos="-1.9964058 -0.059951829 0.003" xyaxes="1 0 0 0 1 0" material="ikea_material_1" contype="0" conaffinity="0" group="2" density="0" />
+    <geom name="ikea_ShowroomShell_visual_2" type="box" size="0.0049999999 2.4315622 0.00050000002" pos="-1.4964058 -0.059951829 0.003" xyaxes="1 0 0 0 1 0" material="ikea_material_1" contype="0" conaffinity="0" group="2" density="0" />
+    <geom name="ikea_ShowroomShell_visual_3" type="box" size="0.0049999999 2.4315622 0.00050000002" pos="-0.99640578 -0.059951829 0.003" xyaxes="1 0 0 0 1 0" material="ikea_material_1" contype="0" conaffinity="0" group="2" density="0" />
+    <geom name="ikea_ShowroomShell_visual_4" type="box" size="0.0049999999 2.4315622 0.00050000002" pos="-0.49640578 -0.059951829 0.003" xyaxes="1 0 0 0 1 0" material="ikea_material_1" contype="0" conaffinity="0" group="2" density="0" />
+    <geom name="ikea_ShowroomShell_visual_5" type="box" size="0.0049999999 2.4315622 0.00050000002" pos="0.0035942218 -0.059951829 0.003" xyaxes="1 0 0 0 1 0" material="ikea_material_1" contype="0" conaffinity="0" group="2" density="0" />
+    <geom name="ikea_ShowroomShell_visual_6" type="box" size="0.0049999999 2.4315622 0.00050000002" pos="0.50359422 -0.059951829 0.003" xyaxes="1 0 0 0 1 0" material="ikea_material_1" contype="0" conaffinity="0" group="2" density="0" />
+    <geom name="ikea_ShowroomShell_visual_7" type="box" size="0.0049999999 2.4315622 0.00050000002" pos="1.0035942 -0.059951829 0.003" xyaxes="1 0 0 0 1 0" material="ikea_material_1" contype="0" conaffinity="0" group="2" density="0" />
+    <geom name="ikea_ShowroomShell_visual_8" type="box" size="0.0049999999 2.4315622 0.00050000002" pos="1.5035942 -0.059951829 0.003" xyaxes="1 0 0 0 1 0" material="ikea_material_1" contype="0" conaffinity="0" group="2" density="0" />
+    <geom name="ikea_ShowroomShell_visual_9" type="box" size="0.0049999999 2.4315622 0.00050000002" pos="2.0035942 -0.059951829 0.003" xyaxes="1 0 0 0 1 0" material="ikea_material_1" contype="0" conaffinity="0" group="2" density="0" />
+    <geom name="ikea_ShowroomShell_visual_10" type="box" size="2.542397 0.0049999999 0.00050000002" pos="-0.044008642 -1.9933897 0.003" xyaxes="1 0 0 0 1 0" material="ikea_material_1" contype="0" conaffinity="0" group="2" density="0" />
+    <geom name="ikea_ShowroomShell_visual_11" type="box" size="2.542397 0.0049999999 0.00050000002" pos="-0.044008642 -1.4933897 0.003" xyaxes="1 0 0 0 1 0" material="ikea_material_1" contype="0" conaffinity="0" group="2" density="0" />
+    <geom name="ikea_ShowroomShell_visual_12" type="box" size="2.542397 0.0049999999 0.00050000002" pos="-0.044008642 -0.99338971 0.003" xyaxes="1 0 0 0 1 0" material="ikea_material_1" contype="0" conaffinity="0" group="2" density="0" />
+    <geom name="ikea_ShowroomShell_visual_13" type="box" size="2.542397 0.0049999999 0.00050000002" pos="-0.044008642 -0.49338971 0.003" xyaxes="1 0 0 0 1 0" material="ikea_material_1" contype="0" conaffinity="0" group="2" density="0" />
+    <geom name="ikea_ShowroomShell_visual_14" type="box" size="2.542397 0.0049999999 0.00050000002" pos="-0.044008642 0.0066102896 0.003" xyaxes="1 0 0 0 1 0" material="ikea_material_1" contype="0" conaffinity="0" group="2" density="0" />
+    <geom name="ikea_ShowroomShell_visual_15" type="box" size="2.542397 0.0049999999 0.00050000002" pos="-0.044008642 0.50661029 0.003" xyaxes="1 0 0 0 1 0" material="ikea_material_1" contype="0" conaffinity="0" group="2" density="0" />
+    <geom name="ikea_ShowroomShell_visual_16" type="box" size="2.542397 0.0049999999 0.00050000002" pos="-0.044008642 1.0066103 0.003" xyaxes="1 0 0 0 1 0" material="ikea_material_1" contype="0" conaffinity="0" group="2" density="0" />
+    <geom name="ikea_ShowroomShell_visual_17" type="box" size="2.542397 0.0049999999 0.00050000002" pos="-0.044008642 1.5066103 0.003" xyaxes="1 0 0 0 1 0" material="ikea_material_1" contype="0" conaffinity="0" group="2" density="0" />
+    <geom name="ikea_ShowroomShell_visual_18" type="box" size="2.542397 0.0049999999 0.00050000002" pos="-0.044008642 2.0066103 0.003" xyaxes="1 0 0 0 1 0" material="ikea_material_1" contype="0" conaffinity="0" group="2" density="0" />
+    <geom name="ikea_ShowroomShell_visual_19" type="box" size="0.039999999 2.4315622 1.2" pos="-2.6264058 -0.059951829 1.2" xyaxes="1 0 0 0 1 0" material="ikea_material_2" contype="0" conaffinity="0" group="2" density="0" />
+    <geom name="ikea_ShowroomShell_collision_19" type="box" size="0.039999999 2.4315622 1.2" pos="-2.6264058 -0.059951829 1.2" xyaxes="1 0 0 0 1 0" group="3" rgba="0 0 0 0" friction="0.9 0.005 0.0001" />
+    <geom name="ikea_ShowroomShell_visual_20" type="box" size="2.6223972 0.039999999 1.2" pos="-0.044008642 2.4116103 1.2" xyaxes="1 0 0 0 1 0" material="ikea_material_2" contype="0" conaffinity="0" group="2" density="0" />
+    <geom name="ikea_ShowroomShell_collision_20" type="box" size="2.6223972 0.039999999 1.2" pos="-0.044008642 2.4116103 1.2" xyaxes="1 0 0 0 1 0" group="3" rgba="0 0 0 0" friction="0.9 0.005 0.0001" />
+    <geom name="ikea_ShowroomShell_visual_21" type="box" size="0.039999999 2.4315622 1.2" pos="2.5383885 -0.059951829 1.2" xyaxes="1 0 0 0 1 0" material="ikea_material_2" contype="0" conaffinity="0" group="2" density="0" />
+    <geom name="ikea_ShowroomShell_collision_21" type="box" size="0.039999999 2.4315622 1.2" pos="2.5383885 -0.059951829 1.2" xyaxes="1 0 0 0 1 0" group="3" rgba="0 0 0 0" friction="0.9 0.005 0.0001" />
+    <geom name="ikea_ShowroomShell_visual_22" type="box" size="2.6223972 0.039999999 1.2" pos="-0.044008642 -2.5315139 1.2" xyaxes="1 0 0 0 1 0" material="ikea_material_2" contype="0" conaffinity="0" group="2" density="0" />
+    <geom name="ikea_ShowroomShell_collision_22" type="box" size="2.6223972 0.039999999 1.2" pos="-0.044008642 -2.5315139 1.2" xyaxes="1 0 0 0 1 0" group="3" rgba="0 0 0 0" friction="0.9 0.005 0.0001" />
+    <geom name="ikea_ShowroomShell_visual_23" type="box" size="0.0049999999 2.4315622 0.00050000002" pos="-2.4964058 -0.059951829 0.003" xyaxes="1 0 0 0 1 0" material="ikea_material_1" contype="0" conaffinity="0" group="2" density="0" />
+    <geom name="ikea_ShowroomShell_visual_24" type="mesh" mesh="ikea_ShowroomShell_visual_24" material="ikea_material_3" contype="0" conaffinity="0" group="2" density="0" />
+    <geom name="ikea_ShowroomShell_visual_25" type="mesh" mesh="ikea_ShowroomShell_visual_25" material="ikea_material_3" contype="0" conaffinity="0" group="2" density="0" />
+    <geom name="ikea_bar_stool_1_visual_0" type="mesh" mesh="ikea_bar_stool_1_visual_0" material="ikea_material_4" contype="0" conaffinity="0" group="2" density="0" />
+    <geom name="ikea_bar_stool_1_collision_0" type="cylinder" pos="1.0579391 -2.2459803 0.74005002" zaxis="0 0 1" size="0.17943978 0.0049999952" group="3" rgba="0 0 0 0" friction="0.9 0.005 0.0001" />
+    <geom name="ikea_bar_stool_1_collision_1" type="box" size="0.037499905 0.037499964 0.10639796" pos="1.0579391 -2.2459803 0.62865207" xyaxes="4.625941e-17 1 0 1 -9.2518674e-17 0" group="3" rgba="0 0 0 0" friction="0.9 0.005 0.0001" />
+    <geom name="ikea_bar_stool_1_collision_2" type="mesh" mesh="ikea_bar_stool_1_collision_2" group="3" rgba="0 0 0 0" friction="0.9 0.005 0.0001" />
+    <geom name="ikea_bar_stool_2_visual_0" type="mesh" mesh="ikea_bar_stool_2_visual_0" material="ikea_material_4" contype="0" conaffinity="0" group="2" density="0" />
+    <geom name="ikea_bar_stool_2_collision_0" type="cylinder" pos="1.7693513 -1.4997264 0.74005002" zaxis="0 0 1" size="0.18604964 0.0049999952" group="3" rgba="0 0 0 0" friction="0.9 0.005 0.0001" />
+    <geom name="ikea_bar_stool_2_collision_1" type="box" size="0.037500024 0.037500024 0.10639796" pos="1.7693514 -1.4997264 0.62865207" xyaxes="-1 9.2518527e-17 0 -1.8503705e-16 -1 0" group="3" rgba="0 0 0 0" friction="0.9 0.005 0.0001" />
+    <geom name="ikea_bar_stool_2_collision_2" type="mesh" mesh="ikea_bar_stool_2_collision_2" group="3" rgba="0 0 0 0" friction="0.9 0.005 0.0001" />
+    <geom name="ikea_bar_table_visual_0" type="mesh" mesh="ikea_bar_table_visual_0" material="ikea_material_5" contype="0" conaffinity="0" group="2" density="0" />
+    <geom name="ikea_bar_table_collision_0" type="cylinder" pos="1.5686613 -2.1039012 0.83794141" zaxis="0 0 1" size="0.35096353 0.0157758" group="3" rgba="0 0 0 0" friction="0.9 0.005 0.0001" />
+    <geom name="ikea_bar_table_collision_1" type="box" size="0.036626995 0.044309735 0.37356322" pos="1.5686613 -2.1039013 0.44509054" xyaxes="-1 1.8369702e-16 0 1.8369702e-16 1 0" group="3" rgba="0 0 0 0" friction="0.9 0.005 0.0001" />
+    <geom name="ikea_bar_table_collision_2" type="box" size="0.035763662 0.23769339 0.23825934" pos="1.5690142 -2.1010367 0.035763662" xyaxes="0 0 -1 0.70710678 -0.70710678 0" group="3" rgba="0 0 0 0" friction="0.9 0.005 0.0001" />
+    <geom name="ikea_central_dining_set_visual_0" type="mesh" mesh="ikea_central_dining_set_visual_0" material="ikea_material_6" contype="0" conaffinity="0" group="2" density="0" />
+    <geom name="ikea_central_dining_set_visual_2" type="mesh" mesh="ikea_central_dining_set_visual_2" material="ikea_material_6" contype="0" conaffinity="0" group="2" density="0" />
+    <geom name="ikea_central_dining_set_collision_0" type="box" size="0.70104474 0.37502021 0.37502022" pos="-0.3416906 -0.61784863 0.37514793" xyaxes="1 0 0 0 1 0" group="3" rgba="0 0 0 0" friction="0.9 0.005 0.0001" />
+    <geom name="ikea_central_dining_set_collision_1" type="mesh" mesh="ikea_central_dining_set_collision_1" group="3" rgba="0 0 0 0" friction="0.9 0.005 0.0001" />
+    <geom name="ikea_central_dining_set_collision_2" type="mesh" mesh="ikea_central_dining_set_collision_2" group="3" rgba="0 0 0 0" friction="0.9 0.005 0.0001" />
+    <geom name="ikea_central_dining_set_collision_3" type="mesh" mesh="ikea_central_dining_set_collision_3" group="3" rgba="0 0 0 0" friction="0.9 0.005 0.0001" />
+    <geom name="ikea_central_dining_set_collision_4" type="mesh" mesh="ikea_central_dining_set_collision_4" group="3" rgba="0 0 0 0" friction="0.9 0.005 0.0001" />
+    <geom name="ikea_kolbjorn_cabinet_02_visual_0" type="mesh" mesh="ikea_kolbjorn_cabinet_02_visual_0" material="ikea_material_7" contype="0" conaffinity="0" group="2" density="0" />
+    <geom name="ikea_kolbjorn_cabinet_02_collision_0" type="box" size="0.16784155 0.39000001 0.3956846" pos="-2.2561268 0.77375388 0.43130872" xyaxes="1 -1.8369702e-16 0 0 0 1" group="3" rgba="0 0 0 0" friction="0.9 0.005 0.0001" />
+    <geom name="ikea_kolbjorn_cabinet_02_collision_1" type="box" size="0.013221443 0.14999998 0.3956846" pos="-2.2561268 0.77375388 1.003903" xyaxes="-1.8369702e-16 -6.123234e-17 1 -1 6.123234e-17 -1.8369702e-16" group="3" rgba="0 0 0 0" friction="0.9 0.005 0.0001" />
+    <geom name="ikea_kolbjorn_cabinet_02_collision_2" type="box" size="0.0099999905 0.14999998 0.3956846" pos="-2.2561268 0.77375388 1.2951289" xyaxes="-1.8369702e-16 -6.123234e-17 1 -1 6.123234e-17 -1.8369702e-16" group="3" rgba="0 0 0 0" friction="0.9 0.005 0.0001" />
+    <geom name="ikea_kolbjorn_cabinet_02_collision_3" type="box" size="0.01000005 0.14999998 0.3956846" pos="-2.2561268 0.77375388 1.6000387" xyaxes="-1.8369702e-16 -6.123234e-17 1 -1 6.123234e-17 -1.8369702e-16" group="3" rgba="0 0 0 0" friction="0.9 0.005 0.0001" />
+    <geom name="ikea_kolbjorn_cabinet_02_collision_4" type="box" size="0.012500003 0.012500048 0.80484479" pos="-2.4114683 0.39056928 0.82484479" xyaxes="1.2246468e-16 1 0 1 -1.2246468e-16 0" group="3" rgba="0 0 0 0" friction="0.9 0.005 0.0001" />
+    <geom name="ikea_kolbjorn_cabinet_02_collision_5" type="box" size="0.012500048 0.012500048 0.80484479" pos="-2.4114683 1.1569384 0.82484479" xyaxes="-1 1.2246468e-16 0 -1.2246468e-16 -1 0" group="3" rgba="0 0 0 0" friction="0.9 0.005 0.0001" />
+    <geom name="ikea_kolbjorn_cabinet_02_collision_6" type="box" size="0.012499928 0.012500003 0.80484479" pos="-2.1007851 0.39056928 0.82484479" xyaxes="-1 1.8369702e-16 0 1.8369702e-16 1 0" group="3" rgba="0 0 0 0" friction="0.9 0.005 0.0001" />
+    <geom name="ikea_kolbjorn_cabinet_02_collision_7" type="box" size="0.012499928 0.012500048 0.80484479" pos="-2.1007851 1.1569384 0.82484479" xyaxes="-1 1.8369702e-16 0 1.8369702e-16 1 0" group="3" rgba="0 0 0 0" friction="0.9 0.005 0.0001" />
+    <geom name="ikea_kolbjorn_cabinet_1_visual_0" type="mesh" mesh="ikea_kolbjorn_cabinet_1_visual_0" material="ikea_material_7" contype="0" conaffinity="0" group="2" density="0" />
+    <geom name="ikea_kolbjorn_cabinet_1_collision_0" type="box" size="0.16784155 0.38988753 0.39568454" pos="-2.2561268 1.5888259 0.43131022" xyaxes="1 -1.8369702e-16 0 0 0 1" group="3" rgba="0 0 0 0" friction="0.9 0.005 0.0001" />
+    <geom name="ikea_kolbjorn_cabinet_1_collision_1" type="box" size="0.013221443 0.14999998 0.39568454" pos="-2.2561268 1.5888259 1.003903" xyaxes="0 0 -1 -1 1.8369702e-16 0" group="3" rgba="0 0 0 0" friction="0.9 0.005 0.0001" />
+    <geom name="ikea_kolbjorn_cabinet_1_collision_2" type="box" size="0.0099999905 0.14999998 0.39568454" pos="-2.2561268 1.5888259 1.2951289" xyaxes="0 0 -1 -1 1.8369702e-16 0" group="3" rgba="0 0 0 0" friction="0.9 0.005 0.0001" />
+    <geom name="ikea_kolbjorn_cabinet_1_collision_3" type="box" size="0.01000005 0.14999998 0.39568454" pos="-2.2561268 1.5888259 1.6000387" xyaxes="0 0 -1 -1 1.8369702e-16 0" group="3" rgba="0 0 0 0" friction="0.9 0.005 0.0001" />
+    <geom name="ikea_kolbjorn_cabinet_1_collision_4" type="box" size="0.012499988 0.012500048 0.80484479" pos="-2.4114683 1.2056413 0.82484479" xyaxes="1.2246468e-16 1 0 1 -1.2246468e-16 0" group="3" rgba="0 0 0 0" friction="0.9 0.005 0.0001" />
+    <geom name="ikea_kolbjorn_cabinet_1_collision_5" type="box" size="0.012499988 0.012500048 0.80484479" pos="-2.4114683 1.9720104 0.82484479" xyaxes="1.2246468e-16 1 0 1 -1.2246468e-16 0" group="3" rgba="0 0 0 0" friction="0.9 0.005 0.0001" />
+    <geom name="ikea_kolbjorn_cabinet_1_collision_6" type="box" size="0.012499928 0.012499988 0.80484479" pos="-2.1007851 1.2056413 0.82484479" xyaxes="-1 1.8369702e-16 0 1.8369702e-16 1 0" group="3" rgba="0 0 0 0" friction="0.9 0.005 0.0001" />
+    <geom name="ikea_kolbjorn_cabinet_1_collision_7" type="box" size="0.012499928 0.012499988 0.80484479" pos="-2.1007851 1.9720104 0.82484479" xyaxes="-1 1.8369702e-16 0 1.8369702e-16 1 0" group="3" rgba="0 0 0 0" friction="0.9 0.005 0.0001" />
+    <geom name="ikea_right_lounge_chair_back_visual_0" type="mesh" mesh="ikea_right_lounge_chair_back_visual_0" material="ikea_material_8" contype="0" conaffinity="0" group="2" density="0" />
+    <geom name="ikea_right_lounge_chair_back_collision_0" type="box" size="0.34401121 0.41707683 0.50106114" pos="-0.15721516 1.7638597 0.50106114" xyaxes="-1 1.8369702e-16 0 1.8369702e-16 1 0" group="3" rgba="0 0 0 0" friction="0.9 0.005 0.0001" />
+    <geom name="ikea_right_side_table_front_visual_0" type="mesh" mesh="ikea_right_side_table_front_visual_0" rgba="0.8 0.79 0.75 1" contype="0" conaffinity="0" group="2" density="0" />
+    <geom name="ikea_right_side_table_front_collision_1" type="mesh" mesh="ikea_right_side_table_front_collision_1" group="3" rgba="0 0 0 0" friction="0.9 0.005 0.0001" />
+    <geom name="ikea_small_chair_visual_0" type="mesh" mesh="ikea_small_chair_visual_0" material="ikea_material_9" contype="0" conaffinity="0" group="2" density="0" />
+    <geom name="ikea_small_chair_collision_0" type="box" size="0.022222519 0.18022537 0.2252773" pos="-2.276469 -1.2551764 0.57037836" xyaxes="0 0 -1 -1 1.8369702e-16 0" group="3" rgba="0 0 0 0" friction="0.9 0.005 0.0001" />
+    <geom name="ikea_small_chair_collision_1" type="box" size="0.15522552 0.17778026 0.20027733" pos="-2.276469 -1.2551764 0.2725964" xyaxes="1 -1.8369702e-16 0 0 0 1" group="3" rgba="0 0 0 0" friction="0.9 0.005 0.0001" />
+    <geom name="ikea_small_chair_collision_2" type="box" size="0.012499928 0.012499988 0.29630044" pos="-2.4441944 -1.4679537 0.29630044" xyaxes="-1 1.8369702e-16 0 1.8369702e-16 1 0" group="3" rgba="0 0 0 0" friction="0.9 0.005 0.0001" />
+    <geom name="ikea_small_chair_collision_3" type="box" size="0.012499928 0.012499988 0.29630044" pos="-2.4441944 -1.0423991 0.29630044" xyaxes="-1 1.8369702e-16 0 1.8369702e-16 1 0" group="3" rgba="0 0 0 0" friction="0.9 0.005 0.0001" />
+    <geom name="ikea_small_chair_collision_4" type="box" size="0.012499928 0.012499988 0.29630044" pos="-2.1087435 -1.4679537 0.29630044" xyaxes="-1 1.8369702e-16 0 1.8369702e-16 1 0" group="3" rgba="0 0 0 0" friction="0.9 0.005 0.0001" />
+    <geom name="ikea_small_chair_collision_5" type="box" size="0.012499928 0.012499988 0.29630044" pos="-2.1087435 -1.0423991 0.29630044" xyaxes="-1 1.8369702e-16 0 1.8369702e-16 1 0" group="3" rgba="0 0 0 0" friction="0.9 0.005 0.0001" />
+    <geom name="ikea_vihals_low_cabinet_visual_0" type="mesh" mesh="ikea_vihals_low_cabinet_visual_0" material="ikea_material_10" contype="0" conaffinity="0" group="2" density="0" />
+    <geom name="ikea_vihals_low_cabinet_visual_1" type="mesh" mesh="ikea_vihals_low_cabinet_visual_1" material="ikea_material_11" contype="0" conaffinity="0" group="2" density="0" />
+    <geom name="ikea_vihals_low_cabinet_collision_2" type="mesh" mesh="ikea_vihals_low_cabinet_collision_2" group="3" rgba="0 0 0 0" friction="0.9 0.005 0.0001" />
+    <geom name="ikea_shelf_jelly_bag_01_0" type="mesh" mesh="ikea_shelf_jelly_bag_01_0" material="ikea_material_12" contype="0" conaffinity="0" group="2" density="0" />
+    <geom name="ikea_shelf_jelly_bag_02_0" type="mesh" mesh="ikea_shelf_jelly_bag_02_0" material="ikea_material_12" contype="0" conaffinity="0" group="2" density="0" />
+    <geom name="ikea_shelf_jelly_bag_03_0" type="mesh" mesh="ikea_shelf_jelly_bag_03_0" material="ikea_material_12" contype="0" conaffinity="0" group="2" density="0" />
+    <geom name="ikea_shelf_jelly_bag_04_0" type="mesh" mesh="ikea_shelf_jelly_bag_04_0" material="ikea_material_12" contype="0" conaffinity="0" group="2" density="0" />
+    <geom name="ikea_shelf_jelly_bag_05_0" type="mesh" mesh="ikea_shelf_jelly_bag_05_0" material="ikea_material_12" contype="0" conaffinity="0" group="2" density="0" />
+    <geom name="ikea_shelf_jelly_bag_06_0" type="mesh" mesh="ikea_shelf_jelly_bag_06_0" material="ikea_material_12" contype="0" conaffinity="0" group="2" density="0" />
+    <geom name="ikea_shelf_jelly_bag_07_0" type="mesh" mesh="ikea_shelf_jelly_bag_07_0" material="ikea_material_12" contype="0" conaffinity="0" group="2" density="0" />
+    <geom name="ikea_shelf_jelly_bag_08_0" type="mesh" mesh="ikea_shelf_jelly_bag_08_0" material="ikea_material_12" contype="0" conaffinity="0" group="2" density="0" />
+    <geom name="ikea_shelf_jelly_bag_09_0" type="mesh" mesh="ikea_shelf_jelly_bag_09_0" material="ikea_material_12" contype="0" conaffinity="0" group="2" density="0" />
+    <geom name="ikea_shelf_jelly_bag_10_0" type="mesh" mesh="ikea_shelf_jelly_bag_10_0" material="ikea_material_12" contype="0" conaffinity="0" group="2" density="0" />
+    <geom name="ikea_shelf_jelly_bag_11_0" type="mesh" mesh="ikea_shelf_jelly_bag_11_0" material="ikea_material_12" contype="0" conaffinity="0" group="2" density="0" />
+    <geom name="ikea_shelf_jelly_bag_12_0" type="mesh" mesh="ikea_shelf_jelly_bag_12_0" material="ikea_material_12" contype="0" conaffinity="0" group="2" density="0" />
+    <geom name="ikea_shelf_peanut_mix_bag_0" type="mesh" mesh="ikea_shelf_peanut_mix_bag_0" material="ikea_material_13" contype="0" conaffinity="0" group="2" density="0" />
+    <geom name="ikea_shelf_peanut_mix_bag_01_0" type="mesh" mesh="ikea_shelf_peanut_mix_bag_01_0" material="ikea_material_13" contype="0" conaffinity="0" group="2" density="0" />
+    <geom name="ikea_shelf_peanut_mix_bag_02_0" type="mesh" mesh="ikea_shelf_peanut_mix_bag_02_0" material="ikea_material_13" contype="0" conaffinity="0" group="2" density="0" />
+    <geom name="ikea_shelf_peanut_mix_bag_03_0" type="mesh" mesh="ikea_shelf_peanut_mix_bag_03_0" material="ikea_material_13" contype="0" conaffinity="0" group="2" density="0" />
+    <geom name="ikea_shelf_peanut_mix_bag_04_0" type="mesh" mesh="ikea_shelf_peanut_mix_bag_04_0" material="ikea_material_13" contype="0" conaffinity="0" group="2" density="0" />
+    <geom name="ikea_shelf_peanut_mix_bag_05_0" type="mesh" mesh="ikea_shelf_peanut_mix_bag_05_0" material="ikea_material_13" contype="0" conaffinity="0" group="2" density="0" />
+    <geom name="ikea_shelf_roasted_chestnut_bag_0" type="mesh" mesh="ikea_shelf_roasted_chestnut_bag_0" material="ikea_material_14" contype="0" conaffinity="0" group="2" density="0" />
+    <geom name="ikea_shelf_roasted_chestnut_bag_01_0" type="mesh" mesh="ikea_shelf_roasted_chestnut_bag_01_0" material="ikea_material_14" contype="0" conaffinity="0" group="2" density="0" />
+    <geom name="ikea_shelf_roasted_chestnut_bag_02_0" type="mesh" mesh="ikea_shelf_roasted_chestnut_bag_02_0" material="ikea_material_14" contype="0" conaffinity="0" group="2" density="0" />
+    <geom name="ikea_shelf_roasted_chestnut_bag_03_0" type="mesh" mesh="ikea_shelf_roasted_chestnut_bag_03_0" material="ikea_material_14" contype="0" conaffinity="0" group="2" density="0" />
+    <geom name="ikea_shelf_roasted_chestnut_bag_04_0" type="mesh" mesh="ikea_shelf_roasted_chestnut_bag_04_0" material="ikea_material_14" contype="0" conaffinity="0" group="2" density="0" />
+    <geom name="ikea_shelf_roasted_chestnut_bag_05_0" type="mesh" mesh="ikea_shelf_roasted_chestnut_bag_05_0" material="ikea_material_14" contype="0" conaffinity="0" group="2" density="0" />
+    <geom name="ikea_shelf_plastic_basket_5" type="mesh" mesh="ikea_shelf_plastic_basket_5" material="ikea_material_15" contype="0" conaffinity="0" group="2" density="0" />
+    <geom name="ikea_shelf_plastic_basket_01_5" type="mesh" mesh="ikea_shelf_plastic_basket_01_5" material="ikea_material_15" contype="0" conaffinity="0" group="2" density="0" />
+    <site name="ikea_target" type="box" pos="0.215 -0.49 0.75166815" size="0.14 0.145 0.0005" rgba="0 0 0 0" />
+    <geom name="ikea_target_line_front" type="box" pos="0.351 -0.49 0.75166815" size="0.004 0.145 0.0006" rgba="0.07 0.68 0.35 1" contype="0" conaffinity="0" />
+    <geom name="ikea_target_line_back" type="box" pos="0.079 -0.49 0.75166815" size="0.004 0.145 0.0006" rgba="0.07 0.68 0.35 1" contype="0" conaffinity="0" />
+    <geom name="ikea_target_line_left" type="box" pos="0.215 -0.349 0.75166815" size="0.132 0.004 0.0006" rgba="0.07 0.68 0.35 1" contype="0" conaffinity="0" />
+    <geom name="ikea_target_line_right" type="box" pos="0.215 -0.631 0.75166815" size="0.132 0.004 0.0006" rgba="0.07 0.68 0.35 1" contype="0" conaffinity="0" />
+    <body name="ikea_box" pos="0.225 -0.76 0.82616815">
+      <freejoint name="ikea_box_free" />
+      <geom name="ikea_box_geom" type="box" size="0.105 0.105 0.075" rgba="0.72 0.43 0.19 1" mass="0.35" friction="0.9 0.01 0.001" condim="4" solref="0.008 1" solimp="0.95 0.99 0.001" />
+      <geom name="ikea_box_tape" type="box" pos="0 0 0.0755" size="0.017 0.105 0.0005" rgba="0.44 0.28 0.14 1" contype="0" conaffinity="0" density="0" />
+      <geom name="ikea_box_label" type="box" pos="0.05 0 0.0765" size="0.033 0.047 0.0005" rgba="0.96 0.93 0.83 1" contype="0" conaffinity="0" density="0" />
+    </body>
+    <camera name="ikea_workstation" pos="1.94 0.33 1.86" xyaxes="-0.47783729 0.87844836 0 -0.42632342 -0.2319012 0.87433985" fovy="46" />
+    <camera name="ikea_overview" pos="2.24 2.08 2.32" xyaxes="-0.69219667 0.72170893 0 -0.29509531 -0.28302821 0.91258632" fovy="59" />
+  </worldbody>
+  <equality>
+    <weld name="gantry_weld" body1="gantry" body2="pelvis" />
+  </equality>
+  <statistic center="0 0 0.8" extent="4" />
+</mujoco>

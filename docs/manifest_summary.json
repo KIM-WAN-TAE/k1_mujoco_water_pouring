@@ -1,0 +1,14 @@
+{
+  "created": "2026-12-16T18:25:46",
+  "files": 26632,
+  "unique_files_hashed": 26536,
+  "unique_bytes_hashed": 9519706656,
+  "logical_bytes_hashed": 13485359497,
+  "manifest": "MANIFEST.sha256",
+  "mutable_outputs_excluded": true,
+  "frozen_model_outputs_included": [
+    "outputs/current",
+    "outputs/baseline"
+  ],
+  "symlinks": 0
+}

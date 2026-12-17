@@ -1,0 +1,259 @@
+{
+  "finished": "2026-12-16T18:21:17",
+  "handoff_folder": "K1_water_RL_handoff",
+  "status": "PASS",
+  "data": {
+    "episodes": 96,
+    "left": 48,
+    "right": 48,
+    "all_raw_sha256_checked_after_relocation": true
+  },
+  "relocation": {
+    "status": "PASS",
+    "checks": [
+      [
+        "./run.sh",
+        "doctor",
+        "--full"
+      ],
+      [
+        "./run.sh",
+        "check",
+        "--hash"
+      ],
+      [
+        "./run.sh",
+        "view",
+        "--headless",
+        "--output",
+        "outputs/relocated_environment.png"
+      ],
+      [
+        "./run.sh",
+        "evaluate",
+        "--algorithm",
+        "ppo",
+        "--checkpoint",
+        "outputs/current/ppo_00.pt",
+        "--workers",
+        "1",
+        "--limit",
+        "1",
+        "--output",
+        "outputs/verification_evaluation"
+      ]
+    ]
+  },
+  "desktop_viewer": {
+    "opened": true,
+    "raw_playback_started": true,
+    "automatic_close_exit_code": 0
+  },
+  "raw_replay_after_code_trim": {
+    "left_0004": {
+      "status": "PASS",
+      "caught_ml": 80.73425683526696
+    },
+    "right_2000": {
+      "status": "PASS",
+      "caught_ml": 79.42375580518323
+    }
+  },
+  "fresh_generation": {
+    "requested": 2,
+    "accepted": 2,
+    "replayed_by_worker": true,
+    "volumes_ml": [
+      80.73425683526696,
+      79.42375580518323
+    ],
+    "matches_released_raw_sha256": {
+      "left_0004": true,
+      "right_2000": true
+    }
+  },
+  "updates": {
+    "status": "PASS",
+    "model_input": 288,
+    "real_bc_examples": 3848,
+    "real_dapg_examples": 527,
+    "note": "Synthetic on-policy rollout smoke batch; not an RL performance benchmark.",
+    "updates": {
+      "ppo_ticks_16": {
+        "steps": 48,
+        "episodes": 1,
+        "epochs": 8,
+        "loss": 0.6615201830863953,
+        "nonzero": 48,
+        "mean": 0.25000000000000006,
+        "std": 0.3242284896106098,
+        "mean_abs_action": 0.017283042892813683
+      },
+      "dapg_ticks_16": {
+        "accepted": true,
+        "kl": 0.004644529428333044,
+        "step_scale": 1.0,
+        "demo_weight": 0.095,
+        "steps": 48,
+        "expert_steps": 527,
+        "verified_kl": 0.004644527565687895,
+        "old_logp_error": 0.0,
+        "critic_loss": 3.305814027786255,
+        "mean_shift": 0.00765466270968318
+      },
+      "ppo_ticks_8": {
+        "steps": 48,
+        "episodes": 1,
+        "epochs": 8,
+        "loss": 1.1641091108322144,
+        "nonzero": 48,
+        "mean": 0.25000000000000006,
+        "std": 0.3242284896106098,
+        "mean_abs_action": 0.017437629401683807
+      },
+      "dapg_ticks_8": {
+        "accepted": true,
+        "kl": 0.004664341453462839,
+        "step_scale": 1.0,
+        "demo_weight": 0.095,
+        "steps": 48,
+        "expert_steps": 527,
+        "verified_kl": 0.004664342850446701,
+        "old_logp_error": 0.0,
+        "critic_loss": 5.395094394683838,
+        "mean_shift": 0.007345297373831272
+      }
+    },
+    "bc_warm_start_matches_baseline": true
+  },
+  "policy_evaluation_smoke": {
+    "evaluated": 1,
+    "complete_split": false,
+    "score": {
+      "n": 1,
+      "approach": 1,
+      "seat": 0,
+      "seal": 0,
+      "complete": 0,
+      "left": 0,
+      "right": 0,
+      "within_volume": 1
+    },
+    "note": "Code execution check; no full-policy success claim."
+  },
+  "external_runtime_paths": 0,
+  "symlinks_shipped": 0,
+  "materialized_aliases": [
+    "simulation/core/fluid",
+    "simulation/core/physical",
+    "artifacts/audit/fix/half_angle",
+    "artifacts/audit/fix/half_joint",
+    "artifacts/audit/fix/half_cup/data/right_1060.npz",
+    "artifacts/audit/fix/half_cup/data/left_4006.npz",
+    "artifacts/audit/fix/half_cup/data/right_2025.npz",
+    "artifacts/audit/fix/half_cup/data/right_2508.npz",
+    "artifacts/audit/fix/half_cup/data/left_4020.npz",
+    "artifacts/audit/fix/half_cup/data/left_0004.npz",
+    "artifacts/audit/fix/half_cup/data/left_4021.npz",
+    "artifacts/audit/fix/half_cup/data/left_4001.npz",
+    "artifacts/audit/fix/half_cup/data/right_2523.npz",
+    "artifacts/audit/fix/half_cup/data/right_2806.npz",
+    "artifacts/audit/fix/half_cup/data/left_4015.npz",
+    "artifacts/audit/fix/half_cup/data/left_1007.npz",
+    "artifacts/audit/fix/half_cup/data/left_4018.npz",
+    "artifacts/audit/fix/half_cup/data/left_4005.npz",
+    "artifacts/audit/fix/half_cup/data/right_1056.npz",
+    "artifacts/audit/fix/half_cup/data/left_4028.npz",
+    "artifacts/audit/fix/half_cup/data/right_1004.npz",
+    "artifacts/audit/fix/half_cup/data/left_4013.npz",
+    "artifacts/audit/fix/half_cup/data/left_4003.npz",
+    "artifacts/audit/fix/half_cup/data/left_4010.npz",
+    "artifacts/audit/fix/half_cup/data/right_1038.npz",
+    "artifacts/audit/fix/half_cup/data/right_1044.npz",
+    "artifacts/audit/fix/half_cup/data/left_4025.npz",
+    "artifacts/audit/fix/half_cup/data/left_4002.npz",
+    "artifacts/audit/fix/half_cup/data/left_0048.npz",
+    "artifacts/audit/fix/half_cup/data/right_2502.npz",
+    "artifacts/audit/fix/half_cup/data/left_1021.npz",
+    "artifacts/audit/fix/half_cup/data/left_4026.npz",
+    "artifacts/audit/fix/half_cup/data/left_1022.npz",
+    "artifacts/audit/fix/half_cup/data/right_1012.npz",
+    "artifacts/audit/fix/half_cup/data/right_1048.npz",
+    "artifacts/audit/fix/half_cup/data/left_4022.npz",
+    "artifacts/audit/fix/half_cup/data/right_1066.npz",
+    "artifacts/audit/fix/half_cup/data/right_2128.npz",
+    "artifacts/audit/fix/half_cup/data/left_1020.npz",
+    "artifacts/audit/fix/half_cup/data/right_1008.npz",
+    "artifacts/audit/fix/half_cup/data/right_2319.npz",
+    "artifacts/audit/fix/half_cup/data/left_1257.npz",
+    "artifacts/audit/fix/half_cup/data/left_1015.npz",
+    "artifacts/audit/fix/half_cup/data/right_1054.npz",
+    "artifacts/audit/fix/half_cup/data/left_4008.npz",
+    "artifacts/audit/fix/half_cup/data/right_2614.npz",
+    "artifacts/audit/fix/half_cup/data/right_1043.npz",
+    "artifacts/audit/fix/half_cup/data/left_4012.npz",
+    "artifacts/audit/fix/half_cup/data/right_2129.npz",
+    "artifacts/audit/fix/half_cup/data/right_2411.npz",
+    "artifacts/audit/fix/half_cup/data/left_1006.npz",
+    "artifacts/audit/fix/half_cup/data/left_1013.npz",
+    "artifacts/audit/fix/half_cup/data/right_2126.npz",
+    "artifacts/audit/fix/half_cup/data/left_4004.npz",
+    "artifacts/audit/fix/half_cup/data/left_1012.npz",
+    "artifacts/audit/fix/half_cup/data/right_2427.npz",
+    "artifacts/audit/fix/half_cup/data/left_0020.npz",
+    "artifacts/audit/fix/half_cup/data/left_4007.npz",
+    "artifacts/audit/fix/half_cup/data/right_2316.npz",
+    "artifacts/audit/fix/half_cup/data/right_2912.npz",
+    "artifacts/audit/fix/half_cup/data/left_4024.npz",
+    "artifacts/audit/fix/half_cup/data/left_1027.npz",
+    "artifacts/audit/fix/half_cup/data/left_4017.npz",
+    "artifacts/audit/fix/half_cup/data/left_0034.npz",
+    "artifacts/audit/fix/half_cup/data/left_4027.npz",
+    "artifacts/audit/fix/half_cup/data/right_1029.npz",
+    "artifacts/audit/fix/half_cup/data/right_1017.npz",
+    "artifacts/audit/fix/half_cup/data/right_1031.npz",
+    "artifacts/audit/fix/half_cup/data/right_1005.npz",
+    "artifacts/audit/fix/half_cup/data/right_2522.npz",
+    "artifacts/audit/fix/half_cup/data/left_1005.npz",
+    "artifacts/audit/fix/half_cup/data/right_1020.npz",
+    "artifacts/audit/fix/half_cup/data/right_2024.npz",
+    "artifacts/audit/fix/half_cup/data/left_0040.npz",
+    "artifacts/audit/fix/half_cup/data/left_1018.npz",
+    "artifacts/audit/fix/half_cup/data/right_2117.npz",
+    "artifacts/audit/fix/half_cup/data/right_1023.npz",
+    "artifacts/audit/fix/half_cup/data/right_1018.npz",
+    "artifacts/audit/fix/half_cup/data/left_4011.npz",
+    "artifacts/audit/fix/half_cup/data/left_4009.npz",
+    "artifacts/audit/fix/half_cup/data/right_2803.npz",
+    "artifacts/audit/fix/half_cup/data/left_4014.npz",
+    "artifacts/audit/fix/half_cup/data/right_1006.npz",
+    "artifacts/audit/fix/half_cup/data/right_1049.npz",
+    "artifacts/audit/fix/half_cup/data/right_2005.npz",
+    "artifacts/audit/fix/half_cup/data/right_1001.npz",
+    "artifacts/audit/fix/half_cup/data/right_2004.npz",
+    "artifacts/audit/fix/half_cup/data/left_0066.npz",
+    "artifacts/audit/fix/half_cup/data/left_1028.npz",
+    "artifacts/audit/fix/half_cup/data/left_4019.npz",
+    "artifacts/audit/fix/half_cup/data/left_1026.npz",
+    "artifacts/audit/fix/half_cup/data/right_1022.npz",
+    "artifacts/audit/fix/half_cup/data/right_2010.npz",
+    "artifacts/audit/fix/half_cup/data/right_1016.npz",
+    "artifacts/audit/fix/half_cup/data/right_1030.npz",
+    "artifacts/audit/fix/half_cup/data/right_1067.npz",
+    "artifacts/audit/fix/half_cup/data/left_1009.npz",
+    "artifacts/audit/fix/half_cup/data/left_1003.npz",
+    "artifacts/audit/fix/half_cup/data/right_1064.npz",
+    "artifacts/audit/fix/half_cup/data/right_2000.npz"
+  ],
+  "unused_code": 264,
+  "original_training_restarted": false,
+  "collection_after_final_code_trim": {
+    "requested": 1,
+    "accepted": 1,
+    "id": "left_0004",
+    "caught_ml": 80.73425683526696,
+    "verified": true
+  },
+  "final_input_check": "docs/validation_evidence/input_loading.json",
+  "resource_snapshot": "docs/validation_evidence/resources_snapshot.jsonl"
+}

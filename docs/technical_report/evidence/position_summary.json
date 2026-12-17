@@ -1,0 +1,45 @@
+{
+  "episodes": 96,
+  "pairs": 48,
+  "hand_counts": {
+    "left": 48,
+    "right": 48
+  },
+  "distance_cm": {
+    "min": 7.810495174231664,
+    "median": 9.072566997774793,
+    "max": 12.545372096031853
+  },
+  "source": "/home/robotis-ai/k1/k1_water_audit_20261216_1438/K1_water_pouring_96_dataset/manifest.json",
+  "source_sha256": "068c9ff2dd1c88244b70d199e88c1501a7528b1ccda879810c93d280cc4dbdb0",
+  "coordinates": "world_xy_m from packaged source metadata",
+  "table_geometry": {
+    "table_name": "ikea_central_dining_set_collision_0",
+    "center": [
+      -0.3416906,
+      -0.61784863,
+      0.37514793
+    ],
+    "half_size": [
+      0.70104474,
+      0.37502021,
+      0.37502022
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "robot_base": [
+      0.6,
+      -0.61784863,
+      0.797
+    ]
+  }
+}

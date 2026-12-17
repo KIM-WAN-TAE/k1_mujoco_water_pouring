@@ -1,0 +1,54 @@
+{
+  "status": "PASS",
+  "model_input": 288,
+  "real_bc_examples": 3848,
+  "real_dapg_examples": 527,
+  "note": "Synthetic on-policy rollout smoke batch; not an RL performance benchmark.",
+  "updates": {
+    "ppo_ticks_16": {
+      "steps": 48,
+      "episodes": 1,
+      "epochs": 8,
+      "loss": 0.6615201830863953,
+      "nonzero": 48,
+      "mean": 0.25000000000000006,
+      "std": 0.3242284896106098,
+      "mean_abs_action": 0.017283042892813683
+    },
+    "dapg_ticks_16": {
+      "accepted": true,
+      "kl": 0.004644529428333044,
+      "step_scale": 1.0,
+      "demo_weight": 0.095,
+      "steps": 48,
+      "expert_steps": 527,
+      "verified_kl": 0.004644527565687895,
+      "old_logp_error": 0.0,
+      "critic_loss": 3.305814027786255,
+      "mean_shift": 0.00765466270968318
+    },
+    "ppo_ticks_8": {
+      "steps": 48,
+      "episodes": 1,
+      "epochs": 8,
+      "loss": 1.1641091108322144,
+      "nonzero": 48,
+      "mean": 0.25000000000000006,
+      "std": 0.3242284896106098,
+      "mean_abs_action": 0.017437629401683807
+    },
+    "dapg_ticks_8": {
+      "accepted": true,
+      "kl": 0.004664341453462839,
+      "step_scale": 1.0,
+      "demo_weight": 0.095,
+      "steps": 48,
+      "expert_steps": 527,
+      "verified_kl": 0.004664342850446701,
+      "old_logp_error": 0.0,
+      "critic_loss": 5.395094394683838,
+      "mean_shift": 0.007345297373831272
+    }
+  },
+  "bc_warm_start_matches_baseline": true
+}

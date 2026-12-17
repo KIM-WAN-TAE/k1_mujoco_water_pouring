@@ -1,0 +1,386 @@
+{
+  "sha256": {
+    "runs/montbest_paper_match_20261215/water_contact_comparison.mp4": "36277b99dd3569929f784a3e80c0b91b5c4de524af1a73edc34e930337a3ff6b",
+    "fluid/render_pour_match.py": "60b2e99f3484a4ec72c120748e91ae856f4db2ce3db4dfbea4886ca0a5e21b7b",
+    "physical/assets/montbest_330/bottle_body.obj": "535c5b83ec9dcae59d281621ed20db19d1cad1c84fcdb61b0106cd3af8c63a7c",
+    "physical/assets/montbest_330/tamper_ring.obj": "0d9ee17fa5fe815421f0d3dd52d222c54fa51aea8083340eb860da85b8eb99c1",
+    "runs/montbest_paper_cup_20261215/vof/case.json": "b450faf4fb3a0b9460fe671a239bed08314f9819162af32c8fd2f1a930b573eb",
+    "runs/montbest_cup_position_compare_20261215/vof_side/case.json": "8d8038cbb6f2345cc61fb0873ffacc62b663ecd00e5ad76c147c0b93d72f57a7"
+  },
+  "ref": {
+    "case": "runs/montbest_paper_cup_20261215/vof",
+    "mouth_m": [
+      0.0,
+      -0.03,
+      0.101
+    ],
+    "tilt_deg": -98.0,
+    "stop_s": 0.68,
+    "frames": [
+      {
+        "time_s": 0.0,
+        "bottle_ml": 280.00000000159224,
+        "cup_ml": 0.0,
+        "wet_area_render": 0.0,
+        "jet_sections": 0,
+        "pool_ml": 0.0
+      },
+      {
+        "time_s": 0.04,
+        "bottle_ml": 279.1622077389291,
+        "cup_ml": 1.351879367217955e-07,
+        "wet_area_render": 0.0,
+        "jet_sections": 5,
+        "pool_ml": 0.0
+      },
+      {
+        "time_s": 0.08,
+        "bottle_ml": 277.7645371828888,
+        "cup_ml": 0.13157813117178171,
+        "wet_area_render": 0.0,
+        "jet_sections": 9,
+        "pool_ml": 0.0
+      },
+      {
+        "time_s": 0.12,
+        "bottle_ml": 276.2217628524993,
+        "cup_ml": 1.6358061618874766,
+        "wet_area_render": 0.0,
+        "jet_sections": 17,
+        "pool_ml": 0.0
+      },
+      {
+        "time_s": 0.16,
+        "bottle_ml": 274.25216202644987,
+        "cup_ml": 2.959986894435418,
+        "wet_area_render": 0.41705957993999143,
+        "jet_sections": 21,
+        "pool_ml": 1.1645506355919382
+      },
+      {
+        "time_s": 0.2,
+        "bottle_ml": 271.8026929171752,
+        "cup_ml": 4.621651456703378,
+        "wet_area_render": 0.6459494213459066,
+        "jet_sections": 21,
+        "pool_ml": 2.3450002171713233
+      },
+      {
+        "time_s": 0.24,
+        "bottle_ml": 269.40213303577997,
+        "cup_ml": 6.7406250003049495,
+        "wet_area_render": 0.6635233604800685,
+        "jet_sections": 21,
+        "pool_ml": 3.9633561775612174
+      },
+      {
+        "time_s": 0.28,
+        "bottle_ml": 267.0867817497454,
+        "cup_ml": 9.261061634410025,
+        "wet_area_render": 0.6142306043720531,
+        "jet_sections": 21,
+        "pool_ml": 5.815422427554223
+      },
+      {
+        "time_s": 0.32,
+        "bottle_ml": 264.5600101300107,
+        "cup_ml": 11.581981652220131,
+        "wet_area_render": 0.7548221174453493,
+        "jet_sections": 21,
+        "pool_ml": 8.249489100171173
+      },
+      {
+        "time_s": 0.36,
+        "bottle_ml": 262.1458202912911,
+        "cup_ml": 13.902713652987762,
+        "wet_area_render": 0.8071153021860266,
+        "jet_sections": 21,
+        "pool_ml": 10.67877480174278
+      },
+      {
+        "time_s": 0.4,
+        "bottle_ml": 259.85401303623934,
+        "cup_ml": 16.48242703557788,
+        "wet_area_render": 0.8118302614659237,
+        "jet_sections": 21,
+        "pool_ml": 12.92823570911207
+      },
+      {
+        "time_s": 0.44,
+        "bottle_ml": 257.541831409631,
+        "cup_ml": 18.826087150127247,
+        "wet_area_render": 0.9155593656236605,
+        "jet_sections": 21,
+        "pool_ml": 15.48377845394645
+      },
+      {
+        "time_s": 0.48,
+        "bottle_ml": 255.2345885788513,
+        "cup_ml": 21.106319223959943,
+        "wet_area_render": 1.0,
+        "jet_sections": 21,
+        "pool_ml": 17.867466886196514
+      },
+      {
+        "time_s": 0.52,
+        "bottle_ml": 252.90982541180804,
+        "cup_ml": 23.424638278679478,
+        "wet_area_render": 1.0,
+        "jet_sections": 21,
+        "pool_ml": 20.16719662697824
+      },
+      {
+        "time_s": 0.56,
+        "bottle_ml": 250.53969292530985,
+        "cup_ml": 25.72041950096301,
+        "wet_area_render": 1.0,
+        "jet_sections": 21,
+        "pool_ml": 22.49350533125721
+      },
+      {
+        "time_s": 0.6,
+        "bottle_ml": 248.1487485881762,
+        "cup_ml": 28.054072642209963,
+        "wet_area_render": 1.0,
+        "jet_sections": 21,
+        "pool_ml": 24.727035652403064
+      },
+      {
+        "time_s": 0.64,
+        "bottle_ml": 245.73711890794846,
+        "cup_ml": 30.428208981454308,
+        "wet_area_render": 1.0,
+        "jet_sections": 21,
+        "pool_ml": 27.04638478265398
+      },
+      {
+        "time_s": 0.68,
+        "bottle_ml": 243.3064526939805,
+        "cup_ml": 32.8169428403138,
+        "wet_area_render": 1.0,
+        "jet_sections": 21,
+        "pool_ml": 29.395695263988536
+      },
+      {
+        "time_s": 0.7200000000000001,
+        "bottle_ml": 0.0034808718697985053,
+        "cup_ml": 35.2240026269722,
+        "wet_area_render": 1.0,
+        "jet_sections": 19,
+        "pool_ml": 31.68033878313947
+      },
+      {
+        "time_s": 0.76,
+        "bottle_ml": 0.00274144347470599,
+        "cup_ml": 36.54192575504496,
+        "wet_area_render": 0.9987141020145736,
+        "jet_sections": 12,
+        "pool_ml": 34.09443852166825
+      },
+      {
+        "time_s": 0.8,
+        "bottle_ml": 0.0024966435633430656,
+        "cup_ml": 36.5756163731904,
+        "wet_area_render": 1.0,
+        "jet_sections": 3,
+        "pool_ml": 36.48238540029057
+      },
+      {
+        "time_s": 0.8400000000000001,
+        "bottle_ml": 0.0023174380239793964,
+        "cup_ml": 36.57293043966346,
+        "wet_area_render": 1.0,
+        "jet_sections": 0,
+        "pool_ml": 36.57293043966346
+      },
+      {
+        "time_s": 0.8800000000000001,
+        "bottle_ml": 0.0021572511861985997,
+        "cup_ml": 36.56752338959187,
+        "wet_area_render": 1.0,
+        "jet_sections": 0,
+        "pool_ml": 36.56752338959187
+      },
+      {
+        "time_s": 0.92,
+        "bottle_ml": 0.002032516443209482,
+        "cup_ml": 36.56773677833494,
+        "wet_area_render": 1.0,
+        "jet_sections": 0,
+        "pool_ml": 36.56773677833494
+      },
+      {
+        "time_s": 0.9600000000000001,
+        "bottle_ml": 0.0019217616469766846,
+        "cup_ml": 36.56887038886484,
+        "wet_area_render": 1.0,
+        "jet_sections": 0,
+        "pool_ml": 36.568870388864845
+      },
+      {
+        "time_s": 1.0,
+        "bottle_ml": 0.0018346248074151853,
+        "cup_ml": 36.57175841192438,
+        "wet_area_render": 1.0,
+        "jet_sections": 0,
+        "pool_ml": 36.57175841192438
+      },
+      {
+        "time_s": 1.04,
+        "bottle_ml": 0.0017805874737294568,
+        "cup_ml": 36.575235864147395,
+        "wet_area_render": 1.0,
+        "jet_sections": 0,
+        "pool_ml": 36.575235864147395
+      },
+      {
+        "time_s": 1.08,
+        "bottle_ml": 0.0017433847731141725,
+        "cup_ml": 36.575663580516824,
+        "wet_area_render": 1.0,
+        "jet_sections": 0,
+        "pool_ml": 36.575663580516824
+      },
+      {
+        "time_s": 1.12,
+        "bottle_ml": 0.0017129882043191893,
+        "cup_ml": 36.57578100415045,
+        "wet_area_render": 1.0,
+        "jet_sections": 0,
+        "pool_ml": 36.57578100415044
+      }
+    ]
+  },
+  "side": {
+    "case": "runs/montbest_cup_position_compare_20261215/vof_side",
+    "mouth_m": [
+      0.0,
+      -0.04761290322580644,
+      0.101
+    ],
+    "tilt_deg": -98.0,
+    "stop_s": 0.56,
+    "frames": [
+      {
+        "time_s": 0.0,
+        "bottle_ml": 280.00000000159224,
+        "cup_ml": 0.0,
+        "wet_area_render": 0.0,
+        "jet_sections": 0,
+        "pool_ml": 0.0
+      },
+      {
+        "time_s": 0.04,
+        "bottle_ml": 279.16225025491474,
+        "cup_ml": 1.231091722769709e-14,
+        "wet_area_render": 0.0,
+        "jet_sections": 5,
+        "pool_ml": 0.0
+      },
+      {
+        "time_s": 0.08,
+        "bottle_ml": 277.7651121509613,
+        "cup_ml": 0.0010155345251349442,
+        "wet_area_render": 0.0,
+        "jet_sections": 9,
+        "pool_ml": 0.0
+      },
+      {
+        "time_s": 0.12,
+        "bottle_ml": 276.220291478793,
+        "cup_ml": 0.5678202475705848,
+        "wet_area_render": 0.0,
+        "jet_sections": 13,
+        "pool_ml": 0.0
+      },
+      {
+        "time_s": 0.16,
+        "bottle_ml": 274.2458609533973,
+        "cup_ml": 1.657765059659793,
+        "wet_area_render": 0.0,
+        "jet_sections": 21,
+        "pool_ml": 0.0
+      },
+      {
+        "time_s": 0.2,
+        "bottle_ml": 271.79179214851484,
+        "cup_ml": 3.25929394172943,
+        "wet_area_render": 0.2436613665663945,
+        "jet_sections": 21,
+        "pool_ml": 1.2382123636443034
+      },
+      {
+        "time_s": 0.24,
+        "bottle_ml": 269.3916252677789,
+        "cup_ml": 5.385632994169449,
+        "wet_area_render": 0.6437473141383756,
+        "jet_sections": 21,
+        "pool_ml": 2.574409253008474
+      },
+      {
+        "time_s": 0.28,
+        "bottle_ml": 267.0834069739439,
+        "cup_ml": 7.9509670669518915,
+        "wet_area_render": 0.8697894284486464,
+        "jet_sections": 21,
+        "pool_ml": 4.506682138752249
+      },
+      {
+        "time_s": 0.32,
+        "bottle_ml": 264.55786387140273,
+        "cup_ml": 10.26481872219686,
+        "wet_area_render": 0.9561667382896433,
+        "jet_sections": 21,
+        "pool_ml": 7.029491183734522
+      },
+      {
+        "time_s": 0.36,
+        "bottle_ml": 262.14245252565553,
+        "cup_ml": 12.57360906294274,
+        "wet_area_render": 0.9703480876665235,
+        "jet_sections": 21,
+        "pool_ml": 9.481558983951267
+      },
+      {
+        "time_s": 0.4,
+        "bottle_ml": 259.8513241284242,
+        "cup_ml": 15.111561772341133,
+        "wet_area_render": 0.9617533304684143,
+        "jet_sections": 21,
+        "pool_ml": 11.664779547346864
+      },
+      {
+        "time_s": 0.44,
+        "bottle_ml": 257.54057334889313,
+        "cup_ml": 17.37420443447604,
+        "wet_area_render": 0.9853889127632144,
+        "jet_sections": 21,
+        "pool_ml": 14.251035108267018
+      },
+      {
+        "time_s": 0.48,
+        "bottle_ml": 255.23358134879498,
+        "cup_ml": 19.606332913007435,
+        "wet_area_render": 0.9522990975504942,
+        "jet_sections": 21,
+        "pool_ml": 16.25703099048789
+      },
+      {
+        "time_s": 0.52,
+        "bottle_ml": 252.90772147338538,
+        "cup_ml": 21.890464786999967,
+        "wet_area_render": 0.9329608938547486,
+        "jet_sections": 21,
+        "pool_ml": 18.660786770885146
+      },
+      {
+        "time_s": 0.56,
+        "bottle_ml": 250.52712623414567,
+        "cup_ml": 24.155643394521743,
+        "wet_area_render": 0.9613235926085089,
+        "jet_sections": 21,
+        "pool_ml": 21.084958197959384
+      }
+    ]
+  }
+}

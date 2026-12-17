@@ -1,0 +1,51 @@
+<mujoco model="Montbest With EARTH 330 mL">
+  <compiler angle="radian" autolimits="true" />
+  <option timestep=".0005" integrator="implicitfast" cone="elliptic" />
+  <visual>
+    <global offwidth="960" offheight="640" />
+  </visual>
+  <asset>
+    <mesh name="bottle_body" file="bottle_body.obj" />
+    <mesh name="bottle_cap" file="bottle_cap.obj" />
+    <mesh name="cap_print" file="cap_print.obj" />
+    <mesh name="bottle_collision" file="bottle_collision.obj" />
+    <mesh name="cap_collision" file="cap_collision.obj" />
+    <mesh name="tamper_ring" file="tamper_ring.obj" />
+    <texture name="cap_art" type="2d" file="cap_top.png" />
+    <material name="cap_art" texture="cap_art" specular=".30" />
+    <material name="purple_hdpe" rgba="0.36 0.15 0.57 1" specular=".30" />
+  </asset>
+  <worldbody>
+    <geom name="bench" type="plane" size=".45 .45 .01" rgba=".40 .43 .46 1" contype="1" conaffinity="34" />
+    <light pos=".2 -.35 .45" dir="-.2 .3 -.4" diffuse=".95 .95 .95" />
+    <light pos="-.3 .1 .36" dir=".3 -.1 -.32" diffuse=".6 .6 .6" />
+    <camera name="inspect" pos=".34 -.38 .26" xyaxes=".745 .667 0 -.217 .242 .946" fovy="26" />
+    <body name="water_bottle" pos="0 0 .001">
+      <freejoint name="water_bottle_free" />
+      <inertial pos="2.34838631e-07 -0.000266837451 0.0737992415" mass="0.023144057" fullinertia="5.9614994e-05 5.94350771e-05 1.68632046e-05 -2.48619035e-09 -6.32838839e-09 -6.15097391e-08" />
+      <geom name="clear_pet" type="mesh" mesh="bottle_body" group="2" rgba=".88 .88 .88 .26" contype="0" conaffinity="0" />
+      <geom name="bottle_grip_hull" type="mesh" mesh="bottle_collision" group="3" rgba="0 0 0 0" contype="2" conaffinity="5" condim="4" friction="1.0 .015 .001" />
+      <site name="bottle_mouth" pos="0 0 0.1482" size=".001" rgba="0 0 0 0" />
+      <body name="tamper_ring">
+        <inertial pos="7.25959598e-18 4.39426817e-17 0.138586216" mass="0.00054799493" fullinertia="5.69105082e-08 5.69105082e-08 1.12713335e-07 -3.18784372e-23 -2.25592998e-22 9.41755646e-22" />
+        <geom name="retained_tamper_ring" type="mesh" mesh="tamper_ring" group="2" material="purple_hdpe" contype="0" conaffinity="0" />
+      </body>
+      <body name="thread_carrier" pos="0 0 0.1406">
+        <inertial pos="0 0 0" mass=".00025" diaginertia="2e-8 2e-8 2e-8" />
+        <joint name="cap_yaw" type="hinge" axis="0 0 1" range="-0.03 2.96460154" damping=".001" frictionloss=".002" limited="true" solreflimit=".001 1" solimplimit=".999 .9999 .0001" />
+        <joint name="cap_lift" type="slide" axis="0 0 1" range="-8e-05 0.00162" damping=".01" limited="true" solreflimit=".001 1" solimplimit=".999 .9999 .0001" />
+      </body>
+    </body>
+    <body name="bottle_cap" pos="0 0 0.1416">
+      <freejoint name="bottle_cap_free" />
+      <inertial pos="5.36577187e-18 -5.11097234e-18 0.00818860404" mass="0.0024798226" fullinertia="2.47958156e-07 2.47958156e-07 4.26478485e-07 -3.56256305e-23 1.08348383e-23 1.92735852e-23" />
+      <geom name="purple_hdpe" type="mesh" mesh="bottle_cap" group="2" material="purple_hdpe" contype="0" conaffinity="0" />
+      <geom name="cap_art" type="mesh" mesh="cap_print" group="2" material="cap_art" contype="0" conaffinity="0" />
+      <geom name="lid_contact" type="mesh" mesh="cap_collision" group="3" rgba="0 0 0 0" contype="32" conaffinity="5" condim="4" friction="1.2 .018 .001" />
+    </body>
+  </worldbody>
+  <equality>
+    <joint name="screw_pitch" joint1="cap_lift" joint2="cap_yaw" polycoef="0 0.000477464829 0 0 0" solref=".001 1" solimp=".9999 .9999 .000035" />
+    <weld name="thread_engagement" body1="thread_carrier" body2="bottle_cap" relpose="0 0 0 1 0 0 0" solref=".001 1" solimp=".9999 .9999 .000035" torquescale=".06" />
+  </equality>
+</mujoco>

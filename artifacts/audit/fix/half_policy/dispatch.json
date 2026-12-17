@@ -1,0 +1,13 @@
+{
+  "time": "17:15:52",
+  "stage": "test",
+  "limit": 36,
+  "active": 2,
+  "total": 240,
+  "done": 238,
+  "kind": "EVAL",
+  "slots": {
+    "27": "new_139081222",
+    "24": "new_139081222"
+  }
+}

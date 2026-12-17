@@ -1,0 +1,46 @@
+{
+  "ppo": {
+    "matches_original_metrics": true,
+    "matches_original_weights_bitwise": true,
+    "parameters_updated": true,
+    "metrics": {
+      "steps": 48,
+      "episodes": 1,
+      "epochs": 8,
+      "loss": 0.699558436870575,
+      "nonzero": 48,
+      "mean": 0.25000000000000006,
+      "std": 0.3242284896106098,
+      "mean_abs_action": 0.00978332944214344
+    },
+    "step_ticks_8_bitwise_equal": true
+  },
+  "dapg": {
+    "matches_original_metrics": true,
+    "matches_original_weights_bitwise": true,
+    "parameters_updated": true,
+    "metrics": {
+      "accepted": true,
+      "kl": 0.004974695388227701,
+      "step_scale": 1.0,
+      "demo_weight": 0.095,
+      "steps": 48,
+      "expert_steps": 64,
+      "verified_kl": 0.004974686540663242,
+      "old_logp_error": 0.0,
+      "critic_loss": 3.3294646739959717,
+      "mean_shift": 0.0082576097920537
+    },
+    "step_ticks_8_bitwise_equal": true
+  },
+  "final_model": {
+    "input_dimensions": 288,
+    "initial_weights_bitwise_equal": true,
+    "forward_bitwise_equal": true
+  },
+  "imports": {
+    "external_k1_python_modules": [],
+    "status": "PASS"
+  },
+  "time": "2026-12-16T17:57:09"
+}

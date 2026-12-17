@@ -1,0 +1,25 @@
+{
+  "policy": "861e0c1cc07b954062c1652fc131f5b96036ad9016ab5209e6e4f78c5ab9cfc7",
+  "n": 2,
+  "mode": 1,
+  "score": {
+    "n": 48,
+    "approach": 36,
+    "seat": 9,
+    "seal": 7,
+    "complete": 7,
+    "left": 6,
+    "right": 1,
+    "within_volume": 37
+  },
+  "dev_baseline": {
+    "n": 48,
+    "approach": 37,
+    "seat": 4,
+    "seal": 3,
+    "complete": 3,
+    "left": 3,
+    "right": 0,
+    "within_volume": 37
+  }
+}

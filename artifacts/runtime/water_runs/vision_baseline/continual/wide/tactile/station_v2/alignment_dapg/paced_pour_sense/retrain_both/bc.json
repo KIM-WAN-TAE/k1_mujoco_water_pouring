@@ -1,0 +1,28 @@
+{
+  "training_demos": 132,
+  "holdout_demos": 27,
+  "train_frames": 2936,
+  "holdout_frames": 591,
+  "training_layouts": 110,
+  "holdout_layouts": 21,
+  "training_roles": {
+    "left": 94,
+    "right": 38
+  },
+  "grasp_groups": {
+    "('left', 1, 1)": 47,
+    "('left', 0, 0)": 47,
+    "('right', 0, 0)": 19,
+    "('right', 1, 1)": 19
+  },
+  "epoch": 9,
+  "initial_validation_loss": 0.09079630672931671,
+  "validation_loss": 0.04324556887149811,
+  "frozen_components": [
+    "whole-task actor",
+    "pose prior",
+    "gate",
+    "terminal controller"
+  ],
+  "fingerprint": "db55bbd165bfba2ce33f9c8a8bd9308710537c4ad0f1e51cf96f76229e3cbf62"
+}

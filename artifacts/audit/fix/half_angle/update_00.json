@@ -1,0 +1,51 @@
+{
+  "ppo": {
+    "steps": 967,
+    "episodes": 28,
+    "epochs": 8,
+    "loss": 0.07756134867668152,
+    "nonzero": 955,
+    "mean": 0.04043781295856621,
+    "std": 0.6209116632360614,
+    "mean_abs_action": 0.012403511442244053,
+    "old_logp_error": 0.0,
+    "started": 1797410496.2199202,
+    "ended": 1797410496.2779813,
+    "sensitivity": {
+      "actions": 967,
+      "motion": {
+        "changed": 967,
+        "mean_abs_shift": 0.0026478716172277927
+      },
+      "load": {
+        "changed": 967,
+        "mean_abs_shift": 0.0004170142929069698
+      }
+    }
+  },
+  "dapg": {
+    "accepted": true,
+    "kl": 0.004923621192574501,
+    "step_scale": 1.0,
+    "demo_weight": 0.1,
+    "steps": 967,
+    "expert_steps": 527,
+    "verified_kl": 0.004923621658235788,
+    "old_logp_error": 0.0,
+    "critic_loss": 0.3853110373020172,
+    "mean_shift": 0.008692446164786816,
+    "started": 1797410496.2848375,
+    "ended": 1797410496.3127449,
+    "sensitivity": {
+      "actions": 967,
+      "motion": {
+        "changed": 967,
+        "mean_abs_shift": 0.0059440345503389835
+      },
+      "load": {
+        "changed": 967,
+        "mean_abs_shift": 0.001118662185035646
+      }
+    }
+  }
+}

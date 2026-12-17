@@ -1,0 +1,136 @@
+[
+  {
+    "file": "raw_stage_0.png",
+    "source": "episodes/right/right_2502/raw.npz",
+    "id": "right_2502",
+    "tick": 100,
+    "type": "original NPZ RGB, role canonical"
+  },
+  {
+    "file": "raw_stage_1.png",
+    "source": "episodes/right/right_2502/raw.npz",
+    "id": "right_2502",
+    "tick": 752,
+    "type": "original NPZ RGB, role canonical"
+  },
+  {
+    "file": "raw_stage_2.png",
+    "source": "episodes/right/right_2502/raw.npz",
+    "id": "right_2502",
+    "tick": 1064,
+    "type": "original NPZ RGB, role canonical"
+  },
+  {
+    "file": "raw_stage_3.png",
+    "source": "episodes/right/right_2502/raw.npz",
+    "id": "right_2502",
+    "tick": 1780,
+    "type": "original NPZ RGB, role canonical"
+  },
+  {
+    "file": "raw_stage_4.png",
+    "source": "episodes/right/right_2502/raw.npz",
+    "id": "right_2502",
+    "tick": 2992,
+    "type": "original NPZ RGB, role canonical"
+  },
+  {
+    "file": "raw_stage_5.png",
+    "source": "episodes/right/right_2502/raw.npz",
+    "id": "right_2502",
+    "tick": 3228,
+    "type": "original NPZ RGB, role canonical"
+  },
+  {
+    "file": "pipeline_raw.png",
+    "source": "episodes/right/right_2502/raw.npz",
+    "tick": 1064,
+    "type": "original NPZ RGB"
+  },
+  {
+    "file": "pipeline_pool.png",
+    "source": "episodes/right/right_2502/raw.npz",
+    "tick": 1064,
+    "type": "actual stored 16x9 pooled sensor RGB"
+  },
+  {
+    "file": "external_stage_0.png",
+    "id": "right_2502",
+    "tick": 100,
+    "type": "fresh command replay, external camera"
+  },
+  {
+    "file": "external_stage_1.png",
+    "id": "right_2502",
+    "tick": 754,
+    "type": "fresh command replay, external camera"
+  },
+  {
+    "file": "external_stage_2.png",
+    "id": "right_2502",
+    "tick": 1064,
+    "type": "fresh command replay, external camera"
+  },
+  {
+    "file": "close_stage_2.png",
+    "id": "right_2502",
+    "tick": 1064,
+    "type": "fresh command replay, detail camera"
+  },
+  {
+    "file": "external_stage_3.png",
+    "id": "right_2502",
+    "tick": 1780,
+    "type": "fresh command replay, external camera"
+  },
+  {
+    "file": "close_stage_3.png",
+    "id": "right_2502",
+    "tick": 1780,
+    "type": "fresh command replay, detail camera"
+  },
+  {
+    "file": "external_stage_4.png",
+    "id": "right_2502",
+    "tick": 2991,
+    "type": "fresh command replay, external camera"
+  },
+  {
+    "file": "external_stage_5.png",
+    "id": "right_2502",
+    "tick": 3227,
+    "type": "fresh command replay, external camera"
+  },
+  {
+    "file": "telemetry_0.png",
+    "source": "MATCH_PPO-1656219.json",
+    "source_time_kst": "2026-12-16T17:35:19",
+    "hand": "left",
+    "tick": 2832,
+    "type": "stored worker telemetry re-render, not a desktop screenshot"
+  },
+  {
+    "file": "telemetry_1.png",
+    "source": "MATCH_DAPG-1656221.json",
+    "source_time_kst": "2026-12-16T17:35:21",
+    "hand": "left",
+    "tick": 2832,
+    "type": "stored worker telemetry re-render, not a desktop screenshot"
+  },
+  {
+    "file": "telemetry_2.png",
+    "source": "TIME_PPO-1679117.json",
+    "source_time_kst": "2026-12-16T17:35:43",
+    "hand": "right",
+    "tick": 3003,
+    "type": "stored worker telemetry re-render, not a desktop screenshot"
+  },
+  {
+    "file": "telemetry_3.png",
+    "source": "TIME_DAPG-1679105.json",
+    "source_time_kst": "2026-12-16T17:35:33",
+    "hand": "left",
+    "tick": 2831,
+    "type": "stored worker telemetry re-render, not a desktop screenshot"
+  }
+]

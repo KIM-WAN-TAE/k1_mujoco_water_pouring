@@ -1,0 +1,18 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+outputs/*
+!outputs/.gitkeep
+
+# Bundled binaries and raw demonstrations are distributed separately from Git.
+/environment/site-packages/
+/environment/lib/
+/data/water_pouring_96/episodes/
+/artifacts/audit/fix/half_cup/data/
+
+# Local environments and credentials.
+.venv/
+venv/
+.env
+.env.*
+!.env.example

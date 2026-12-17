@@ -1,0 +1,293 @@
+{
+  "joint": {
+    "at": "2026-12-16T17:35:34",
+    "limit": 16,
+    "groups": {
+      "ppo_dev_01": {
+        "done": 25,
+        "total": 48,
+        "success": 2,
+        "active": 8
+      },
+      "dapg_dev_01": {
+        "done": 24,
+        "total": 48,
+        "success": 3,
+        "active": 8
+      }
+    }
+  },
+  "touch": {
+    "at": "2026-12-16T17:35:33",
+    "limit": 12,
+    "groups": {
+      "ppo_dev_01": {
+        "done": 5,
+        "total": 48,
+        "success": 0,
+        "active": 7
+      },
+      "dapg_dev_01": {
+        "done": 6,
+        "total": 48,
+        "success": 0,
+        "active": 5
+      }
+    }
+  },
+  "baseline": {
+    "at": "2026-12-16T17:35:34",
+    "limit": 12,
+    "groups": {
+      "ppo_test": {
+        "done": 188,
+        "total": 240,
+        "success": 12,
+        "active": 5
+      },
+      "dapg_test": {
+        "done": 186,
+        "total": 240,
+        "success": 13,
+        "active": 7
+      }
+    }
+  },
+  "budget": {
+    "time": "17:35:33",
+    "cpu": 72.6,
+    "temp": 77.0,
+    "quotas": {
+      "match": 382,
+      "temporal": 382,
+      "joint": 935
+    }
+  },
+  "joint_updates": 2,
+  "comparisons": {
+    "ppo_dev_00": {
+      "static": {
+        "before": {
+          "n": 48,
+          "volume": 37,
+          "approach": 36,
+          "seat": 7,
+          "seal": 7,
+          "complete": 7,
+          "left": 6,
+          "right": 1
+        },
+        "after": {
+          "n": 48,
+          "volume": 37,
+          "approach": 36,
+          "seat": 6,
+          "seal": 6,
+          "complete": 6,
+          "left": 5,
+          "right": 1
+        },
+        "wins": 2,
+        "losses": 3,
+        "delta_pp": -2.083333333333333,
+        "paired_layout_ci95": [
+          -8.333333333333332,
+          4.166666666666666
+        ]
+      },
+      "touch_history": {
+        "before": {
+          "n": 48,
+          "volume": 37,
+          "approach": 36,
+          "seat": 6,
+          "seal": 5,
+          "complete": 5,
+          "left": 5,
+          "right": 0
+        },
+        "after": {
+          "n": 48,
+          "volume": 37,
+          "approach": 36,
+          "seat": 6,
+          "seal": 6,
+          "complete": 6,
+          "left": 5,
+          "right": 1
+        },
+        "wins": 4,
+        "losses": 3,
+        "delta_pp": 2.083333333333333,
+        "paired_layout_ci95": [
+          -6.25,
+          10.416666666666668
+        ]
+      }
+    },
+    "dapg_dev_00": {
+      "static": {
+        "before": {
+          "n": 48,
+          "volume": 37,
+          "approach": 36,
+          "seat": 6,
+          "seal": 6,
+          "complete": 6,
+          "left": 5,
+          "right": 1
+        },
+        "after": {
+          "n": 48,
+          "volume": 37,
+          "approach": 36,
+          "seat": 7,
+          "seal": 6,
+          "complete": 6,
+          "left": 5,
+          "right": 1
+        },
+        "wins": 3,
+        "losses": 3,
+        "delta_pp": 0.0,
+        "paired_layout_ci95": [
+          -10.416666666666668,
+          10.416666666666668
+        ]
+      },
+      "touch_history": {
+        "before": {
+          "n": 48,
+          "volume": 37,
+          "approach": 36,
+          "seat": 5,
+          "seal": 5,
+          "complete": 5,
+          "left": 4,
+          "right": 1
+        },
+        "after": {
+          "n": 48,
+          "volume": 37,
+          "approach": 36,
+          "seat": 7,
+          "seal": 6,
+          "complete": 6,
+          "left": 5,
+          "right": 1
+        },
+        "wins": 2,
+        "losses": 1,
+        "delta_pp": 2.083333333333333,
+        "paired_layout_ci95": [
+          -4.166666666666666,
+          8.333333333333332
+        ]
+      }
+    },
+    "ppo_dev_01": {
+      "static": {
+        "before": {
+          "n": 25,
+          "volume": 21,
+          "approach": 20,
+          "seat": 4,
+          "seal": 3,
+          "complete": 3,
+          "left": 2,
+          "right": 1
+        },
+        "after": {
+          "n": 25,
+          "volume": 21,
+          "approach": 20,
+          "seat": 2,
+          "seal": 2,
+          "complete": 2,
+          "left": 1,
+          "right": 1
+        },
+        "wins": 1,
+        "losses": 2,
+        "delta_pp": -4.0
+      },
+      "touch_history": {
+        "before": {
+          "n": 5,
+          "volume": 2,
+          "approach": 2,
+          "seat": 0,
+          "seal": 0,
+          "complete": 0,
+          "left": 0,
+          "right": 0
+        },
+        "after": {
+          "n": 5,
+          "volume": 2,
+          "approach": 2,
+          "seat": 0,
+          "seal": 0,
+          "complete": 0,
+          "left": 0,
+          "right": 0
+        },
+        "wins": 0,
+        "losses": 0,
+        "delta_pp": 0.0
+      }
+    },
+    "dapg_dev_01": {
+      "static": {
+        "before": {
+          "n": 24,
+          "volume": 20,
+          "approach": 19,
+          "seat": 2,
+          "seal": 2,
+          "complete": 2,
+          "left": 1,
+          "right": 1
+        },
+        "after": {
+          "n": 24,
+          "volume": 20,
+          "approach": 19,
+          "seat": 3,
+          "seal": 3,
+          "complete": 3,
+          "left": 2,
+          "right": 1
+        },
+        "wins": 2,
+        "losses": 1,
+        "delta_pp": 4.166666666666666
+      },
+      "touch_history": {
+        "before": {
+          "n": 6,
+          "volume": 3,
+          "approach": 3,
+          "seat": 1,
+          "seal": 0,
+          "complete": 0,
+          "left": 0,
+          "right": 0
+        },
+        "after": {
+          "n": 6,
+          "volume": 3,
+          "approach": 3,
+          "seat": 1,
+          "seal": 1,
+          "complete": 1,
+          "left": 0,
+          "right": 1
+        },
+        "wins": 1,
+        "losses": 0,
+        "delta_pp": 16.666666666666664
+      }
+    }
+  }
+}

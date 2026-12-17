@@ -1,0 +1,174 @@
+{
+  "product": "Montbest With EARTH 330 mL",
+  "identification": "photo match and modeled capacity, 330 mL variant assumed",
+  "units": "metres, kilograms, seconds; OBJ and MuJoCo Z up; glTF Y up",
+  "empty_body_mass_kg": 0.0231440573313159,
+  "cap_mass_kg": 0.0024798225658511077,
+  "mass_status": "estimated from shell geometry and assumed material density",
+  "body_center_of_mass_m": [
+    2.3483863138307916e-07,
+    -0.0002668374506484014,
+    0.07379924149401913
+  ],
+  "cap_center_of_mass_m": [
+    5.365771867768252e-18,
+    -5.1109723406805125e-18,
+    0.008188604044518316
+  ],
+  "body_inertia_kg_m2": [
+    5.961499398043535e-05,
+    5.943507712511664e-05,
+    1.6863204600018677e-05,
+    -2.4861903468564272e-09,
+    -6.328388394641095e-09,
+    -6.150973914062e-08
+  ],
+  "cap_inertia_kg_m2": [
+    2.4795815554990875e-07,
+    2.479581555499094e-07,
+    4.26478485486477e-07,
+    -3.562563052989789e-23,
+    1.0834838280680843e-23,
+    1.9273585232567714e-23
+  ],
+  "inertia_component_order": [
+    "xx",
+    "yy",
+    "zz",
+    "xy",
+    "xz",
+    "yz"
+  ],
+  "collision_hull_vertex_counts": {
+    "bottle": 260,
+    "cap": 96
+  },
+  "bottle_extent_m": [
+    0.06100705401743759,
+    0.061007054017437584,
+    0.1482
+  ],
+  "capped_height_m": 0.153,
+  "mouth_center_asset_m": [
+    0,
+    0,
+    0.1482
+  ],
+  "mouth_inner_diameter_m": 0.0214,
+  "cap_base_m": 0.1406,
+  "cap_diameter_m": 0.03098,
+  "cap_height_m": 0.0124,
+  "thread_pitch_m": 0.003,
+  "release_turns": 0.44,
+  "geometry_status": "photo proportions. Absolute scale and screw values are estimates.",
+  "body_material": "clear PET",
+  "cap_material": "purple HDPE",
+  "assumed_density_kg_m3": {
+    "PET": 1370.0,
+    "HDPE": 950.0
+  },
+  "tamper_ring": {
+    "stays_on_bottle_after_opening": true,
+    "material": "same purple HDPE material as the cap",
+    "mass_kg": 0.0005479949257314234,
+    "height_m": 0.003599999999999992,
+    "range_z_m": [
+      0.13675,
+      0.14035
+    ]
+  },
+  "cap_and_tamper_ring_rgba_mujoco": [
+    0.36,
+    0.15,
+    0.57,
+    1.0
+  ],
+  "nominal_fill_ml": 330,
+  "cavity_profile_z_halfside_exponent": [
+    [
+      0.007,
+      0.019,
+      2.9
+    ],
+    [
+      0.009,
+      0.0218,
+      2.9
+    ],
+    [
+      0.013,
+      0.0251,
+      2.9
+    ],
+    [
+      0.02,
+      0.0284,
+      2.9
+    ],
+    [
+      0.025,
+      0.0292,
+      2.9
+    ],
+    [
+      0.101,
+      0.0292,
+      2.9
+    ],
+    [
+      0.106,
+      0.0293,
+      2.7
+    ],
+    [
+      0.111,
+      0.0288,
+      2.6
+    ],
+    [
+      0.118,
+      0.026,
+      2.4
+    ],
+    [
+      0.125,
+      0.0207,
+      2.2
+    ],
+    [
+      0.132,
+      0.0149,
+      2.0
+    ],
+    [
+      0.136,
+      0.0107,
+      2.0
+    ],
+    [
+      0.1482,
+      0.0107,
+      2.0
+    ]
+  ],
+  "water_at_20c": {
+    "density_kg_m3": 998.2,
+    "dynamic_viscosity_pa_s": 0.001002,
+    "surface_tension_n_m": 0.07274,
+    "ior": 1.333
+  },
+  "references": [
+    "https://en.montbest.co.kr/MONTBEST",
+    "https://en.montbest.co.kr/WITHEARTH",
+    "https://m.gsshop.com/prd/prd.gs?prdid=1043658816"
+  ],
+  "photos": [
+    "20261215_105218.jpg",
+    "20261215_105223.jpg",
+    "20261215_105226.jpg",
+    "20261215_105229.jpg",
+    "20261215_105232.jpg",
+    "20261215_105238.jpg"
+  ],
+  "reference_video": "20261215_110644.mp4, user-supplied bottle pour and cap demonstration"
+}

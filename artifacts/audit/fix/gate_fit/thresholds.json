@@ -1,0 +1,16 @@
+{
+  "left": {
+    "threshold": 0.3,
+    "n": 4939,
+    "false_pass": 158,
+    "false_reject": 9,
+    "positive_n": 516
+  },
+  "right": {
+    "threshold": 0.25,
+    "n": 8298,
+    "false_pass": 578,
+    "false_reject": 86,
+    "positive_n": 372
+  }
+}

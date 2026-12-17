@@ -1,0 +1,48 @@
+{
+  "time": "2026-12-16T17:56:24",
+  "dataset": {
+    "episodes": 96,
+    "left": 48,
+    "right": 48,
+    "paired_layouts": 48,
+    "sha256_checked": 96,
+    "status": "PASS"
+  },
+  "raw_replay": {
+    "checked_after_cleanup": [
+      "left_0004",
+      "right_2000"
+    ],
+    "checks": [
+      "head RGB bitwise",
+      "q/v bitwise",
+      "touch bitwise",
+      "all terminal metrics equal",
+      "75-85mL and success"
+    ],
+    "status": "PASS",
+    "new_full_96_replay": false
+  },
+  "algorithm_equivalence": "docs/refactor_verification.json",
+  "entrypoint_help": "docs/cli_verification.json",
+  "training_restarted": false,
+  "original_running_jobs_preserved": true,
+  "evaluation_entrypoint": {
+    "status": "EXECUTED",
+    "evaluated": 1,
+    "complete_split": false,
+    "score": {
+      "n": 1,
+      "approach": 1,
+      "seat": 0,
+      "seal": 0,
+      "complete": 0,
+      "left": 0,
+      "right": 0,
+      "within_volume": 1
+    },
+    "report": "outputs/cleanup_eval_20261216/evaluation.json",
+    "note": "Single-scene smoke execution; this is not a full independent benchmark or a successful-policy claim."
+  },
+  "original_parent_alive": true
+}

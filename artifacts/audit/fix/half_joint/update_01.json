@@ -1,0 +1,51 @@
+{
+  "ppo": {
+    "steps": 827,
+    "episodes": 27,
+    "epochs": 8,
+    "loss": 0.09905002266168594,
+    "nonzero": 803,
+    "mean": 0.042402495727586656,
+    "std": 0.6778172048828173,
+    "mean_abs_action": 0.018327930942177773,
+    "old_logp_error": 9.5367431640625e-07,
+    "started": 1797409973.9326315,
+    "ended": 1797409973.9736862,
+    "sensitivity": {
+      "actions": 827,
+      "motion": {
+        "changed": 827,
+        "mean_abs_shift": 0.0051259929314255714
+      },
+      "load": {
+        "changed": 827,
+        "mean_abs_shift": 0.0006101912586018443
+      }
+    }
+  },
+  "dapg": {
+    "accepted": true,
+    "kl": 0.001310310559347272,
+    "step_scale": 0.5,
+    "demo_weight": 0.095,
+    "steps": 899,
+    "expert_steps": 527,
+    "verified_kl": 0.0013103103265166283,
+    "old_logp_error": 1.430511474609375e-06,
+    "critic_loss": 0.08061473071575165,
+    "mean_shift": 0.00426764041185379,
+    "started": 1797409973.9807239,
+    "ended": 1797409974.0125906,
+    "sensitivity": {
+      "actions": 899,
+      "motion": {
+        "changed": 899,
+        "mean_abs_shift": 0.008536613546311855
+      },
+      "load": {
+        "changed": 899,
+        "mean_abs_shift": 0.0013986999401822686
+      }
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "left": {
+    "labels": 206,
+    "exact_agreement": true,
+    "load_events": [
+      206,
+      206
+    ],
+    "center_events": [
+      3,
+      3
+    ],
+    "contact_events": [
+      0,
+      0
+    ]
+  },
+  "right": {
+    "labels": 321,
+    "exact_agreement": true,
+    "load_events": [
+      321,
+      321
+    ],
+    "center_events": [
+      183,
+      192
+    ],
+    "contact_events": [
+      2,
+      0
+    ]
+  }
+}
